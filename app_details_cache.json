@@ -42286,5 +42286,45 @@
     "publishers": [
       "Lavaflame2"
     ]
+  },
+  "418240": {
+    "genres": [
+      "인디",
+      "전략"
+    ],
+    "developers": [
+      "Mimimi Games"
+    ],
+    "publishers": [
+      "Daedalic Entertainment"
+    ]
+  },
+  "5239830": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "cnsgames"
+    ],
+    "publishers": [
+      "cnsgames"
+    ]
+  },
+  "2715880": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "FiftyEight Studios"
+    ],
+    "publishers": [
+      "FiftyEight Studios"
+    ]
   }
 }
