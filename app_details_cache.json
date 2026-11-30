@@ -42339,5 +42339,21 @@
     "publishers": [
       "The Sakura Scholar"
     ]
+  },
+  "4264000": {
+    "genres": [
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "스포츠"
+    ],
+    "developers": [
+      "EXLIX"
+    ],
+    "publishers": [
+      "EXLIX"
+    ]
   }
 }

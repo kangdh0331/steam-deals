@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1795995891.8793602,
+  "fetched_at": 1796020129.6230454,
   "deals": [
     {
       "appid": 39339,
@@ -15812,6 +15812,28 @@
       "review_rank": 0
     },
     {
+      "appid": 24049,
+      "name": "Shift Quantum",
+      "discount_percent": 85,
+      "original_price": 20500.0,
+      "final_price": 3100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/739f1446d15147b8b9a40b3f3d449c87/76e9fd42229b46389d35479e321c6635.jpg",
+      "url": "https://www.greenmangaming.com/games/shift-quantum-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Plug-in Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 49318,
       "name": "DESTRUCTURE: Among Debris",
       "discount_percent": 84,
@@ -19180,26 +19202,6 @@
       "review_rank": 0
     },
     {
-      "appid": 58911,
-      "name": "FATAL FURY: City of the Wolves - Legend Edition",
-      "discount_percent": 75,
-      "original_price": 44000.0,
-      "final_price": 11000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/0cbe9cb140f046878abac79faa346537/abfd66c8932946ea8d8560b1e58e86fa.jpg",
-      "url": "https://www.greenmangaming.com/games/fatal-fury-city-of-the-wolves-legend-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "SNK Corporation"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 37226,
       "name": "3DMark",
       "discount_percent": 75,
@@ -21407,6 +21409,26 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 58911,
+      "name": "FATAL FURY: City of the Wolves - Legend Edition",
+      "discount_percent": 0,
+      "original_price": 44000.0,
+      "final_price": 44000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/0cbe9cb140f046878abac79faa346537/abfd66c8932946ea8d8560b1e58e86fa.jpg",
+      "url": "https://www.greenmangaming.com/games/fatal-fury-city-of-the-wolves-legend-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "SNK Corporation"
       ],
       "review_desc": null,
       "review_rank": 0
