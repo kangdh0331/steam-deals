@@ -42355,5 +42355,73 @@
     "publishers": [
       "EXLIX"
     ]
+  },
+  "5531790": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Zaaif Games Studio"
+    ],
+    "publishers": [
+      "Zaaif Games Studio"
+    ]
+  },
+  "3821790": {
+    "genres": [
+      "액션",
+      "RPG"
+    ],
+    "developers": [
+      "Nihon Falcom"
+    ],
+    "publishers": [
+      "Clouded Leopard Entertainment"
+    ]
+  },
+  "1602000": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Pathos Interactive"
+    ],
+    "publishers": [
+      "Wired Productions",
+      "Gamersky Games"
+    ]
+  },
+  "4966990": {
+    "genres": [
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "developers": [
+      "SSF Works"
+    ],
+    "publishers": [
+      "SSF Works"
+    ]
+  },
+  "4009490": {
+    "genres": [
+      "어드벤처",
+      "레이싱",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Pebbles Games",
+      "PlayTogether Studio"
+    ],
+    "publishers": [
+      "Bonus Stage Publishing"
+    ]
   }
 }
