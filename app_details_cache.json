@@ -42423,5 +42423,76 @@
     "publishers": [
       "Bonus Stage Publishing"
     ]
+  },
+  "3509380": {
+    "genres": [
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Resolution Games"
+    ],
+    "publishers": [
+      "Resolution Games"
+    ]
+  },
+  "3891160": {
+    "genres": [
+      "액션",
+      "인디"
+    ],
+    "developers": [
+      "FURYU CORPORATION",
+      "Winning Entertainment Group Inc."
+    ],
+    "publishers": [
+      "FURYU CORPORATION"
+    ]
+  },
+  "5279840": {
+    "genres": [
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Maison Bap"
+    ],
+    "publishers": [
+      "Maison Bap"
+    ]
+  },
+  "3161310": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "스포츠",
+      "무료 플레이"
+    ],
+    "developers": [
+      "Windup"
+    ],
+    "publishers": [
+      "Knights Peak",
+      "Boltray Games (China)",
+      " Shochiku"
+    ]
+  },
+  "4742120": {
+    "genres": [
+      "어드벤처",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Aurora Punks"
+    ],
+    "publishers": [
+      "Raw Fury"
+    ]
   }
 }

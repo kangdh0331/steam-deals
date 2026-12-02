@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1796087556.6257052,
+  "fetched_at": 1796174505.7469256,
   "deals": [
     {
       "appid": 70070000025275,
@@ -2022,7 +2022,7 @@
       "original_price": 54.99,
       "final_price": 38.49,
       "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000038870/92ec08858a0b61c35817d3e7f4005bd0823c94768aef5da7ed22bc37346eb0b0",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000038870/de7b1b112375c6fa322227f4cf4097a968d6dcb1b48beb88af7c89813005ff6a",
       "url": "https://www.nintendo.com/us/store/products/blueys-happy-snaps-deluxe-edition-switch-2/",
       "on_sale": true,
       "platform": "Nintendo Switch 2",
@@ -2041,7 +2041,7 @@
       "original_price": 54.99,
       "final_price": 38.49,
       "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000039237/92ec08858a0b61c35817d3e7f4005bd0823c94768aef5da7ed22bc37346eb0b0",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000039237/d395949c6f9bc845ffe877a38744f84c992a85cf505a4acef72300528744cbd0",
       "url": "https://www.nintendo.com/us/store/products/blueys-happy-snaps-deluxe-edition-switch/",
       "on_sale": true,
       "platform": "Nintendo Switch",
@@ -2540,5 +2540,5 @@
       "review_rank": 0
     }
   ],
-  "usd_krw_rate": 1330.89
+  "usd_krw_rate": 1327.45
 }
