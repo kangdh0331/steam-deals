@@ -42494,5 +42494,114 @@
     "publishers": [
       "Raw Fury"
     ]
+  },
+  "2349820": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "대규모 멀티플레이어",
+      "RPG",
+      "무료 플레이"
+    ],
+    "developers": [
+      "钢之直男工作室"
+    ],
+    "publishers": [
+      "Orienjoy"
+    ]
+  },
+  "4414620": {
+    "genres": [
+      "캐주얼"
+    ],
+    "developers": [
+      "Malapata Studio"
+    ],
+    "publishers": [
+      "Malapata Studio",
+      "Wings"
+    ]
+  },
+  "5349710": {
+    "genres": [
+      "어드벤처",
+      "인디"
+    ],
+    "developers": [
+      "Hinan Games"
+    ],
+    "publishers": [
+      "Hinan Games"
+    ]
+  },
+  "3714450": {
+    "genres": [
+      "액션",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "FakeFish",
+      "Undertow Games"
+    ],
+    "publishers": [
+      "Daedalic Entertainment"
+    ]
+  },
+  "5521150": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "스포츠"
+    ],
+    "developers": [
+      "NEOWIZ"
+    ],
+    "publishers": [
+      "NEOWIZ"
+    ]
+  },
+  "5521160": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "스포츠"
+    ],
+    "developers": [
+      "NEOWIZ"
+    ],
+    "publishers": [
+      "NEOWIZ"
+    ]
+  },
+  "2849750": {
+    "genres": [
+      "액션",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "wildgoose"
+    ],
+    "publishers": [
+      "wildgoose"
+    ]
+  },
+  "1209970": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Pokuch"
+    ],
+    "publishers": [
+      "META Publishing"
+    ]
   }
 }
