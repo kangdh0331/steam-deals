@@ -43051,5 +43051,135 @@
     "publishers": [
       "Paradox Interactive"
     ]
+  },
+  "996580": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "Toys for Bob",
+      "Iron Galaxy Studios"
+    ],
+    "publishers": [
+      "Activision"
+    ]
+  },
+  "636480": {
+    "genres": [
+      "액션",
+      "인디",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "SteelRaven7"
+    ],
+    "publishers": [
+      "SteelRaven7"
+    ]
+  },
+  "5458740": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "BaquDev"
+    ],
+    "publishers": [
+      "BaquDev"
+    ]
+  },
+  "5618230": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "MOROZ GAMES"
+    ],
+    "publishers": [
+      "MOROZ GAMES"
+    ]
+  },
+  "5138990": {
+    "genres": [
+      "캐주얼",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "SkorpionDev"
+    ],
+    "publishers": [
+      "SkorpionDev"
+    ]
+  },
+  "4139890": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Trollheim ",
+      "Off-leash Interactive "
+    ],
+    "publishers": [
+      "Trollheim ",
+      "Fireshine Games"
+    ]
+  },
+  "3419080": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Positive Impact Games"
+    ],
+    "publishers": [
+      "ByteRockers' Games",
+      "Gamirror Games"
+    ]
+  },
+  "5478190": {
+    "genres": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "BiteMe Games"
+    ],
+    "publishers": [
+      "BiteMe Games"
+    ]
+  },
+  "3751230": {
+    "genres": [
+      "어드벤처"
+    ],
+    "developers": [
+      "Gemdrops, Inc."
+    ],
+    "publishers": [
+      "Spike Chunsoft Co., Ltd."
+    ]
+  },
+  "4018610": {
+    "genres": [
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Mi'pu'mi Games GmbH"
+    ],
+    "publishers": [
+      "rokaplay Select",
+      "Shochiku"
+    ]
   }
 }
