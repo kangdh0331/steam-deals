@@ -43181,5 +43181,111 @@
       "rokaplay Select",
       "Shochiku"
     ]
+  },
+  "1343070": {
+    "genres": [
+      "액션",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Digitalmindsoft"
+    ],
+    "publishers": [
+      "Digitalmindsoft Publishing"
+    ]
+  },
+  "5467120": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "developers": [
+      "Starwick Studio"
+    ],
+    "publishers": [
+      "Starwick Studio"
+    ]
+  },
+  "5520870": {
+    "genres": [
+      "인디"
+    ],
+    "developers": [
+      "Carrot Cult"
+    ],
+    "publishers": [
+      "Carrot Cult"
+    ]
+  },
+  "3990820": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ]
+  },
+  "4824220": {
+    "genres": [
+      "액션",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Meltdown Games"
+    ],
+    "publishers": [
+      "Duhndal"
+    ]
+  },
+  "5325160": {
+    "genres": [
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Pine Studio"
+    ],
+    "publishers": [
+      "Pine Studio"
+    ]
+  },
+  "4873130": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "SwiftSync"
+    ],
+    "publishers": [
+      "SwiftSync"
+    ]
+  },
+  "5460910": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Lyngo Games"
+    ],
+    "publishers": [
+      "Londer Software"
+    ]
   }
 }
