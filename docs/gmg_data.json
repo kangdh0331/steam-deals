@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797162810.9687288,
+  "fetched_at": 1797218503.0729854,
   "deals": [
     {
       "appid": 39339,
@@ -19555,6 +19555,26 @@
       "review_rank": 0
     },
     {
+      "appid": 9460,
+      "name": "Realms of the Haunting",
+      "discount_percent": 74,
+      "original_price": 3400.0,
+      "final_price": 900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/a69324134d194e3c950d9e0d832ff3b3/40f184ee915542d2a37975702c79a3fe.jpg",
+      "url": "https://www.greenmangaming.com/games/realms-of-the-haunting/",
+      "on_sale": true,
+      "genres": [
+        "슈팅"
+      ],
+      "developers": [],
+      "publishers": [
+        "Funbox Media Limited"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 7045,
       "name": "Max Payne 3",
       "discount_percent": 73,
@@ -20448,27 +20468,6 @@
       "developers": [],
       "publishers": [
         "Crytivo Games Inc"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 57678,
-      "name": "Esoteric Ebb",
-      "discount_percent": 42,
-      "original_price": 27000.0,
-      "final_price": 15600.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/c0edf3c7449b404995db19511902552d/5e39f62baf3442c082d48a0f76b32cdf.jpg",
-      "url": "https://www.greenmangaming.com/games/esoteric-ebb-pc/",
-      "on_sale": true,
-      "genres": [
-        "인디",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Raw Fury"
       ],
       "review_desc": null,
       "review_rank": 0
