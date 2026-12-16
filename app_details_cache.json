@@ -43354,5 +43354,92 @@
     "publishers": [
       " Aniplex Inc."
     ]
+  },
+  "3216520": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Bubblebird Studio"
+    ],
+    "publishers": [
+      "Future Friends Games"
+    ]
+  },
+  "3045200": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "BubbleTabby"
+    ],
+    "publishers": [
+      "SKY HOUR WORKS"
+    ]
+  },
+  "5533400": {
+    "genres": [
+      "전략"
+    ],
+    "developers": [
+      "KAL Foundry"
+    ],
+    "publishers": [
+      "KAL Foundry"
+    ]
+  },
+  "3585490": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "Hipton"
+    ],
+    "publishers": [
+      "Hipton"
+    ]
+  },
+  "5246700": {
+    "genres": [
+      "전략",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "RBGames"
+    ],
+    "publishers": [
+      "RBGames"
+    ]
+  },
+  "3793190": {
+    "genres": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "SCS Software"
+    ],
+    "publishers": [
+      "SCS Software"
+    ]
+  },
+  "5785310": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "Starbreeze Entertainment"
+    ],
+    "publishers": [
+      "Starbreeze Entertainment"
+    ]
   }
 }
