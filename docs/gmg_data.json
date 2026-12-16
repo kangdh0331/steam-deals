@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797439550.7637537,
+  "fetched_at": 1797464877.3488693,
   "deals": [
     {
       "appid": 39339,
@@ -20851,29 +20851,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61038,
-      "name": "Dumpster Gang",
-      "discount_percent": 24,
-      "original_price": 12500.0,
-      "final_price": 9500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/7214bca283794c1bb57241179b4e2fc3/49c68e35088f40838351fba7376d11cd.jpg",
-      "url": "https://www.greenmangaming.com/games/dumpster-gang-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "시뮬레이션",
-        "인디",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Curve Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 61323,
       "name": "Abyssal Lapidary",
       "discount_percent": 22,
@@ -21186,6 +21163,29 @@
       "developers": [],
       "publishers": [
         "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 61038,
+      "name": "Dumpster Gang",
+      "discount_percent": 12,
+      "original_price": 12500.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/7214bca283794c1bb57241179b4e2fc3/49c68e35088f40838351fba7376d11cd.jpg",
+      "url": "https://www.greenmangaming.com/games/dumpster-gang-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "인디",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "Curve Games"
       ],
       "review_desc": null,
       "review_rank": 0
