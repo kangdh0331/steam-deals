@@ -43478,5 +43478,69 @@
     "publishers": [
       "NEOWIZ"
     ]
+  },
+  "5563270": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "DNN Interactive"
+    ],
+    "publishers": [
+      "DNN Interactive"
+    ]
+  },
+  "5589670": {
+    "genres": [
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "Flintfeather"
+    ],
+    "publishers": [
+      "Flintfeather"
+    ]
+  },
+  "5684650": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "스포츠"
+    ],
+    "developers": [
+      "NEOWIZ"
+    ],
+    "publishers": [
+      "NEOWIZ"
+    ]
+  },
+  "4575010": {
+    "genres": [
+      "어드벤처",
+      "RPG",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Storytaco"
+    ],
+    "publishers": [
+      "Storytaco"
+    ]
+  },
+  "5533390": {
+    "genres": [
+      "액션",
+      "대규모 멀티플레이어",
+      "스포츠"
+    ],
+    "developers": [
+      "WOORE"
+    ],
+    "publishers": [
+      "JOYCITY"
+    ]
   }
 }
