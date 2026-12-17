@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797510522.7918084,
+  "fetched_at": 1797544206.0894377,
   "deals": [
     {
       "appid": 39339,
@@ -2204,6 +2204,29 @@
       "review_rank": 0
     },
     {
+      "appid": 48407,
+      "name": "Dome Keeper",
+      "discount_percent": 91,
+      "original_price": 19500.0,
+      "final_price": 1800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/af7593943e5645e4b96beed9de0b3c6e/68ae094da3d24fb2a3627b5b117ecd25.jpg",
+      "url": "https://www.greenmangaming.com/games/dome-keeper-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 24118,
       "name": "Lust for Darkness",
       "discount_percent": 91,
@@ -2521,6 +2544,27 @@
       "developers": [],
       "publishers": [
         "Plug-in Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 52556,
+      "name": "Funko Fusion",
+      "discount_percent": 91,
+      "original_price": 37500.0,
+      "final_price": 3500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/2d7b67c4332742eea3e5dd679d821ae0/b8e52a6697c04ef6b8d6eedc3ab48456.jpg",
+      "url": "https://www.greenmangaming.com/games/funko-fusion-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "1010 Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -6157,6 +6201,27 @@
       "review_rank": 0
     },
     {
+      "appid": 46301,
+      "name": "Warhammer: Vermintide 2 - Collector's Edition",
+      "discount_percent": 90,
+      "original_price": 46000.0,
+      "final_price": 4600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/1a2a565e4dd14df4b735e1478be3a654/714fab6572fc4aaca15d67054e060ac9.jpg",
+      "url": "https://www.greenmangaming.com/games/warhammer-vermintide-2-collectors-edition-ztorm-4bf596dd-en.aspx/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fatshark"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 8511,
       "name": "The Dark Eye Universe Bundle",
       "discount_percent": 90,
@@ -6325,6 +6390,27 @@
       "developers": [],
       "publishers": [
         "Daedalic"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 46293,
+      "name": "Warhammer: Vermintide 2",
+      "discount_percent": 90,
+      "original_price": 32000.0,
+      "final_price": 3200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d0a151de775e482592a5d6197a056fe9/5e0354279e6a4fbe9bc003f70d9a4afa.jpg",
+      "url": "https://www.greenmangaming.com/games/warhammer-vermintide-2-ztorm-0c27d4cd-en.aspx/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fatshark"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -10884,6 +10970,28 @@
       "review_rank": 0
     },
     {
+      "appid": 59290,
+      "name": "Torchlight III",
+      "discount_percent": 88,
+      "original_price": 41000.0,
+      "final_price": 4900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/cb45b433ed6b48c5b3c38759032acde5/e1d77090bace48c78e85077e0057c183.jpg",
+      "url": "https://www.greenmangaming.com/games/torchlight-iii-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "XD NETWORK INC"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 21837,
       "name": "Rogue Trooper Redux - Collector's Edition Upgrade",
       "discount_percent": 88,
@@ -11471,6 +11579,26 @@
       "developers": [],
       "publishers": [
         "Warner Bros Interactive Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 53821,
+      "name": "Wolfenstein II: The New Colossus",
+      "discount_percent": 87,
+      "original_price": 44500.0,
+      "final_price": 5900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/5e1d577c92674f7686c2fadc1e519009/f46189c650394dd789657eae1cc61587.jpg",
+      "url": "https://www.greenmangaming.com/games/wolfenstein-the-new-colossus/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -15169,6 +15297,29 @@
       "review_rank": 0
     },
     {
+      "appid": 48826,
+      "name": "Star Renegades",
+      "discount_percent": 86,
+      "original_price": 27000.0,
+      "final_price": 3700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b027047ea4124b2ca0419a0d1d1c94a1/68c93d8f365544faaffde6abb5a93bae.jpg",
+      "url": "https://www.greenmangaming.com/games/star-renegades-pc/",
+      "on_sale": true,
+      "genres": [
+        "인디",
+        "RPG",
+        "시뮬레이션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 40938,
       "name": "King's Bounty II - Duke's Edition",
       "discount_percent": 86,
@@ -15373,6 +15524,27 @@
       "developers": [],
       "publishers": [
         "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48855,
+      "name": "GONNER2",
+      "discount_percent": 86,
+      "original_price": 14500.0,
+      "final_price": 2000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b076c9fbe9fc403cb76acfdddf7ec92e/e98b6fbf5dd24b829fa136e7e2669e6f.jpg",
+      "url": "https://www.greenmangaming.com/games/gonner2-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -17352,70 +17524,6 @@
       "review_rank": 0
     },
     {
-      "appid": 49297,
-      "name": "Urbek City Builder",
-      "discount_percent": 85,
-      "original_price": 19500.0,
-      "final_price": 3000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/a6e1eeb97b38472496bf6619b2d98f17/41befd714f614af9ada189d484a0f5c9.jpg",
-      "url": "https://www.greenmangaming.com/games/urbek-city-builder-pc/",
-      "on_sale": true,
-      "genres": [
-        "인디",
-        "전략",
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "RockGame SA"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 9869,
-      "name": "King's Bounty: Crossworlds GOTY",
-      "discount_percent": 85,
-      "original_price": 16000.0,
-      "final_price": 2400.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/a43c439542834822bf2bee83500b4bd1/02310e0ad1044cb5a0dcc27ba86fe3c9.jpg",
-      "url": "https://www.greenmangaming.com/games/kings-bounty-crossworlds-goty/",
-      "on_sale": true,
-      "genres": [
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 40371,
-      "name": "Realpolitiks II Deluxe Edition",
-      "discount_percent": 85,
-      "original_price": 31800.0,
-      "final_price": 4800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/bc66ab99be16436db0ab79231850f1e0/3db6abc735a44e949fea846a50d84275.jpg",
-      "url": "https://www.greenmangaming.com/games/realpolitiks-ii-deluxe-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "시뮬레이션",
-        "전략",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 46655,
       "name": "Smalland: Survive the Wilds",
       "discount_percent": 84,
@@ -17516,6 +17624,29 @@
       "developers": [],
       "publishers": [
         "Ziggurat Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59286,
+      "name": "Torchlight II",
+      "discount_percent": 84,
+      "original_price": 21000.0,
+      "final_price": 3300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/98dfa6441d8242c0a442211c234f747a/ca06798416ea4c509cf3387bf490d8c3.jpg",
+      "url": "https://www.greenmangaming.com/games/torchlight-ii-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "XD NETWORK INC"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -17964,215 +18095,6 @@
       "review_rank": 0
     },
     {
-      "appid": 11100,
-      "name": "Mystery of Unicorn Castle: The Beastmaster",
-      "discount_percent": 84,
-      "original_price": 7600.0,
-      "final_price": 1200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/f058166a18fb42a09d12264f3959ab86/9995e454a56c4403b3e046d344d139a6.jpg",
-      "url": "https://www.greenmangaming.com/games/mystery-of-unicorn-castle-the-beastmaster/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 17851,
-      "name": "LEAVES - The Return",
-      "discount_percent": 84,
-      "original_price": 5600.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/38498b5b0e48484387c93c1fb8dd01c6/c9210bc3a30e42648fe0e7464b49bd7e.jpg",
-      "url": "https://www.greenmangaming.com/games/leaves-the-return/",
-      "on_sale": true,
-      "genres": [
-        "인디",
-        "인디",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Daedalic"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 6091,
-      "name": "Cultures – 8th Wonder of the World",
-      "discount_percent": 84,
-      "original_price": 5600.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/cf71cb032ab54e879041346752475636/5a471459469148d78adfa40c80814dbd.jpg",
-      "url": "https://www.greenmangaming.com/games/cultures-8th-wonder-of-the-world/",
-      "on_sale": true,
-      "genres": [
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Daedalic"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 17856,
-      "name": "LEAVES - The Journey",
-      "discount_percent": 84,
-      "original_price": 5600.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/f20b8fd70d3f407281ce992a3fcbdb71/412e5cdd39fd4334b0d0cdabbb4415ca.jpg",
-      "url": "https://www.greenmangaming.com/games/leaves-the-journey/",
-      "on_sale": true,
-      "genres": [
-        "인디",
-        "인디",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Daedalic"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 11140,
-      "name": "The Book of Desires",
-      "discount_percent": 84,
-      "original_price": 7600.0,
-      "final_price": 1200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/381ce6294bb4440cbd33897ac3b0e1cd/1c8f85f1fb584556889b7d7769090593.jpg",
-      "url": "https://www.greenmangaming.com/games/the-book-of-desires/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 11097,
-      "name": "Mystery Castle: The Mirror's Secret",
-      "discount_percent": 84,
-      "original_price": 7600.0,
-      "final_price": 1200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/20bcf7edab16445f8c2f05acfded1a03/32b169b14a924e3b97b9eaa8399f7945.jpg",
-      "url": "https://www.greenmangaming.com/games/mystery-castle-the-mirrors-secret/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 9874,
-      "name": "King's Bounty: The Legend",
-      "discount_percent": 84,
-      "original_price": 7600.0,
-      "final_price": 1200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b716684300364e28be8cfcc7693d933e/ae8999ebe9424e08977d6997ca8a6eb1.jpg",
-      "url": "https://www.greenmangaming.com/games/kings-bounty-the-legend/",
-      "on_sale": true,
-      "genres": [
-        "RPG",
-        "전략",
-        "Mac"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 47011,
-      "name": "Bramble: The Mountain King",
-      "discount_percent": 84,
-      "original_price": 32000.0,
-      "final_price": 5000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b69fa94745014432823eea6e5f947e22/71a4d881265d4cb0aa0debf91dd4e3ad.jpg",
-      "url": "https://www.greenmangaming.com/games/bramble-the-mountain-king-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Merge Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 9860,
-      "name": "Faces of War",
-      "discount_percent": 84,
-      "original_price": 5500.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/39503c9d8f0240fdb6c41d301d2cd3a6/c43b40197df74c59835f3d03512a1e9c.jpg",
-      "url": "https://www.greenmangaming.com/games/faces-of-war/",
-      "on_sale": true,
-      "genres": [
-        "전략",
-        "액션",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 45619,
-      "name": "Death to Spies",
-      "discount_percent": 84,
-      "original_price": 5500.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/ca79a79db2764f8cb8e8f2d7c18dd7e9/8b104eb8d3964ec198fe73c279a6ee54.jpg",
-      "url": "https://www.greenmangaming.com/games/death-to-spies-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 37663,
       "name": "Borderlands 3: Ultimate Edition",
       "discount_percent": 83,
@@ -18303,25 +18225,22 @@
       "review_rank": 0
     },
     {
-      "appid": 51721,
-      "name": "Legend Bowl",
-      "discount_percent": 83,
-      "original_price": 26000.0,
-      "final_price": 4400.0,
+      "appid": 39282,
+      "name": "Red Dead Redemption 2: Ultimate Edition",
+      "discount_percent": 82,
+      "original_price": 123000.0,
+      "final_price": 22200.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/213763d453274105ae050ff460e5b6d1/78d8822304e44d05ae641c1755ad7712.jpg",
-      "url": "https://www.greenmangaming.com/games/legend-bowl-pc/",
+      "image": "https://images.greenmangaming.com/d3029d9875cd44d8956945ad7facfeb1/e2cca8b7c06749598f780ad009fc213f.jpg",
+      "url": "https://www.greenmangaming.com/games/red-dead-redemption-2-ultimate-edition-pc/",
       "on_sale": true,
       "genres": [
         "액션",
-        "전략",
-        "스포츠",
-        "시뮬레이션",
-        "인디"
+        "어드벤처"
       ],
       "developers": [],
       "publishers": [
-        "Plug-in Digital"
+        "Rockstar Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -18368,6 +18287,49 @@
       "review_rank": 0
     },
     {
+      "appid": 53779,
+      "name": "DOOM",
+      "discount_percent": 82,
+      "original_price": 22000.0,
+      "final_price": 3900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/5bf9b64048de499cb9c3138bc972766b/40585b46fe0242f5a586e29b4cb0d99b.jpg",
+      "url": "https://www.greenmangaming.com/games/doom/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48466,
+      "name": "Kingdom: Two Crowns",
+      "discount_percent": 82,
+      "original_price": 21500.0,
+      "final_price": 3900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b8e438b442a240aca3df6c4a275bdb82/29cb0630e2c44c0681bec5ee4ee8e4f6.jpg",
+      "url": "https://www.greenmangaming.com/games/kingdom-two-crowns-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 8470,
       "name": "Tom Clancy's Ghost Recon Wildlands",
       "discount_percent": 82,
@@ -18389,6 +18351,27 @@
       "review_rank": 0
     },
     {
+      "appid": 53830,
+      "name": "The Evil Within 2",
+      "discount_percent": 82,
+      "original_price": 44500.0,
+      "final_price": 7900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/2988073fbd184d1e867836c04bcca2ee/5844f74a2d8e4dc1964b96d5fcf9aa3b.jpg",
+      "url": "https://www.greenmangaming.com/games/the-evil-within-2-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 27282,
       "name": "Borderlands: Game of the Year Enhanced",
       "discount_percent": 82,
@@ -18405,6 +18388,28 @@
       "developers": [],
       "publishers": [
         "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 53819,
+      "name": "The Elder Scrolls V: Skyrim VR",
+      "discount_percent": 82,
+      "original_price": 69000.0,
+      "final_price": 12200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/63f49dc993e24a3faeb2060eced3ae62/65214b34d30145839e96caa1d05b6c24.jpg",
+      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-vr-pc/",
+      "on_sale": true,
+      "genres": [
+        "RPG",
+        "어드벤처",
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -18831,55 +18836,14 @@
       "review_rank": 0
     },
     {
-      "appid": 21093,
-      "name": "Mortal Kombat XL",
+      "appid": 56589,
+      "name": "Prey Digital Deluxe",
       "discount_percent": 82,
-      "original_price": 43000.0,
-      "final_price": 7600.0,
+      "original_price": 44500.0,
+      "final_price": 7900.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/72f1641a01114d6599dfa132e10df582/86a88476e0794d8397161a2fc7f95b59.jpg",
-      "url": "https://www.greenmangaming.com/games/mortal-kombat-xl/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Warner Bros Interactive Entertainment"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 58789,
-      "name": "Witch It - 2 Pack",
-      "discount_percent": 82,
-      "original_price": 48000.0,
-      "final_price": 8700.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/43fa4fa6f93b49ee9a450f5a2ebc0422/694cc410d1d9494bb209fba10c10c283.jpg",
-      "url": "https://www.greenmangaming.com/games/witch-it-2-pack-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Barrel Roll Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 4976,
-      "name": "Batman: Arkham Knight",
-      "discount_percent": 82,
-      "original_price": 21000.0,
-      "final_price": 3700.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/709ecff8f9c6481eb8b7fe9fff825cec/e2850bb3657b4c708b43a762537abcdd.jpg",
-      "url": "https://www.greenmangaming.com/games/batman-arkham-knight/",
+      "image": "https://images.greenmangaming.com/fc02b40b296542938e5abc1a66b570eb/b62b2121a3464158acaeeec52160d0f2.jpg",
+      "url": "https://www.greenmangaming.com/games/prey-digital-deluxe-pc/",
       "on_sale": true,
       "genres": [
         "액션",
@@ -18887,7 +18851,7 @@
       ],
       "developers": [],
       "publishers": [
-        "Warner Bros Interactive Entertainment"
+        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -18931,27 +18895,6 @@
       "developers": [],
       "publishers": [
         "Idea Factory International"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 39282,
-      "name": "Red Dead Redemption 2: Ultimate Edition",
-      "discount_percent": 80,
-      "original_price": 123000.0,
-      "final_price": 24600.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d3029d9875cd44d8956945ad7facfeb1/e2cca8b7c06749598f780ad009fc213f.jpg",
-      "url": "https://www.greenmangaming.com/games/red-dead-redemption-2-ultimate-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Rockstar Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19019,6 +18962,26 @@
       "developers": [],
       "publishers": [
         "Idea Factory International"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 53809,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "discount_percent": 80,
+      "original_price": 45000.0,
+      "final_price": 9000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
+      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
+      "on_sale": true,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19177,48 +19140,6 @@
       "review_rank": 0
     },
     {
-      "appid": 54774,
-      "name": "Neptunia Riders VS Dogoos",
-      "discount_percent": 80,
-      "original_price": 42000.0,
-      "final_price": 8400.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/a5d96a11941c47a98b9543d9d45a32da/2520abf844a745e5af592a345f509d91.jpg",
-      "url": "https://www.greenmangaming.com/games/neptunia-riders-vs-dogoos-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Idea Factory International"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 43881,
-      "name": "Warhammer 40,000: Chaos Gate - Daemonhunters Castellan Champion Edition",
-      "discount_percent": 80,
-      "original_price": 56000.0,
-      "final_price": 11200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/cea0e2b759b44ed19085a2294177c71a/d44ecfe0577f4da58574d92f32ff351b.jpg",
-      "url": "https://www.greenmangaming.com/games/warhammer-40000-chaos-gate-daemonhunters-castellan-champion-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Frontier Developments"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 26368,
       "name": "Outlast: Whistleblower DLC",
       "discount_percent": 79,
@@ -19302,6 +19223,26 @@
       "review_rank": 0
     },
     {
+      "appid": 56591,
+      "name": "The Evil Within Bundle",
+      "discount_percent": 78,
+      "original_price": 28900.0,
+      "final_price": 6500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/f9ca8cde87ec434ba36b911db2cc6f83/353a30a2673342abb5a3dff93611530e.jpg",
+      "url": "https://www.greenmangaming.com/games/the-evil-within-bundle-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 47195,
       "name": "Warhammer 40,000: Darktide",
       "discount_percent": 78,
@@ -19380,6 +19321,26 @@
       "developers": [],
       "publishers": [
         "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 57935,
+      "name": "Last Man Sitting",
+      "discount_percent": 76,
+      "original_price": 11000.0,
+      "final_price": 2600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/219b136f6db543f5b74294764e920408/7d502c24c8724dc1ae915c4ee23a7d2d.jpg",
+      "url": "https://www.greenmangaming.com/games/last-man-sitting-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19546,6 +19507,28 @@
       "on_sale": true,
       "genres": [
         "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 55218,
+      "name": "Borderlands 4",
+      "discount_percent": 72,
+      "original_price": 84800.0,
+      "final_price": 23800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/92aa0dc933d1406dbd59724f78ca8db4/585352f28fa64db0b71b583f76f752d7.jpg",
+      "url": "https://www.greenmangaming.com/games/borderlands-4-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "RPG",
+        "어드벤처"
       ],
       "developers": [],
       "publishers": [
@@ -19772,28 +19755,6 @@
       "developers": [],
       "publishers": [
         "983 Interactive"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 55218,
-      "name": "Borderlands 4",
-      "discount_percent": 67,
-      "original_price": 84800.0,
-      "final_price": 28000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/92aa0dc933d1406dbd59724f78ca8db4/585352f28fa64db0b71b583f76f752d7.jpg",
-      "url": "https://www.greenmangaming.com/games/borderlands-4-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "RPG",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -20257,6 +20218,26 @@
       "developers": [],
       "publishers": [
         "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59972,
+      "name": "Deep Rock Galactic: Rogue Core",
+      "discount_percent": 55,
+      "original_price": 32000.0,
+      "final_price": 14400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/2aedc1f5416a4f02bb14e3c75c4263e8/a088bb82509a4d25b539ee310a89c6d5.jpg",
+      "url": "https://www.greenmangaming.com/games/deep-rock-galactic-rogue-core-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Coffee Stain Publishing AB"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -20834,6 +20815,26 @@
       "developers": [],
       "publishers": [
         "Kepler Interactive Limited"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59913,
+      "name": "Lightyear Frontier",
+      "discount_percent": 28,
+      "original_price": 32000.0,
+      "final_price": 23100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ad72b96cfd5c4a76a38e44027f2ceede/e54289ed582f4707b1c297280ae18a30.jpg",
+      "url": "https://www.greenmangaming.com/games/lightyear-frontier-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Coffee Stain Publishing AB"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -22036,26 +22037,6 @@
       "review_rank": 0
     },
     {
-      "appid": 57935,
-      "name": "Last Man Sitting",
-      "discount_percent": 0,
-      "original_price": 11000.0,
-      "final_price": 11000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/219b136f6db543f5b74294764e920408/7d502c24c8724dc1ae915c4ee23a7d2d.jpg",
-      "url": "https://www.greenmangaming.com/games/last-man-sitting-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Raw Fury"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 46800,
       "name": "STRANGER OF PARADISE FINAL FANTASY ORIGIN",
       "discount_percent": 0,
@@ -22308,49 +22289,6 @@
       "review_rank": 0
     },
     {
-      "appid": 53779,
-      "name": "DOOM",
-      "discount_percent": 0,
-      "original_price": 22000.0,
-      "final_price": 22000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/5bf9b64048de499cb9c3138bc972766b/40585b46fe0242f5a586e29b4cb0d99b.jpg",
-      "url": "https://www.greenmangaming.com/games/doom/",
-      "on_sale": false,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 48466,
-      "name": "Kingdom: Two Crowns",
-      "discount_percent": 0,
-      "original_price": 21500.0,
-      "final_price": 21500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b8e438b442a240aca3df6c4a275bdb82/29cb0630e2c44c0681bec5ee4ee8e4f6.jpg",
-      "url": "https://www.greenmangaming.com/games/kingdom-two-crowns-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "시뮬레이션",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Raw Fury"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 45161,
       "name": "NEO: The World Ends with You",
       "discount_percent": 0,
@@ -22456,29 +22394,6 @@
       "review_rank": 0
     },
     {
-      "appid": 48407,
-      "name": "Dome Keeper",
-      "discount_percent": 0,
-      "original_price": 19500.0,
-      "final_price": 19500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/af7593943e5645e4b96beed9de0b3c6e/68ae094da3d24fb2a3627b5b117ecd25.jpg",
-      "url": "https://www.greenmangaming.com/games/dome-keeper-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "시뮬레이션",
-        "인디",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Raw Fury"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 29794,
       "name": "Just Cause 4: Complete Edition",
       "discount_percent": 0,
@@ -22514,27 +22429,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 53830,
-      "name": "The Evil Within 2",
-      "discount_percent": 0,
-      "original_price": 44500.0,
-      "final_price": 44500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/2988073fbd184d1e867836c04bcca2ee/5844f74a2d8e4dc1964b96d5fcf9aa3b.jpg",
-      "url": "https://www.greenmangaming.com/games/the-evil-within-2-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -22582,47 +22476,6 @@
       "review_rank": 0
     },
     {
-      "appid": 52556,
-      "name": "Funko Fusion",
-      "discount_percent": 0,
-      "original_price": 37500.0,
-      "final_price": 37500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/2d7b67c4332742eea3e5dd679d821ae0/b8e52a6697c04ef6b8d6eedc3ab48456.jpg",
-      "url": "https://www.greenmangaming.com/games/funko-fusion-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "1010 Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 53821,
-      "name": "Wolfenstein II: The New Colossus",
-      "discount_percent": 0,
-      "original_price": 44500.0,
-      "final_price": 44500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/5e1d577c92674f7686c2fadc1e519009/f46189c650394dd789657eae1cc61587.jpg",
-      "url": "https://www.greenmangaming.com/games/wolfenstein-the-new-colossus/",
-      "on_sale": false,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 49902,
       "name": "Crown Wars: The Black Prince - Sacred Edition",
       "discount_percent": 0,
@@ -22638,27 +22491,6 @@
       "developers": [],
       "publishers": [
         "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46301,
-      "name": "Warhammer: Vermintide 2 - Collector's Edition",
-      "discount_percent": 0,
-      "original_price": 46000.0,
-      "final_price": 46000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/1a2a565e4dd14df4b735e1478be3a654/714fab6572fc4aaca15d67054e060ac9.jpg",
-      "url": "https://www.greenmangaming.com/games/warhammer-vermintide-2-collectors-edition-ztorm-4bf596dd-en.aspx/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fatshark"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -22681,27 +22513,6 @@
       "developers": [],
       "publishers": [
         "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46293,
-      "name": "Warhammer: Vermintide 2",
-      "discount_percent": 0,
-      "original_price": 32000.0,
-      "final_price": 32000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d0a151de775e482592a5d6197a056fe9/5e0354279e6a4fbe9bc003f70d9a4afa.jpg",
-      "url": "https://www.greenmangaming.com/games/warhammer-vermintide-2-ztorm-0c27d4cd-en.aspx/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Fatshark"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -22744,28 +22555,6 @@
       "developers": [],
       "publishers": [
         "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 53819,
-      "name": "The Elder Scrolls V: Skyrim VR",
-      "discount_percent": 0,
-      "original_price": 69000.0,
-      "final_price": 69000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/63f49dc993e24a3faeb2060eced3ae62/65214b34d30145839e96caa1d05b6c24.jpg",
-      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-vr-pc/",
-      "on_sale": false,
-      "genres": [
-        "RPG",
-        "어드벤처",
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -23001,26 +22790,6 @@
       "review_rank": 0
     },
     {
-      "appid": 56591,
-      "name": "The Evil Within Bundle",
-      "discount_percent": 0,
-      "original_price": 28900.0,
-      "final_price": 28900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/f9ca8cde87ec434ba36b911db2cc6f83/353a30a2673342abb5a3dff93611530e.jpg",
-      "url": "https://www.greenmangaming.com/games/the-evil-within-bundle-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 52278,
       "name": "FINAL FANTASY XVI",
       "discount_percent": 0,
@@ -23037,48 +22806,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 59290,
-      "name": "Torchlight III",
-      "discount_percent": 0,
-      "original_price": 41000.0,
-      "final_price": 41000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/cb45b433ed6b48c5b3c38759032acde5/e1d77090bace48c78e85077e0057c183.jpg",
-      "url": "https://www.greenmangaming.com/games/torchlight-iii-pc/",
-      "on_sale": false,
-      "genres": [
-        "액션",
-        "어드벤처",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "XD NETWORK INC"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 53809,
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "discount_percent": 0,
-      "original_price": 45000.0,
-      "final_price": 45000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
-      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
-      "on_sale": false,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
