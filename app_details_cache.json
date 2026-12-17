@@ -43454,5 +43454,29 @@
     "publishers": [
       "OTAKU Plan"
     ]
+  },
+  "4234750": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "硬猿団 O.U.E.N. Apes",
+      "PantyParrot"
+    ],
+    "publishers": [
+      "Mango Party",
+      "PantyParrot"
+    ]
+  },
+  "5684780": {
+    "genres": [],
+    "developers": [
+      "NEOWIZ"
+    ],
+    "publishers": [
+      "NEOWIZ"
+    ]
   }
 }

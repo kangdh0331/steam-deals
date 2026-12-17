@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797464877.3488693,
+  "fetched_at": 1797482938.6023676,
   "deals": [
     {
       "appid": 39339,
@@ -18405,6 +18405,28 @@
       "review_rank": 0
     },
     {
+      "appid": 36769,
+      "name": "Apsulov: End of Gods",
+      "discount_percent": 84,
+      "original_price": 21500.0,
+      "final_price": 3400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/3401f00e975949879a5dcff832bad0b6/f272d3238c764508aaca31e2c1c5942b.jpg",
+      "url": "https://www.greenmangaming.com/games/apsulov-end-of-gods-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Angry Demon Studio"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 54667,
       "name": "Toaster Jam",
       "discount_percent": 83,
@@ -18575,6 +18597,26 @@
         "캐주얼",
         "인디",
         "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Plug-in Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48070,
+      "name": "Fort Solis",
+      "discount_percent": 83,
+      "original_price": 27000.0,
+      "final_price": 4600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/95a65d9d746e41b891f5eb79dec995ec/1ecf72f9dc1a420dbc71d23cb05a4a92.jpg",
+      "url": "https://www.greenmangaming.com/games/fort-solis-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처"
       ],
       "developers": [],
       "publishers": [
@@ -19631,6 +19673,28 @@
       "developers": [],
       "publishers": [
         "Frontier Developments"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 43031,
+      "name": "The Pathless",
+      "discount_percent": 80,
+      "original_price": 46000.0,
+      "final_price": 9200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/af5a3953f255409390f233b736a32450/084403a9e8094ad782d53cabff669976.jpg",
+      "url": "https://www.greenmangaming.com/games/the-pathless-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -20873,28 +20937,6 @@
       "review_rank": 0
     },
     {
-      "appid": 59706,
-      "name": "CONTROL Resonant",
-      "discount_percent": 20,
-      "original_price": 64800.0,
-      "final_price": 51900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/f56e4312d90c4f89bae53bc0e9ed53b6/6f3ea14524f44c50ab94671a5aba03ed.jpg",
-      "url": "https://www.greenmangaming.com/games/control-resonant-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "RPG",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Remedy Entertainment"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 60674,
       "name": "10 calls",
       "discount_percent": 20,
@@ -20975,28 +21017,6 @@
       "developers": [],
       "publishers": [
         "Fulqrum Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 59708,
-      "name": "CONTROL Resonant Digital Deluxe Edition",
-      "discount_percent": 20,
-      "original_price": 75800.0,
-      "final_price": 60700.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4d9b4ccfb4de4410aae7aaec44a601d5/abd21a5c49604b7a98a8adf3930ea4d4.jpg",
-      "url": "https://www.greenmangaming.com/games/control-resonant-digital-deluxe-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "RPG",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Remedy Entertainment"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -21234,29 +21254,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61168,
-      "name": "Barotrauma - Home & Harbor Expansion",
-      "discount_percent": 10,
-      "original_price": 21000.0,
-      "final_price": 18900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/97d8acc064fd4c9daa428b80dd0fabf8/06c0b709c8f34130ad5547e628e9c8a5.jpg",
-      "url": "https://www.greenmangaming.com/games/barotrauma-home-and-harbor-expansion-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "인디",
-        "시뮬레이션",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Daedalic"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 61137,
       "name": "Rayman Legends Retold Deluxe Edition",
       "discount_percent": 10,
@@ -21400,6 +21397,28 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59706,
+      "name": "CONTROL Resonant",
+      "discount_percent": 0,
+      "original_price": 64800.0,
+      "final_price": 64800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/f56e4312d90c4f89bae53bc0e9ed53b6/6f3ea14524f44c50ab94671a5aba03ed.jpg",
+      "url": "https://www.greenmangaming.com/games/control-resonant-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "RPG",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Remedy Entertainment"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -21623,6 +21642,29 @@
       "review_rank": 0
     },
     {
+      "appid": 61168,
+      "name": "Barotrauma - Home & Harbor Expansion",
+      "discount_percent": 0,
+      "original_price": 21000.0,
+      "final_price": 21000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/97d8acc064fd4c9daa428b80dd0fabf8/06c0b709c8f34130ad5547e628e9c8a5.jpg",
+      "url": "https://www.greenmangaming.com/games/barotrauma-home-and-harbor-expansion-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "인디",
+        "시뮬레이션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Daedalic"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 53536,
       "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
       "discount_percent": 0,
@@ -21684,6 +21726,28 @@
       "developers": [],
       "publishers": [
         "VOID Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59708,
+      "name": "CONTROL Resonant Digital Deluxe Edition",
+      "discount_percent": 0,
+      "original_price": 75800.0,
+      "final_price": 75800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4d9b4ccfb4de4410aae7aaec44a601d5/abd21a5c49604b7a98a8adf3930ea4d4.jpg",
+      "url": "https://www.greenmangaming.com/games/control-resonant-digital-deluxe-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "RPG",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Remedy Entertainment"
       ],
       "review_desc": null,
       "review_rank": 0
