@@ -43542,5 +43542,20 @@
     "publishers": [
       "JOYCITY"
     ]
+  },
+  "2250600": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG",
+      "전략"
+    ],
+    "developers": [
+      "Nippon Ichi Software, Inc.",
+      "Systemsoft beta, Inc."
+    ],
+    "publishers": [
+      "NIS America, Inc."
+    ]
   }
 }

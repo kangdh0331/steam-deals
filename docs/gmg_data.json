@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797544206.0894377,
+  "fetched_at": 1797566816.9341552,
   "deals": [
     {
       "appid": 39339,
@@ -18095,6 +18095,26 @@
       "review_rank": 0
     },
     {
+      "appid": 11100,
+      "name": "Mystery of Unicorn Castle: The Beastmaster",
+      "discount_percent": 84,
+      "original_price": 7600.0,
+      "final_price": 1200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/f058166a18fb42a09d12264f3959ab86/9995e454a56c4403b3e046d344d139a6.jpg",
+      "url": "https://www.greenmangaming.com/games/mystery-of-unicorn-castle-the-beastmaster/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 37663,
       "name": "Borderlands 3: Ultimate Edition",
       "discount_percent": 83,
@@ -21103,26 +21123,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61164,
-      "name": "Cronos: The New Dawn - Final Countdown Edition",
-      "discount_percent": 15,
-      "original_price": 73900.0,
-      "final_price": 62900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/91b207b3765e4ba193ba5f2924721c16/01a62e4a0f3c4c7ea5439fb59b10dae0.jpg",
-      "url": "https://www.greenmangaming.com/games/cronos-the-new-dawn-final-countdown-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bloober Team"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 61038,
       "name": "Dumpster Gang",
       "discount_percent": 12,
@@ -21550,6 +21550,26 @@
       "developers": [],
       "publishers": [
         "Aeternum Game Studios"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 61164,
+      "name": "Cronos: The New Dawn - Final Countdown Edition",
+      "discount_percent": 0,
+      "original_price": 73900.0,
+      "final_price": 73900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/91b207b3765e4ba193ba5f2924721c16/01a62e4a0f3c4c7ea5439fb59b10dae0.jpg",
+      "url": "https://www.greenmangaming.com/games/cronos-the-new-dawn-final-countdown-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bloober Team"
       ],
       "review_desc": null,
       "review_rank": 0
