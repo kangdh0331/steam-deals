@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797595384.1980972,
+  "fetched_at": 1797629942.4381652,
   "deals": [
     {
       "appid": 39339,
@@ -17779,6 +17779,27 @@
       "review_rank": 0
     },
     {
+      "appid": 41281,
+      "name": "HordeCore",
+      "discount_percent": 84,
+      "original_price": 6700.0,
+      "final_price": 1100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/2c5a989bc4394727b5e6d9e27f0bf79b/9674134d06384ca89df22830d2081c5b.jpg",
+      "url": "https://www.greenmangaming.com/games/hordecore-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "META Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 37663,
       "name": "Borderlands 3: Ultimate Edition",
       "discount_percent": 83,
@@ -21076,29 +21097,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61038,
-      "name": "Dumpster Gang",
-      "discount_percent": 12,
-      "original_price": 12500.0,
-      "final_price": 11000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/7214bca283794c1bb57241179b4e2fc3/49c68e35088f40838351fba7376d11cd.jpg",
-      "url": "https://www.greenmangaming.com/games/dumpster-gang-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "시뮬레이션",
-        "인디",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Curve Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 58792,
       "name": "FINAL FANTASY RESONANCE",
       "discount_percent": 10,
@@ -21394,6 +21392,29 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 61038,
+      "name": "Dumpster Gang",
+      "discount_percent": 0,
+      "original_price": 12500.0,
+      "final_price": 12500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/7214bca283794c1bb57241179b4e2fc3/49c68e35088f40838351fba7376d11cd.jpg",
+      "url": "https://www.greenmangaming.com/games/dumpster-gang-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "인디",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "Curve Games"
       ],
       "review_desc": null,
       "review_rank": 0

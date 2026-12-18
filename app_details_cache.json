@@ -43775,5 +43775,31 @@
     "publishers": [
       "Hound13 Inc."
     ]
+  },
+  "5605960": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "전략"
+    ],
+    "developers": [
+      "Lunarch Studios"
+    ],
+    "publishers": [
+      "Lunarch Studios",
+      "983 Interactive"
+    ]
+  },
+  "4183130": {
+    "genres": [
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Blast Furnace Games"
+    ],
+    "publishers": [
+      "Black Lantern Collective"
+    ]
   }
 }

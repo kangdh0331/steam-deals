@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797595384.4405887,
+  "fetched_at": 1797629942.6781726,
   "deals": [
     {
       "appid": 70070000024668,
@@ -591,6 +591,27 @@
       "developers": [
         "CAPCOM CO., LTD."
       ],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000003242,
+      "name": "Mega Man Legacy Collection",
+      "discount_percent": 67,
+      "original_price": 14.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003242/b7be7fdfd42a40c3a763e3c7752d9a40d1d4770c0f0f633fe51dcfdbffd23891",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [],
       "publishers": [
         "CAPCOM"
       ],
@@ -1254,5 +1275,5 @@
       "review_rank": 0
     }
   ],
-  "usd_krw_rate": 1344.58
+  "usd_krw_rate": 1345.05
 }
