@@ -43557,5 +43557,223 @@
     "publishers": [
       "NIS America, Inc."
     ]
+  },
+  "1238060": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "Visceral Games"
+    ],
+    "publishers": [
+      "Electronic Arts"
+    ]
+  },
+  "1954200": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "developers": [
+      "Ember Lab"
+    ],
+    "publishers": [
+      "Ember Lab"
+    ]
+  },
+  "1967430": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ]
+  },
+  "2331020": {
+    "genres": [
+      "액션",
+      "RPG"
+    ],
+    "developers": [
+      "D.A.G Inc."
+    ],
+    "publishers": [
+      "Bandai Namco Entertainment Inc."
+    ]
+  },
+  "645730": {
+    "genres": [
+      "RPG"
+    ],
+    "developers": [
+      "tri-Ace"
+    ],
+    "publishers": [
+      "tri-Ace"
+    ]
+  },
+  "3710840": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Frozen Way"
+    ],
+    "publishers": [
+      "Frozen Way",
+      "Frozen District"
+    ]
+  },
+  "5006850": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "We are"
+    ],
+    "publishers": [
+      "Trapped Inside"
+    ]
+  },
+  "2310700": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "전략"
+    ],
+    "developers": [
+      "Space Onigiri Game LLC"
+    ],
+    "publishers": [
+      "Space Onigiri Game LLC"
+    ]
+  },
+  "3285500": {
+    "genres": [
+      "어드벤처",
+      "인디",
+      "RPG",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "NanBei Studio"
+    ],
+    "publishers": [
+      "Paleo"
+    ]
+  },
+  "4818880": {
+    "genres": [
+      "어드벤처"
+    ],
+    "developers": [
+      "Makura"
+    ],
+    "publishers": [
+      "Shiravune"
+    ]
+  },
+  "3718890": {
+    "genres": [
+      "어드벤처",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "Nestopi Inc."
+    ],
+    "publishers": [
+      "Nestopi Inc."
+    ]
+  },
+  "3788110": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Foxtail Games LLC"
+    ],
+    "publishers": [
+      "Foxtail Games LLC"
+    ]
+  },
+  "5164050": {
+    "genres": [
+      "어드벤처",
+      "시뮬레이션",
+      "스포츠"
+    ],
+    "developers": [
+      "Expansive Worlds"
+    ],
+    "publishers": [
+      "Avalanche Studios"
+    ]
+  },
+  "2481240": {
+    "genres": [
+      "인디",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Dionic Software"
+    ],
+    "publishers": [
+      "Dionic Software"
+    ]
+  },
+  "5165390": {
+    "genres": [
+      "인디",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "AOZ"
+    ],
+    "publishers": [
+      "AOZ"
+    ]
+  },
+  "3558670": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "Crystal Dynamics",
+      "Flying Wild Hog"
+    ],
+    "publishers": [
+      "Amazon Game Studios"
+    ]
+  },
+  "5533100": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "Hound13 Inc."
+    ],
+    "publishers": [
+      "Hound13 Inc."
+    ]
   }
 }
