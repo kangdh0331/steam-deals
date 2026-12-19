@@ -43815,5 +43815,73 @@
       "Brace Yourself Games",
       "Klei Entertainment"
     ]
+  },
+  "1493640": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "DON'T NOD"
+    ],
+    "publishers": [
+      "Focus Entertainment"
+    ]
+  },
+  "2246670": {
+    "genres": [
+      "액션",
+      "RPG"
+    ],
+    "developers": [
+      "DOKIDOKI GROOVEWORKS, Inc."
+    ],
+    "publishers": [
+      "Bandai Namco Entertainment"
+    ]
+  },
+  "5117550": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "캐주얼",
+      "인디",
+      "레이싱"
+    ],
+    "developers": [
+      "GamesMrkt"
+    ],
+    "publishers": [
+      "GamesMrkt"
+    ]
+  },
+  "5489350": {
+    "genres": [
+      "액션",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Exopoint Initiative"
+    ],
+    "publishers": [
+      "Exopoint Initiative"
+    ]
+  },
+  "5744750": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디"
+    ],
+    "developers": [
+      "CABO Studio",
+      "Underdog"
+    ],
+    "publishers": [
+      "Modern Wolf"
+    ]
   }
 }
