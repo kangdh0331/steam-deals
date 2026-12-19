@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797698173.3512335,
+  "fetched_at": 1797713753.4519815,
   "deals": [
     {
       "appid": 70070000024668,
@@ -156,6 +156,73 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000009422,
+      "name": "Gone Home",
+      "discount_percent": 80,
+      "original_price": 14.99,
+      "final_price": 2.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000009422/a00587f10d9c92c54f7efb7176f3fcd64c7990aebf74d670881bf2f30a923833",
+      "url": "https://www.nintendo.com/us/store/products/gone-home-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000041559,
+      "name": "The Pathless",
+      "discount_percent": 80,
+      "original_price": 39.99,
+      "final_price": 7.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000041559/77e75e7ee80fdd17f37b6927aec9272b534cb6ea82ab35633aab392e100934b4",
+      "url": "https://www.nintendo.com/us/store/products/the-pathless-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019940,
+      "name": "Ashen",
+      "discount_percent": 80,
+      "original_price": 39.99,
+      "final_price": 7.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019940/d9ce6223abd17b31a7a82830a86e3073773c1244fc1ebe8d35c00dbb7950e7f9",
+      "url": "https://www.nintendo.com/us/store/products/ashen-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "A44"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000019204,
       "name": "Blazing Beaks",
       "discount_percent": 80,
@@ -287,6 +354,123 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019333,
+      "name": "What Remains of Edith Finch",
+      "discount_percent": 75,
+      "original_price": 19.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019333/818c2472c56b3d6ed9c65b49967ae3e6dff770e1744197b4d6566aafdd94ae18",
+      "url": "https://www.nintendo.com/us/store/products/what-remains-of-edith-finch-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Giant Sparrow"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000014127,
+      "name": "Donut County",
+      "discount_percent": 75,
+      "original_price": 12.99,
+      "final_price": 3.24,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000014127/dc8522ee2630e1dc236dae5f26aaf26ef3ad99dcb1397ee0f90f00f36763c398",
+      "url": "https://www.nintendo.com/us/store/products/donut-county-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "developers": [
+        "Ben Esposito"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019233,
+      "name": "Telling Lies",
+      "discount_percent": 75,
+      "original_price": 19.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019233/04fd6c796909d7da748e00fcacfe49188870a12136afd46736a421ad29ceab51",
+      "url": "https://www.nintendo.com/us/store/products/telling-lies-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Sam Barlow, Furious Bee Limited"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000039333,
+      "name": "The Artful Escape",
+      "discount_percent": 75,
+      "original_price": 19.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000039333/d850db55ab804b82d86499b64fe82d94c4cda641ba5048e9b773c7052b30de42",
+      "url": "https://www.nintendo.com/us/store/products/the-artful-escape-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Beethoven & Dinosaur"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000044936,
+      "name": "A Memoir Blue",
+      "discount_percent": 75,
+      "original_price": 7.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000044936/583519d65d809c07b3b7c49cea223df555aa559ca53cc1a25f01aec2ca2fe9ec",
+      "url": "https://www.nintendo.com/us/store/products/a-memoir-blue-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Cloisters Interactive"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -489,6 +673,75 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000038402,
+      "name": "Twelve Minutes",
+      "discount_percent": 70,
+      "original_price": 24.99,
+      "final_price": 7.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000038402/90b2ae23aeb4056321a9e6171ab5b92c9a454c5cd618bc06708ff3dc36127e8e",
+      "url": "https://www.nintendo.com/us/store/products/twelve-minutes-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Annapurna Interactive"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000053704,
+      "name": "Maquette",
+      "discount_percent": 70,
+      "original_price": 19.99,
+      "final_price": 5.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000053704/b54c63575fc8dda0dc1c1162f12d3e166161385276940eee1ad2611a09719e81",
+      "url": "https://www.nintendo.com/us/store/products/maquette-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Graceful Decay"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000039737,
+      "name": "Hindsight",
+      "discount_percent": 70,
+      "original_price": 14.99,
+      "final_price": 4.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000039737/eff80651b0f92dc7ae4b83cf5573cb759a2f20f2d277a2b56a54813db9bd1386",
+      "url": "https://www.nintendo.com/us/store/products/hindsight-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Joel McDonald"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70070000032000,
       "name": "Rail Route - Complete Edition",
       "discount_percent": 70,
@@ -525,6 +778,29 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000020822,
+      "name": "Florence",
+      "discount_percent": 67,
+      "original_price": 5.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000020822/e5fbf592a1c38354413b77a69d83bad30ee112739b8309096932ab753fed70b6",
+      "url": "https://www.nintendo.com/us/store/products/florence-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Mountains"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -640,6 +916,52 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000001434,
+      "name": "Kentucky Route Zero: TV Edition",
+      "discount_percent": 65,
+      "original_price": 24.99,
+      "final_price": 8.74,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000001434/4032c0be6529fbfb5bc39073f01e4b1b11295e0e6da73ae2c81e751f71d08d3a",
+      "url": "https://www.nintendo.com/us/store/products/kentucky-route-zero-tv-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Cardboard Computer"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000032843,
+      "name": "If Found...",
+      "discount_percent": 65,
+      "original_price": 12.99,
+      "final_price": 4.54,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000032843/82f55cd7054897f2ddcc5ff46ff971c26b1b59763f49523f95b854eebd76a198",
+      "url": "https://www.nintendo.com/us/store/products/if-found-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "DREAMFEEL"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000073810,
       "name": "Boti: Byteland Overclocked",
       "discount_percent": 65,
@@ -701,6 +1023,78 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000037795,
+      "name": "Neon White",
+      "discount_percent": 60,
+      "original_price": 24.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000037795/6cdb85f8a8527c55553b82fd72face10345a44cd8ddb0918d76b7e62860416b0",
+      "url": "https://www.nintendo.com/us/store/products/neon-white-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Shooting"
+      ],
+      "developers": [
+        "Annapurna Interactive"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000014130,
+      "name": "COCOON",
+      "discount_percent": 60,
+      "original_price": 24.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000014130/1157ac1a6f83fbab19942b0bf825964338b353c01d82a25c94fdfd529d22cd2f",
+      "url": "https://www.nintendo.com/us/store/products/cocoon-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Geometric Interactive"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000115642,
+      "name": "to a T",
+      "discount_percent": 60,
+      "original_price": 19.99,
+      "final_price": 7.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000115642/86f9aa452d58267a8ece56ebd5bb1f6ba5e4f1be056901325607cdc0cef32bd6",
+      "url": "https://www.nintendo.com/us/store/products/to-a-t-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Uvula LLC"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -833,6 +1227,149 @@
       "developers": [],
       "publishers": [
         "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000119345,
+      "name": "Stray",
+      "discount_percent": 50,
+      "original_price": 29.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000119345/1af2a8ddbe3597d81d12dfd4828048d9b63a75cfd59ddb63a8ba42b686de1a01",
+      "url": "https://www.nintendo.com/us/store/products/stray-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "BlueTwelve Studio"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000038712,
+      "name": "Outer Wilds",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000038712/f82902db3c1f0b19b1e00c324aba9509c0f9ebec784bcd249e21cffc39151a4e",
+      "url": "https://www.nintendo.com/us/store/products/outer-wilds-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Annapurna Interactive"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000105065,
+      "name": "LEGO® Voyagers",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000105065/f494a76df8cae7940e3a0a2e32d4f81681952fc3ecbd5ed4e2661f9ff3ca0a35",
+      "url": "https://www.nintendo.com/us/store/products/lego-voyagers-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Light Brick Studio"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000123159,
+      "name": "Sayonara Wild Hearts - Nintendo Switch 2 Edition",
+      "discount_percent": 50,
+      "original_price": 12.99,
+      "final_price": 6.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000123159/24b6ad3ac45b7d5e405c3be08f0087e79b10374d8aead0f6d6c5ac110ed856f7",
+      "url": "https://www.nintendo.com/us/store/products/sayonara-wild-hearts-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Music"
+      ],
+      "developers": [
+        "Simogo"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000077981,
+      "name": "Morsels",
+      "discount_percent": 50,
+      "original_price": 14.99,
+      "final_price": 7.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000077981/31dfb472f01de8effad321025d8c308bc1ab3a3f52a76e8e3fe134d400b0f8ff",
+      "url": "https://www.nintendo.com/us/store/products/morsels-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "Furcula"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000124243,
+      "name": "Lorelei and the Laser Eyes - Nintendo Switch 2 Edition",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000124243/53b989f8812af3690204ca1f41a0c9723c94e7ba2d6abfb93ca9663d0548ae9b",
+      "url": "https://www.nintendo.com/us/store/products/lorelei-and-the-laser-eyes-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "developers": [
+        "Simogo"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1030,6 +1567,29 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000111667,
+      "name": "People of Note",
+      "discount_percent": 40,
+      "original_price": 24.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000111667/4b1db1e7e92aec47f458428449a7057fbfb86f0650ab90dd4631e7caaba299f2",
+      "url": "https://www.nintendo.com/us/store/products/people-of-note-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Role playing"
+      ],
+      "developers": [
+        "Iridium Studios"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000104078,
       "name": "Mega Man Star Force Legacy Collection",
       "discount_percent": 40,
@@ -1123,6 +1683,99 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000113916,
+      "name": "Mixtape",
+      "discount_percent": 35,
+      "original_price": 19.99,
+      "final_price": 12.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000113916/2a6c67f6f9a5f46dca8b1d523c23cf93e7386f2584a4235b25a8d3b211a825d5",
+      "url": "https://www.nintendo.com/us/store/products/mixtape-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Beethoven & Dinosaur"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000044948,
+      "name": "Storyteller",
+      "discount_percent": 35,
+      "original_price": 14.99,
+      "final_price": 9.74,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000044948/8d1ab69803b6ff13f86d75ee3bccf93b8d1ca666135175f152ce08bec61d7371",
+      "url": "https://www.nintendo.com/us/store/products/storyteller-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "developers": [],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000114418,
+      "name": "Wanderstop",
+      "discount_percent": 35,
+      "original_price": 24.99,
+      "final_price": 16.24,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000114418/9d3aa8ece6525a54246e8e3d266bff7a214eb418888f8c90d1a760e206280b9b",
+      "url": "https://www.nintendo.com/us/store/products/wanderstop-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "developers": [
+        "Ivy Road"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000114806,
+      "name": "D-topia",
+      "discount_percent": 35,
+      "original_price": 19.99,
+      "final_price": 12.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000114806/0d7f79fe7648e28ce5d99b97587fb6a43001dc8f6724ddb8ede2afed2c5a5d62",
+      "url": "https://www.nintendo.com/us/store/products/d-topia-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "developers": [
+        "Marumittu Games"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70050000056472,
       "name": "Year 2 Character Pass",
       "discount_percent": 35,
@@ -1202,6 +1855,29 @@
       "developers": [],
       "publishers": [
         "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000116556,
+      "name": "Forever Ago",
+      "discount_percent": 20,
+      "original_price": 19.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000116556/59d44d40ef19a810a36f72d6325537bf4082c93769a4cba8871dd7db2bd507ce",
+      "url": "https://www.nintendo.com/us/store/products/forever-ago-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Third Shift"
+      ],
+      "publishers": [
+        "Annapurna Interactive"
       ],
       "review_desc": null,
       "review_rank": 0
