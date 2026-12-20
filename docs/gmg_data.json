@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797766932.6720853,
+  "fetched_at": 1797785643.0514631,
   "deals": [
     {
       "appid": 39339,
@@ -17843,6 +17843,26 @@
       "review_rank": 0
     },
     {
+      "appid": 53809,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "discount_percent": 83,
+      "original_price": 45000.0,
+      "final_price": 7800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
+      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
+      "on_sale": true,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 54667,
       "name": "Toaster Jam",
       "discount_percent": 83,
@@ -17903,27 +17923,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 39282,
-      "name": "Red Dead Redemption 2: Ultimate Edition",
-      "discount_percent": 82,
-      "original_price": 123000.0,
-      "final_price": 22200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d3029d9875cd44d8956945ad7facfeb1/e2cca8b7c06749598f780ad009fc213f.jpg",
-      "url": "https://www.greenmangaming.com/games/red-dead-redemption-2-ultimate-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Rockstar Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -18414,6 +18413,27 @@
       "review_rank": 0
     },
     {
+      "appid": 39282,
+      "name": "Red Dead Redemption 2: Ultimate Edition",
+      "discount_percent": 80,
+      "original_price": 123000.0,
+      "final_price": 24600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d3029d9875cd44d8956945ad7facfeb1/e2cca8b7c06749598f780ad009fc213f.jpg",
+      "url": "https://www.greenmangaming.com/games/red-dead-redemption-2-ultimate-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Rockstar Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 57085,
       "name": "Ghost Keeper",
       "discount_percent": 80,
@@ -18518,26 +18538,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 53809,
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "discount_percent": 80,
-      "original_price": 45000.0,
-      "final_price": 9000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
-      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
-      "on_sale": true,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -18979,28 +18979,6 @@
       "on_sale": true,
       "genres": [
         "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 55218,
-      "name": "Borderlands 4",
-      "discount_percent": 72,
-      "original_price": 84800.0,
-      "final_price": 23800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/92aa0dc933d1406dbd59724f78ca8db4/585352f28fa64db0b71b583f76f752d7.jpg",
-      "url": "https://www.greenmangaming.com/games/borderlands-4-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "RPG",
-        "어드벤처"
       ],
       "developers": [],
       "publishers": [
@@ -19454,6 +19432,28 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 55218,
+      "name": "Borderlands 4",
+      "discount_percent": 67,
+      "original_price": 84800.0,
+      "final_price": 28000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/92aa0dc933d1406dbd59724f78ca8db4/585352f28fa64db0b71b583f76f752d7.jpg",
+      "url": "https://www.greenmangaming.com/games/borderlands-4-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "RPG",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
