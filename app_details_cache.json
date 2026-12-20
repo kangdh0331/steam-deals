@@ -43979,5 +43979,32 @@
     "publishers": [
       "TARK"
     ]
+  },
+  "3399660": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "NorthStarLight"
+    ],
+    "publishers": [
+      "NorthStarLight"
+    ]
+  },
+  "5533090": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "Hound13 Inc."
+    ],
+    "publishers": [
+      "Hound13 Inc."
+    ]
   }
 }
