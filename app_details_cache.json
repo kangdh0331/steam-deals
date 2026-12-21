@@ -44069,5 +44069,55 @@
     "publishers": [
       "IconDeck Team"
     ]
+  },
+  "2738630": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "Aspyr Media"
+    ],
+    "publishers": [
+      "Aspyr Media"
+    ]
+  },
+  "1648532": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "RocketWerkz"
+    ],
+    "publishers": [
+      "RocketWerkz"
+    ]
+  },
+  "4388120": {
+    "genres": [
+      "시뮬레이션"
+    ],
+    "developers": [
+      "TeamSsoiSsoseu"
+    ],
+    "publishers": [
+      "TeamSsoiSsoseu"
+    ]
+  },
+  "4990940": {
+    "genres": [
+      "인디"
+    ],
+    "developers": [
+      "Sykes Games",
+      "Nightmare Studios"
+    ],
+    "publishers": [
+      "Sykes Games",
+      "Nightmare Studios"
+    ]
   }
 }
