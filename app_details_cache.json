@@ -44021,5 +44021,53 @@
     "publishers": [
       "Thera Interactive"
     ]
+  },
+  "287390": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "4A Games"
+    ],
+    "publishers": [
+      "Deep Silver"
+    ]
+  },
+  "610370": {
+    "genres": [
+      "전략"
+    ],
+    "developers": [
+      "Mimimi Games"
+    ],
+    "publishers": [
+      "THQ Nordic"
+    ]
+  },
+  "3255380": {
+    "genres": [
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "ASHIBI Co., Ltd.",
+      "GAME ARTS Co., Ltd."
+    ],
+    "publishers": [
+      "GungHo Online Entertainment America, Inc."
+    ]
+  },
+  "5494780": {
+    "genres": [
+      "디자인과 일러스트레이션",
+      "유틸리티",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "IconDeck Team"
+    ],
+    "publishers": [
+      "IconDeck Team"
+    ]
   }
 }
