@@ -44250,5 +44250,31 @@
     "publishers": [
       "KOEI TECMO GAMES CO., LTD."
     ]
+  },
+  "1815780": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "레이싱",
+      "스포츠",
+      "무료 플레이"
+    ],
+    "developers": [
+      "Gameloft"
+    ],
+    "publishers": [
+      "Gameloft"
+    ]
+  },
+  "5590380": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "Embark Studios"
+    ],
+    "publishers": [
+      "Embark Studios"
+    ]
   }
 }

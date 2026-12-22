@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1797946480.3692193,
+  "fetched_at": 1797979619.236502,
   "deals": [
     {
       "appid": 39339,
@@ -17908,28 +17908,6 @@
       "review_rank": 0
     },
     {
-      "appid": 53819,
-      "name": "The Elder Scrolls V: Skyrim VR",
-      "discount_percent": 82,
-      "original_price": 69000.0,
-      "final_price": 12200.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/63f49dc993e24a3faeb2060eced3ae62/65214b34d30145839e96caa1d05b6c24.jpg",
-      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-vr-pc/",
-      "on_sale": true,
-      "genres": [
-        "RPG",
-        "어드벤처",
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 40595,
       "name": "Tiny Tina's Wonderlands",
       "discount_percent": 82,
@@ -18369,6 +18347,28 @@
       "developers": [],
       "publishers": [
         "Gaming Factory"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 53819,
+      "name": "The Elder Scrolls V: Skyrim VR",
+      "discount_percent": 80,
+      "original_price": 69000.0,
+      "final_price": 13800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/63f49dc993e24a3faeb2060eced3ae62/65214b34d30145839e96caa1d05b6c24.jpg",
+      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-vr-pc/",
+      "on_sale": true,
+      "genres": [
+        "RPG",
+        "어드벤처",
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
       ],
       "review_desc": null,
       "review_rank": 0
