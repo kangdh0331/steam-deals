@@ -1,6 +1,48 @@
 {
-  "fetched_at": 1797862978.2225158,
+  "fetched_at": 1797898001.7930021,
   "deals": [
+    {
+      "appid": 70010000016897,
+      "name": "The Talos Principle: Deluxe Edition",
+      "discount_percent": 92,
+      "original_price": 29.99,
+      "final_price": 2.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000016897/dd52c1e379d9ee36eee645fca279872829958ceb2f6d88d9e217d3bef42aaeb6",
+      "url": "https://www.nintendo.com/us/store/products/the-talos-principle-deluxe-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Croteam"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000030830,
+      "name": "MLB® The Show™ 26 - Digital Deluxe Edition",
+      "discount_percent": 90,
+      "original_price": 99.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000030830/1bd4a519ec12ca8a31afcb9bb8e42da3d01248efb3f25199db0164d732c9328a",
+      "url": "https://www.nintendo.com/us/store/products/mlb-the-show-26-digital-deluxe-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "MLBAM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
     {
       "appid": 70070000024668,
       "name": "Metamoprhosis + What the Duck Bundle",
@@ -24,6 +66,54 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000011556,
+      "name": "Broforce",
+      "discount_percent": 87,
+      "original_price": 14.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000011556/3dd7742421b2e10cc9e640284fa45f7cef5cd51dfaffb38eea7b8b6efa06ea6b",
+      "url": "https://www.nintendo.com/us/store/products/broforce-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "Free Lives"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000017137,
+      "name": "The Swords of Ditto: Mormo's Curse",
+      "discount_percent": 87,
+      "original_price": 14.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000017137/5b313ae039129343ace14c05a2e3eac89a411666ce6ab584daea085cfad296c4",
+      "url": "https://www.nintendo.com/us/store/products/the-swords-of-ditto-mormos-curse-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "onebitbeyond"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000054279,
       "name": "Gamedec - Definitive Edition",
       "discount_percent": 87,
@@ -41,6 +131,25 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000032074,
+      "name": "FINAL FANTASY VII REBIRTH Digital Deluxe Edition",
+      "discount_percent": 85,
+      "original_price": 69.99,
+      "final_price": 10.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000032074/70a52793fabd75c01580b945597cb4f623deab21280189a093e449049687ee9d",
+      "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-rebirth-digital-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -69,6 +178,78 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000002362,
+      "name": "Pikuniku",
+      "discount_percent": 85,
+      "original_price": 12.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000002362/2402b54c5eb8da2a1445184509957ae5b6b6bfedd2ba26fe309dd222df91f5ef",
+      "url": "https://www.nintendo.com/us/store/products/pikuniku-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Arnaud De Bock, Rémi Forcadell, Alan Zucconi, Calum Bowen"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000014006,
+      "name": "GRIS",
+      "discount_percent": 85,
+      "original_price": 16.99,
+      "final_price": 2.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000014006/bc4e849ea0ca47cffd0437b56ee9a80fbaf917d49d867f8bbf93e7106e46c1a3",
+      "url": "https://www.nintendo.com/us/store/products/gris-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Puzzle"
+      ],
+      "developers": [
+        "Nomada Studio"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000020948,
+      "name": "CARRION ",
+      "discount_percent": 85,
+      "original_price": 19.99,
+      "final_price": 2.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000020948/d11860780286bcd035ad43f6cefa6e84f42c4cf5dc8d28e2dfaf89d286dfc989",
+      "url": "https://www.nintendo.com/us/store/products/carrion-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Phobia Game Studio"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000018860,
       "name": "Bee Simulator",
       "discount_percent": 85,
@@ -91,6 +272,29 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000020090,
+      "name": "Hotline Miami Collection",
+      "discount_percent": 84,
+      "original_price": 24.99,
+      "final_price": 3.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000020090/cf4b2c6d6cbeb0ce3caa07a04697b202d8a4d8383e25834882b6a5bbadc0c5b9",
+      "url": "https://www.nintendo.com/us/store/products/hotline-miami-collection-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Dennaton Games"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000020694,
       "name": "Metamorphosis",
       "discount_percent": 84,
@@ -108,6 +312,125 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000002862,
+      "name": "Enter the Gungeon",
+      "discount_percent": 83,
+      "original_price": 14.99,
+      "final_price": 2.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000002862/9b272d28f76ef9ade4d919f670f56eb73836d42a76daa1a9a342c962c9dfd377",
+      "url": "https://www.nintendo.com/us/store/products/enter-the-gungeon-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "Dodge Roll"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000046941,
+      "name": "Death's Door",
+      "discount_percent": 83,
+      "original_price": 19.99,
+      "final_price": 3.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000046941/1bd971db9b44f6cd0b0293392fb97d33055786bd9db98d8353aed65ff5f192a5",
+      "url": "https://www.nintendo.com/us/store/products/deaths-door-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Acid Nerve"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000041968,
+      "name": "Loop Hero",
+      "discount_percent": 83,
+      "original_price": 14.99,
+      "final_price": 2.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000041968/29516f2f693790d431e2e8ae297f85d5d11b75337b8be14f1c052beb0425c065",
+      "url": "https://www.nintendo.com/us/store/products/loop-hero-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Role playing",
+        "Strategy"
+      ],
+      "developers": [
+        "Four Quarters"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000012124,
+      "name": "My Friend Pedro",
+      "discount_percent": 83,
+      "original_price": 19.99,
+      "final_price": 3.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000012124/5fbccdf978666ba8f07b95b42f098ae32d072e553e1d5054c19981397d40523f",
+      "url": "https://www.nintendo.com/us/store/products/my-friend-pedro-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "DeadToast Entertainment"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000012840,
+      "name": "The Messenger",
+      "discount_percent": 83,
+      "original_price": 19.99,
+      "final_price": 3.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000012840/df0eb163676a4e1c3059dc3a9cee00e77563250a61f834c726346007b5a3a9fd",
+      "url": "https://www.nintendo.com/us/store/products/the-messenger-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Sabotage Studio"
+      ],
+      "publishers": [
+        "Devolver Digital"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -151,6 +474,47 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000030729,
+      "name": "FINAL FANTASY VII REMAKE INTERGRADE Digital Deluxe Edition",
+      "discount_percent": 80,
+      "original_price": 59.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000030729/58905ba6f43df0cc84b722cb9e6f137dbd115e08a5c691d111f567bf8c84e130",
+      "url": "https://www.nintendo.com/us/store/products/final-fantasy-vii-remake-intergrade-digital-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000039245,
+      "name": "RICO: London",
+      "discount_percent": 80,
+      "original_price": 49.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000039245/0db50e0246f9403fec7fd0f528fb7a2f741648aa221ea4d32942c7f6fe3e4430",
+      "url": "https://www.nintendo.com/us/store/products/rico-london-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -218,6 +582,53 @@
       ],
       "publishers": [
         "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000027969,
+      "name": "Exit the Gungeon",
+      "discount_percent": 80,
+      "original_price": 9.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000027969/ae133ae2434bc2197cb98aecd416f04f204f70230e3c775e9e8da427d4568501",
+      "url": "https://www.nintendo.com/us/store/products/exit-the-gungeon-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "Dodge Roll"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000062052,
+      "name": "Bleak Sword DX",
+      "discount_percent": 80,
+      "original_price": 9.99,
+      "final_price": 1.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000062052/0bed702620d99fe9b39df641f3479509a108ab7c2992573abf7444796a7b8c73",
+      "url": "https://www.nintendo.com/us/store/products/bleak-sword-dx-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "more8bit"
+      ],
+      "publishers": [
+        "Devolver Digital"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -354,6 +765,96 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019384,
+      "name": "Spyro™ Reignited Trilogy",
+      "discount_percent": 75,
+      "original_price": 39.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019384/49a855384aa8569dc6b8fe961cb358a7dc161f55204b0b1cfad226a6a0871891",
+      "url": "https://www.nintendo.com/us/store/products/spyro-reignited-trilogy-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Toys for Bob"
+      ],
+      "publishers": [
+        "Activision"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000014384,
+      "name": "Mario + Rabbids® Sparks of Hope Gold Edition",
+      "discount_percent": 75,
+      "original_price": 89.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000014384/5fba48700f29be012c0448ee94caf2569663906214cf7f32a9239073cad4a40f",
+      "url": "https://www.nintendo.com/us/store/products/mario-plus-rabbids-sparks-of-hope-gold-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000044922,
+      "name": "Disco Elysium - The Final Cut",
+      "discount_percent": 75,
+      "original_price": 39.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000044922/df5237749af09dda942147e22f49a0118b98fa7b5081cf53b31e1bd6530e7a23",
+      "url": "https://www.nintendo.com/us/store/products/disco-elysium-the-final-cut-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Role playing"
+      ],
+      "developers": [
+        "ZA/UM"
+      ],
+      "publishers": [
+        "ZA/UM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000020350,
+      "name": "Borderlands Collection: Pandora’s Box",
+      "discount_percent": 75,
+      "original_price": 149.99,
+      "final_price": 37.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000020350/6e72df6e2213cfd6074739ac51c07caaaec9067f17152758b6a8028f42468f68",
+      "url": "https://www.nintendo.com/us/store/products/borderlands-collection-pandoras-box-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Role playing",
+        "Shooting"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -565,6 +1066,54 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000051034,
+      "name": "Inscryption",
+      "discount_percent": 75,
+      "original_price": 19.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000051034/5f1d65045ab88c401b8dbfda3f447eb2c2064bf1815ca966a4265c31dfcd9b68",
+      "url": "https://www.nintendo.com/us/store/products/inscryption-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Tabletop"
+      ],
+      "developers": [
+        "Daniel Mullins Games"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000055498,
+      "name": "The Plucky Squire",
+      "discount_percent": 75,
+      "original_price": 29.99,
+      "final_price": 7.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000055498/11a60d909626cd6e371f75f682e77dbf0ca89e3da953467444ea6631b982aef3",
+      "url": "https://www.nintendo.com/us/store/products/the-plucky-squire-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "All Possible Futures"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000089846,
       "name": "Chernobylite Premium Edition",
       "discount_percent": 75,
@@ -630,6 +1179,52 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000053425,
+      "name": "Return to Monkey Island",
+      "discount_percent": 72,
+      "original_price": 24.99,
+      "final_price": 6.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000053425/9bfde0af137fb924e3a2c76c0560af371842f13b1156a66795e180ca4b4073c2",
+      "url": "https://www.nintendo.com/us/store/products/return-to-monkey-island-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Terrible Toybox"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000064689,
+      "name": "The Cosmic Wheel Sisterhood",
+      "discount_percent": 72,
+      "original_price": 17.99,
+      "final_price": 4.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000064689/973ab2c6721823ebec26ec3a30a84b6cb5021a3cf36bf059901560caee9fde86",
+      "url": "https://www.nintendo.com/us/store/products/the-cosmic-wheel-sisterhood-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Deconstructeam"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000064195,
       "name": "Everdream Valley ",
       "discount_percent": 72,
@@ -668,6 +1263,73 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000043147,
+      "name": "Persona 5 Royal",
+      "discount_percent": 70,
+      "original_price": 59.99,
+      "final_price": 17.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000043147/684bd8b00abcbf6dd122727a27c01a337f667bef825f4f4662efad9854b72fd4",
+      "url": "https://www.nintendo.com/us/store/products/persona-5-royal-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Role playing"
+      ],
+      "developers": [
+        "Atlus"
+      ],
+      "publishers": [
+        "SEGA"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000054665,
+      "name": "Blazing Strike",
+      "discount_percent": 70,
+      "original_price": 39.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000054665/1731032f668ec78fa5a541eb4c915b4dc6e53c43246d68c1a227bc6768ef71bf",
+      "url": "https://www.nintendo.com/us/store/products/blazing-strike-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Fighting"
+      ],
+      "developers": [
+        "RareBreed Makes Games"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000040012,
+      "name": "Undernauts: Labyrinth of Yomi",
+      "discount_percent": 70,
+      "original_price": 59.99,
+      "final_price": 17.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000040012/ebd0dbc6b757eaaffb24064f5cabbb04b4fcaa6e2c751329c310c536e47faff7",
+      "url": "https://www.nintendo.com/us/store/products/undernauts-labyrinth-of-yomi-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Role playing"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -737,6 +1399,30 @@
       ],
       "publishers": [
         "Annapurna Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000104906,
+      "name": "Possessor(s)",
+      "discount_percent": 70,
+      "original_price": 9.99,
+      "final_price": 2.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000104906/352b0b653b92561708c89b72b99ab3261e295dd9498ea08b16b933898f259b1e",
+      "url": "https://www.nintendo.com/us/store/products/possessor-s-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Heart Machine"
+      ],
+      "publishers": [
+        "Devolver Digital"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1028,6 +1714,475 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000095547,
+      "name": "Cyberpunk 2077: Ultimate Edition",
+      "discount_percent": 60,
+      "original_price": 69.99,
+      "final_price": 27.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000095547/f172668ac499434b33917199f2021f753d42b73862d76d3c93d04a474dade847",
+      "url": "https://www.nintendo.com/us/store/products/cyberpunk-2077-ultimate-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Role playing",
+        "Shooting"
+      ],
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "publishers": [
+        "CD PROJEKT RED"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036530,
+      "name": "EA SPORTS FC™ 27 Ultimate Edition",
+      "discount_percent": 60,
+      "original_price": 99.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000036530/9e3c31bf1e047bd9e71fe68316e476b1737d136ec0b92a505f9fb2becdcf51d4",
+      "url": "https://www.nintendo.com/us/store/products/ea-sports-fc-27-ultimate-edition-70070000036530-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036463,
+      "name": "EA SPORTS FC™ 27 Ultimate Edition",
+      "discount_percent": 60,
+      "original_price": 89.99,
+      "final_price": 35.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000036463/5ca70a5faf834247f3e4813da0c1331fc68eed4a4aea32b9ba55e0003daacab2",
+      "url": "https://www.nintendo.com/us/store/products/ea-sports-fc-27-ultimate-edition-70070000036463-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000034128,
+      "name": "EA SPORTS™ Madden NFL 27 Deluxe Edition",
+      "discount_percent": 60,
+      "original_price": 99.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000034128/1ea18185d9449eee752737fc5940031700e36ec1d8dd43316f3b75d57048461a",
+      "url": "https://www.nintendo.com/us/store/products/ea-sports-madden-nfl-27-deluxe-edition-70070000034128-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033144,
+      "name": "WWE 2K26 Monday Night War Edition",
+      "discount_percent": 60,
+      "original_price": 149.99,
+      "final_price": 59.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000033144/a8765bbf05dff0e73e3ae13686194f701b01b4c6cf2f814190ecd1e4cb467180",
+      "url": "https://www.nintendo.com/us/store/products/wwe-2k26-monday-night-war-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "2K"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000095695,
+      "name": "DOKAPON! Sword of Fury",
+      "discount_percent": 60,
+      "original_price": 24.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000095695/bd5bb5d45f97bcfedf1a7d1352c707290fe702b2d56d4465e791adc9ba45c3fd",
+      "url": "https://www.nintendo.com/us/store/products/dokapon-sword-of-fury-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [],
+      "publishers": [
+        "Sting"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000045182,
+      "name": "NieR:Automata The End of YoRHa Edition",
+      "discount_percent": 60,
+      "original_price": 39.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045182/74fb568c43f9c43895db89d4ebb2b510894de7141b066b953aebda427a46af87",
+      "url": "https://www.nintendo.com/us/store/products/nier-automata-the-end-of-yorha-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing",
+        "Shooting"
+      ],
+      "developers": [
+        "Virtuos"
+      ],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000095215,
+      "name": "Yakuza 0 Director's Cut",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000095215/4143fb5796c4d7fbd66872693dc1ec0223570237f2ae463ff9b847b2980e37f8",
+      "url": "https://www.nintendo.com/us/store/products/yakuza-0-directors-cut-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Ryu Ga Gotoku Studio"
+      ],
+      "publishers": [
+        "SEGA"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000102005,
+      "name": "Yakuza Kiwami 3 & Dark Ties",
+      "discount_percent": 60,
+      "original_price": 59.99,
+      "final_price": 23.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000102005/0ffd828bc2e8909d2e87d0c2aeb6af766ef840b3ad74dabd6485dd6c12d95c31",
+      "url": "https://www.nintendo.com/us/store/products/yakuza-kiwami-3-and-dark-ties-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "SEGA"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000002090,
+      "name": "Crash Bandicoot™ N. Sane Trilogy",
+      "discount_percent": 60,
+      "original_price": 39.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000002090/ecfc64f339579b17ed8d12d5bdb4acd0cad2811cb2ff7dd0a02ce7e512c2d26a",
+      "url": "https://www.nintendo.com/us/store/products/crash-bandicoot-n-sane-trilogy-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Toys For Bob"
+      ],
+      "publishers": [
+        "Activision"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000060795,
+      "name": "YGGDRA UNION ~WE'LL NEVER FIGHT ALONE~",
+      "discount_percent": 60,
+      "original_price": 24.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000060795/27d6ddbd92bfd130b6787b4172d463ae34b173b44eae7436f99db5212945fd2d",
+      "url": "https://www.nintendo.com/us/store/products/yggdra-union-well-never-fight-alone-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Role playing",
+        "Strategy"
+      ],
+      "developers": [
+        "STING"
+      ],
+      "publishers": [
+        "Sting"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000078609,
+      "name": "Tokyo Xanadu eX+",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000078609/fb58abeecbe76b3d85a10b3d6119e03fd5456d296507799c135abf056132d7a1",
+      "url": "https://www.nintendo.com/us/store/products/tokyo-xanadu-ex-plus-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing",
+        "Simulation"
+      ],
+      "developers": [
+        "Falcom"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000088177,
+      "name": "Despera Drops",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000088177/e2f3b300859259c76c57a1252cf636e7bc6acd35911efdfefc77b5388b6dcf40",
+      "url": "https://www.nintendo.com/us/store/products/despera-drops-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "D3 Publisher"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000011319,
+      "name": "Spirit Hunter: Death Mark",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000011319/8127ec5888831aed55fb97dfa0d7ad7ed040c042c6c00e866a2b1ed18655afb4",
+      "url": "https://www.nintendo.com/us/store/products/spirit-hunter-death-mark-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Experience"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019639,
+      "name": "Spirit Hunter: NG",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019639/56655ba5389d40fa6a34ab5606f9e9d75edfcb60db124a5ef63c40ea143413d3",
+      "url": "https://www.nintendo.com/us/store/products/spirit-hunter-ng-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000068315,
+      "name": "Spirit Hunter: Death Mark II",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000068315/fa4ee109ff4ea4fa88c2fa1c997e8180745202f2163388db889f7594a76eb57d",
+      "url": "https://www.nintendo.com/us/store/products/spirit-hunter-death-mark-ii-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "EXPERIENCE"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000079020,
+      "name": "Tales from Toyotoki: Arrival of the Witch",
+      "discount_percent": 60,
+      "original_price": 29.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000079020/4bc3aeaba6ad1edba0b0a02707bbfc2bac194754d9e8b1a2719aa14cf2314f83",
+      "url": "https://www.nintendo.com/us/store/products/tales-from-toyotoki-arrival-of-the-witch-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "KEMCO"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000074312,
+      "name": "Radiant Tale -Fanfare!-",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074312/4a3330246736cffc8764b9b3233fb7daf4f995d98af4d385db63bfc8af4b5710",
+      "url": "https://www.nintendo.com/us/store/products/radiant-tale-fanfare-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000019638,
+      "name": "Ghost Parade",
+      "discount_percent": 60,
+      "original_price": 39.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019638/131c1df34a8f45acac9711cf51a789e236d7846e1de2b0c9865b5476bb0e6bd4",
+      "url": "https://www.nintendo.com/us/store/products/ghost-parade-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Lentera Nusantara Studio Corporation"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000049491,
+      "name": "Paradigm Paradox",
+      "discount_percent": 60,
+      "original_price": 49.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000049491/04d3e0a205499ef175bcd699b1a0929995d896b1b5a9afe57a72f58077018dfc",
+      "url": "https://www.nintendo.com/us/store/products/paradigm-paradox-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000039939,
+      "name": "Fishing Fighters",
+      "discount_percent": 60,
+      "original_price": 19.99,
+      "final_price": 7.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000039939/166fd07abd47cbbdef2bf80558ca85c2358378e9942fd1a0e61d5f1b5375ee1b",
+      "url": "https://www.nintendo.com/us/store/products/fishing-fighters-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Sports"
+      ],
+      "developers": [
+        "Lategra"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000037795,
       "name": "Neon White",
       "discount_percent": 60,
@@ -1169,6 +2324,67 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000089058,
+      "name": "Vagrus - The Riven Realms",
+      "discount_percent": 60,
+      "original_price": 29.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000089058/847828053c6512a175939928da5db0795a20eb8647cd3eb86112ed2d7b13b85e",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure",
+        "Role playing",
+        "Simulation"
+      ],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70050000055971,
+      "name": "Vagrus - The Riven Realms Patronage Pack",
+      "discount_percent": 60,
+      "original_price": 9.99,
+      "final_price": 3.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70050000055971/d385012aae7829efca29a46301aead71b1d52072bbfd612826e819395a315333",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-patronage-pack-70050000055971-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70050000055975,
+      "name": "Vagrus - The Riven Realms Soundtrack",
+      "discount_percent": 60,
+      "original_price": 9.99,
+      "final_price": 3.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70050000055975/19d50e76b3b8840d3209436ce74781ad441c5043483c390041da158d648cc565",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-soundtrack-70050000055975-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000088140,
       "name": "W.A.N.D. Project",
       "discount_percent": 60,
@@ -1210,6 +2426,25 @@
       "review_rank": 0
     },
     {
+      "appid": 70070000034017,
+      "name": "Neva - Complete Edition",
+      "discount_percent": 57,
+      "original_price": 21.99,
+      "final_price": 9.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000034017/eef760cdde836ffc563a6ca51299d5088a2ff660dfc27873ef6ae2030e551385",
+      "url": "https://www.nintendo.com/us/store/products/neva-complete-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70070000036215,
       "name": "Mega Man Cyber Wave Pack",
       "discount_percent": 55,
@@ -1227,6 +2462,511 @@
       "developers": [],
       "publishers": [
         "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000089697,
+      "name": "Shotgun Cop Man",
+      "discount_percent": 55,
+      "original_price": 9.99,
+      "final_price": 4.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000089697/5d1b0aa080dc7fa9adb0477326da0d4e50161841c961f0d6b837f61d7e9a26de",
+      "url": "https://www.nintendo.com/us/store/products/shotgun-cop-man-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "DeadToast Entertainment"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033321,
+      "name": "Cult of the Lamb: The One Who Waits",
+      "discount_percent": 51,
+      "original_price": 59.99,
+      "final_price": 29.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000033321/6dcdad746a8ffe62bcb3378ee7bf0e0bd5c68ef10f7dc83abaebd398b3e1b66c",
+      "url": "https://www.nintendo.com/us/store/products/cult-of-the-lamb-the-one-who-waits-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000103193,
+      "name": "The Elder Scrolls V: Skyrim Anniversary Edition",
+      "discount_percent": 50,
+      "original_price": 59.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000103193/d9fa0e5b90ecb609a8f571e1f33bc58be9a0aa889157a0cb4ec414929b568340",
+      "url": "https://www.nintendo.com/us/store/products/the-elder-scrolls-v-skyrim-anniversary-edition-70010000103193-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "Bethesda Game Studios"
+      ],
+      "publishers": [
+        "Bethesda"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000015127,
+      "name": "The Elder Scrolls V: Skyrim Anniversary Edition",
+      "discount_percent": 50,
+      "original_price": 59.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000015127/aaf834471a446c24bdda7087a365fd2a3b7b9ef3f2b6e8bc41849cf02f2b238f",
+      "url": "https://www.nintendo.com/us/store/products/the-elder-scrolls-v-skyrim-anniversary-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Bethesda"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000104137,
+      "name": "Sonic Racing: CrossWorlds - Nintendo Switch™ 2 Edition",
+      "discount_percent": 50,
+      "original_price": 39.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000104137/5156703cdcb74e9d56ea8bfcac1b151dd12eb3b4eebe63375c0b70dbc1d5838a",
+      "url": "https://www.nintendo.com/us/store/products/sonic-racing-crossworlds-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Racing"
+      ],
+      "developers": [
+        "SONIC TEAM"
+      ],
+      "publishers": [
+        "SEGA"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000109159,
+      "name": "Hello Kitty Island Adventure Nintendo Switch 2 Edition",
+      "discount_percent": 50,
+      "original_price": 49.99,
+      "final_price": 24.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000109159/b0ca2045b2a2f46b7c7ec8251c164daa6102201dacdae8b91ac2120074f7d810",
+      "url": "https://www.nintendo.com/us/store/products/hello-kitty-island-adventure-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "developers": [
+        "Sunblink"
+      ],
+      "publishers": [
+        "Sunblink"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000074491,
+      "name": "Hello Kitty Island Adventure",
+      "discount_percent": 50,
+      "original_price": 39.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074491/9bc84933536e86209d90a2ce46ddcd5d5a8782156b9d636febd1057f49eae629",
+      "url": "https://www.nintendo.com/us/store/products/hello-kitty-island-adventure-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "developers": [
+        "Sunblink"
+      ],
+      "publishers": [
+        "Sunblink"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000109038,
+      "name": "Blue Prince",
+      "discount_percent": 50,
+      "original_price": 29.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000109038/b981f7ef5d2df071e77e83bbe6ded66110931ecdb62571ad2086d5523bf4af06",
+      "url": "https://www.nintendo.com/us/store/products/blue-prince-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Dogubomb"
+      ],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000036428,
+      "name": "Spelunky 2",
+      "discount_percent": 50,
+      "original_price": 19.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000036428/5e2d777fa1459be3a152807b4c3e781bdee3813fba4d0facf9ec599197312084",
+      "url": "https://www.nintendo.com/us/store/products/spelunky-2-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "BlitWorks"
+      ],
+      "publishers": [
+        "Mossmouth"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000073072,
+      "name": "Nine Sols",
+      "discount_percent": 50,
+      "original_price": 29.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000073072/ff59ee3c049bdcd8df8e299a63464662880db710c07017a2bc56468a5f3b4424",
+      "url": "https://www.nintendo.com/us/store/products/nine-sols-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "RED CANDLE GAMES"
+      ],
+      "publishers": [
+        "RED CANDLE GAMES"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000045589,
+      "name": "TUNIC",
+      "discount_percent": 50,
+      "original_price": 29.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045589/acb37bc0c52cf0efc43615d0bd5d927034e95a9409fe4a63c88bda465e5bd4ca",
+      "url": "https://www.nintendo.com/us/store/products/tunic-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Isometricorp Games LTD"
+      ],
+      "publishers": [
+        "Finji"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000045561,
+      "name": "Chicory: A Colorful Tale",
+      "discount_percent": 50,
+      "original_price": 19.99,
+      "final_price": 9.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045561/8279c19cc173e820387b77d1e33e8a6eaf8db48366c910bdc8e3823d126f399e",
+      "url": "https://www.nintendo.com/us/store/products/chicory-a-colorful-tale-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure"
+      ],
+      "developers": [
+        "Finji"
+      ],
+      "publishers": [
+        "Finji"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000083864,
+      "name": "Wander Stars",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000083864/e45719e59937abe8bf0276c063bfa00c851e6581df9ddeb22cd6ab006417910f",
+      "url": "https://www.nintendo.com/us/store/products/wander-stars-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Role playing",
+        "Strategy"
+      ],
+      "developers": [
+        "Paper Castle Games"
+      ],
+      "publishers": [
+        "Fellow Traveller"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000125791,
+      "name": "Citizen Sleeper 2: Starward Vector – Nintendo Switch™ 2 Edition",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000125791/f616b9a36bf64102d8a807751f7891737ca8e29535506f47be65c9d2fd3f04c8",
+      "url": "https://www.nintendo.com/us/store/products/citizen-sleeper-2-starward-vector-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Jump Over the Age"
+      ],
+      "publishers": [
+        "Fellow Traveller"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000082746,
+      "name": "Citizen Sleeper 2: Starward Vector",
+      "discount_percent": 50,
+      "original_price": 24.99,
+      "final_price": 12.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000082746/31090b492494ae8ebd2e475b550abd4b486f3f54530f7a336ce6de440c8f5ef5",
+      "url": "https://www.nintendo.com/us/store/products/citizen-sleeper-2-starward-vector-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Jump Over the Age"
+      ],
+      "publishers": [
+        "Fellow Traveller"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000076263,
+      "name": "KILL KNIGHT",
+      "discount_percent": 50,
+      "original_price": 14.99,
+      "final_price": 7.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000076263/0b213ca1be125a7309ed8a8ead42459e757bbf51fc2dd550b732e3cb4dc63efd",
+      "url": "https://www.nintendo.com/us/store/products/kill-knight-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "PlaySide Studios"
+      ],
+      "publishers": [
+        "PlaySide"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000124568,
+      "name": "Sea of Stars",
+      "discount_percent": 50,
+      "original_price": 34.99,
+      "final_price": 17.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000124568/c02135d2e0cc662cbad04e4df69f8142058885e0720840e979059ea75fbbc77f",
+      "url": "https://www.nintendo.com/us/store/products/sea-of-stars-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Adventure",
+        "Role playing"
+      ],
+      "developers": [
+        "Sabotage Studio"
+      ],
+      "publishers": [
+        "Sabotage Studio"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000046189,
+      "name": "Sea of Stars",
+      "discount_percent": 50,
+      "original_price": 34.99,
+      "final_price": 17.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000046189/ad043f8d1e46aa04cc72b80c3fe3b463f298a8adf369a3216a9d6adbaafc01d8",
+      "url": "https://www.nintendo.com/us/store/products/sea-of-stars-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Role playing"
+      ],
+      "developers": [
+        "Sabotage Studio"
+      ],
+      "publishers": [
+        "Sabotage Studio"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000029618,
+      "name": "Persona 3 Reload Digital Deluxe Edition",
+      "discount_percent": 50,
+      "original_price": 69.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000029618/656c5fa11f8a61c310bdd158504bd019ac3ea15a7118f884901870724999694a",
+      "url": "https://www.nintendo.com/us/store/products/persona-3-reload-digital-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SEGA"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000097159,
+      "name": "Sid Meier's Civilization® VII – Nintendo Switch™ 2 Edition",
+      "discount_percent": 50,
+      "original_price": 69.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000097159/bdfa7aef70b76ce7091f28392e97fc3b01b32658aa951f7a0b41bf255787b3a8",
+      "url": "https://www.nintendo.com/us/store/products/sid-meiers-civilization-vii-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Strategy"
+      ],
+      "developers": [
+        "Firaxis Games"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000041430,
+      "name": "Sid Meier's Civilization® VII",
+      "discount_percent": 50,
+      "original_price": 59.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000041430/eee1009248f482d2fff3a17775545647b4146c36001a6d670af617e8ed4af705",
+      "url": "https://www.nintendo.com/us/store/products/sid-meiers-civilization-vii-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Strategy"
+      ],
+      "developers": [
+        "Firaxis Games"
+      ],
+      "publishers": [
+        "2K"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000029616,
+      "name": "Tristia: Chronicles",
+      "discount_percent": 50,
+      "original_price": 49.99,
+      "final_price": 24.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000029616/c046cd649a249a9a059636baa7d7bde74b078e670beb1bef2e2d1aad4ff8ffb9",
+      "url": "https://www.nintendo.com/us/store/products/tristia-chronicles-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Narrative adventure",
+        "Simulation"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1567,6 +3307,432 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000017136,
+      "name": "Katana ZERO",
+      "discount_percent": 43,
+      "original_price": 14.99,
+      "final_price": 8.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000017136/58ff94c4934232a14fd6f3ee93730cd04c32dc248bae5514b582f2bc635a0d65",
+      "url": "https://www.nintendo.com/us/store/products/katana-zero-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Askiisoft"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000102475,
+      "name": "Skate Story",
+      "discount_percent": 43,
+      "original_price": 19.99,
+      "final_price": 11.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000102475/52a6866e60672d37ac34f9255c9fb1a92df8e0905ffc8845610642d1314ad9d2",
+      "url": "https://www.nintendo.com/us/store/products/skate-story-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sports"
+      ],
+      "developers": [
+        "by Sam Eng"
+      ],
+      "publishers": [
+        "Devolver Digital"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036603,
+      "name": "KINGDOM HEARTS Collection [I～III]",
+      "discount_percent": 40,
+      "original_price": 74.99,
+      "final_price": 44.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000036603/c2d3ec51b82dccb275e9031c449e7fc1819fd380769159ace26e02431169b689",
+      "url": "https://www.nintendo.com/us/store/products/kingdom-hearts-collection-i-iii-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000110541,
+      "name": "MARVEL Cosmic Invasion",
+      "discount_percent": 40,
+      "original_price": 29.99,
+      "final_price": 17.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000110541/05f9d45579a6333b3648c280c313552d96b639f02285fc369faa0528b2c3921e",
+      "url": "https://www.nintendo.com/us/store/products/marvel-cosmic-invasion-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Tribute Games"
+      ],
+      "publishers": [
+        "Dotemu"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000087971,
+      "name": "MARVEL Cosmic Invasion",
+      "discount_percent": 40,
+      "original_price": 29.99,
+      "final_price": 17.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000087971/05f9d45579a6333b3648c280c313552d96b639f02285fc369faa0528b2c3921e",
+      "url": "https://www.nintendo.com/us/store/products/marvel-cosmic-invasion-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Tribute Games"
+      ],
+      "publishers": [
+        "Dotemu"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000131706,
+      "name": "Absolum - Nintendo Switch™ 2 Edition",
+      "discount_percent": 40,
+      "original_price": 24.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000131706/92d94e1b70a1633d94a493aac709d9ce90133433307272dda4cff65b1c0c0de5",
+      "url": "https://www.nintendo.com/us/store/products/absolum-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action"
+      ],
+      "developers": [],
+      "publishers": [
+        "Dotemu"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000094401,
+      "name": "Absolum",
+      "discount_percent": 40,
+      "original_price": 24.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000094401/8757425a4deb56a81c1041075789c23b5ebbe89ae30e9dbf5e3025011d74e70a",
+      "url": "https://www.nintendo.com/us/store/products/absolum-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [],
+      "publishers": [
+        "Dotemu"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000034591,
+      "name": "Assassin's Creed Shadows Premium Edition",
+      "discount_percent": 40,
+      "original_price": 99.99,
+      "final_price": 59.98,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000034591/486de1e50c4d1acc220acd634fdd4933f9899eb1bd2c3b6a6d0b48ef3bc70f92",
+      "url": "https://www.nintendo.com/us/store/products/assassins-creed-shadows-premium-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000102310,
+      "name": "Mistonia's Hope -The Lost Delight-",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000102310/1cfbc1be9511c047e478853d145a836c0d21a4231a56316ee37521afc9e1ed4f",
+      "url": "https://www.nintendo.com/us/store/products/mistonias-hope-the-lost-delight-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000102882,
+      "name": "The Good Old Days",
+      "discount_percent": 40,
+      "original_price": 29.99,
+      "final_price": 17.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000102882/3ed4ceb0f286d1942ccbba2c630ef0d79bcf15d59ba1df241f1d76939a161fa9",
+      "url": "https://www.nintendo.com/us/store/products/the-good-old-days-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "GRAVITY CO., LTD"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000093956,
+      "name": "Illusion of Itehari",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000093956/e61c719202a89b0122529bd2840bdae5059351770ae70ada9c859a14b7cbdac8",
+      "url": "https://www.nintendo.com/us/store/products/illusion-of-itehari-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Broccoli"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000057734,
+      "name": "Jack Jeanne",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000057734/1dd92e1c07fe34f760bd4bc4c63e09971571535865b80e565372de946c25b497",
+      "url": "https://www.nintendo.com/us/store/products/jack-jeanne-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Music",
+        "Narrative adventure",
+        "Simulation"
+      ],
+      "developers": [
+        "BROCCOLI"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000087631,
+      "name": "7'scarlet",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000087631/2c53bfb44772a2181f00660e627092763479561ffd35bd9d637aff0802670140",
+      "url": "https://www.nintendo.com/us/store/products/7scarlet-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory/Toybox Inc."
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000038432,
+      "name": "Olympia Soirée",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000038432/7919a82a8d51f0d2491b30a20548e52f7236f2f5c7faff5d8ed2cdfcc4030a9e",
+      "url": "https://www.nintendo.com/us/store/products/olympia-soiree-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000074310,
+      "name": "Virche Evermore -EpiC: Lycoris-",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074310/5c554cb00501f29b117ac72a80e7a91248d285327bef4fe04cd0419617189a60",
+      "url": "https://www.nintendo.com/us/store/products/virche-evermore-epic-lycoris-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000074308,
+      "name": "Tengoku Struggle -Strayside-",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074308/298ffdd8d4c7f3b71bfa87b5205e277c167f644da22bab697dfe2d1fa7ec9dac",
+      "url": "https://www.nintendo.com/us/store/products/tengoku-struggle-strayside-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000038410,
+      "name": "Variable Barricade",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000038410/050fd5b197058a41080aa920c59f66020874e6b9326540964dc3b16aa41a0e92",
+      "url": "https://www.nintendo.com/us/store/products/variable-barricade-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000049497,
+      "name": "Piofiore: Episodio 1926",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000049497/e520389bc0a74f5e4380006a29b70ea18b9b153ca7b35369e409fb86ae0b0b4c",
+      "url": "https://www.nintendo.com/us/store/products/piofiore-episodio-1926-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000038430,
+      "name": "Dairoku: Agents of Sakuratani",
+      "discount_percent": 40,
+      "original_price": 49.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000038430/45db27f78f9cad0986b9b0d7c3e86af1b7acf0a10ebc2e1325ed954243d80530",
+      "url": "https://www.nintendo.com/us/store/products/dairoku-agents-of-sakuratani-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000111667,
       "name": "People of Note",
       "discount_percent": 40,
@@ -1678,6 +3844,90 @@
       "developers": [],
       "publishers": [
         "Untold Tales"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033406,
+      "name": "Digimon Story Time Stranger Ultimate Edition",
+      "discount_percent": 35,
+      "original_price": 109.99,
+      "final_price": 71.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000033406/4201d7cdb64d8510b39f8f471a4ee3b7cec7e1c4d31cd1b3bbfd56d3b44bf9d2",
+      "url": "https://www.nintendo.com/us/store/products/digimon-story-time-stranger-ultimate-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033405,
+      "name": "Digimon Story Time Stranger Ultimate Edition",
+      "discount_percent": 35,
+      "original_price": 109.99,
+      "final_price": 71.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000033405/4201d7cdb64d8510b39f8f471a4ee3b7cec7e1c4d31cd1b3bbfd56d3b44bf9d2",
+      "url": "https://www.nintendo.com/us/store/products/digimon-story-time-stranger-ultimate-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000107624,
+      "name": "Monopoly: Star Wars™ Heroes vs. Villains",
+      "discount_percent": 35,
+      "original_price": 29.99,
+      "final_price": 19.48,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000107624/f6d3b347319fbad589e556c573c7c45010aefed24425c43af8b86009fde4d1fe",
+      "url": "https://www.nintendo.com/us/store/products/monopoly-star-wars-heroes-vs-villains-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [
+        "Ubisoft"
+      ],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000096065,
+      "name": "Monopoly: Star Wars™ Heroes vs. Villains",
+      "discount_percent": 35,
+      "original_price": 29.99,
+      "final_price": 19.48,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000096065/f6d3b347319fbad589e556c573c7c45010aefed24425c43af8b86009fde4d1fe",
+      "url": "https://www.nintendo.com/us/store/products/monopoly-star-wars-heroes-vs-villains-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [
+        "Ubisoft"
+      ],
+      "publishers": [
+        "Ubisoft"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1814,6 +4064,101 @@
       "review_rank": 0
     },
     {
+      "appid": 70050000053042,
+      "name": "Vagrus - The Riven Realms At the Heart of Ruin",
+      "discount_percent": 35,
+      "original_price": 19.99,
+      "final_price": 12.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70050000053042/996a91086328f8f61ee14199dbe14a9df24f328018b93febe5479ea655c461e9",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-at-the-heart-of-ruin-70050000053042-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70050000052972,
+      "name": "Vagrus - The Riven Realms Sunfire and Moonshadow",
+      "discount_percent": 35,
+      "original_price": 19.99,
+      "final_price": 12.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70050000052972/6a3be96c705952b68bf442b7bb26bc215cd31b96a8e87b268f1db9a518e666f3",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-sunfire-and-moonshadow-70050000052972-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70050000052971,
+      "name": "Vagrus - The Riven Realms Old Acquaintances",
+      "discount_percent": 35,
+      "original_price": 8.99,
+      "final_price": 5.84,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70050000052971/fbf41057c15308292ed7576506ffdd177985ab7c2a35b257767df62b41a386a9",
+      "url": "https://www.nintendo.com/us/store/products/vagrus-the-riven-realms-old-acquaintances-70050000052971-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "LOST PILGRIMS STUDIOS"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036386,
+      "name": "Minecraft Dungeons II Deluxe Edition",
+      "discount_percent": 33,
+      "original_price": 49.99,
+      "final_price": 33.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000036386/f60ee78fc7b29d2557302b888dcc2f9e28aa9c0a6f573acf025488103a5c5ba6",
+      "url": "https://www.nintendo.com/us/store/products/minecraft-dungeons-ii-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Mojang"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036387,
+      "name": "Minecraft Dungeons II Deluxe Edition",
+      "discount_percent": 33,
+      "original_price": 49.99,
+      "final_price": 33.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000036387/f60ee78fc7b29d2557302b888dcc2f9e28aa9c0a6f573acf025488103a5c5ba6",
+      "url": "https://www.nintendo.com/us/store/products/minecraft-dungeons-ii-deluxe-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Mojang"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000101665,
       "name": "PRAGMATA",
       "discount_percent": 33,
@@ -1839,6 +4184,562 @@
       "review_rank": 0
     },
     {
+      "appid": 70070000038823,
+      "name": "Call of Duty®: Modern Warfare® 4 - Standard Edition",
+      "discount_percent": 30,
+      "original_price": 69.99,
+      "final_price": 48.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000038823/e8ad473f084ee76207c2bd574593e32ecd95ca05a792f23941952f1a0dcd5569",
+      "url": "https://www.nintendo.com/us/store/products/call-of-duty-modern-warfare-4-standard-edition-70070000038823-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Activision"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000128692,
+      "name": "The Witcher 3: Wild Hunt — Remastered",
+      "discount_percent": 30,
+      "original_price": 59.99,
+      "final_price": 41.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000128692/da1a51c79e918768af5d1556e7416c0bc906665606fd273622ecbbd5cc8cfa26",
+      "url": "https://www.nintendo.com/us/store/products/the-witcher-3-wild-hunt-remastered-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "CD PROJEKT RED S.A."
+      ],
+      "publishers": [
+        "CD PROJEKT RED"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000020983,
+      "name": "The Witcher 3: Wild Hunt — Complete Edition",
+      "discount_percent": 30,
+      "original_price": 59.99,
+      "final_price": 41.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000020983/326d245efb39160ec86f1f48f7808179033b0d1ddef655b85510eb993c1ec1dd",
+      "url": "https://www.nintendo.com/us/store/products/the-witcher-3-wild-hunt-complete-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "CD PROJEKT RED"
+      ],
+      "publishers": [
+        "CD PROJEKT RED"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000101067,
+      "name": "Fallout 4: Anniversary Edition",
+      "discount_percent": 30,
+      "original_price": 59.99,
+      "final_price": 41.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000101067/319f3f75f023d52fcff40766c2468ac5164c5cf1a3f3f2f04cfafca9f7657901",
+      "url": "https://www.nintendo.com/us/store/products/fallout-4-anniversary-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Role playing",
+        "Shooting"
+      ],
+      "developers": [
+        "Bethesda Game Studios"
+      ],
+      "publishers": [
+        "Bethesda"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000103529,
+      "name": "The Elder Scrolls IV: Oblivion Remastered",
+      "discount_percent": 30,
+      "original_price": 49.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000103529/c9f8be812f03ade6732c039d4e8d858b77f124d856080610dfb9f5d574fa7026",
+      "url": "https://www.nintendo.com/us/store/products/the-elder-scrolls-iv-oblivion-remastered-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Role playing"
+      ],
+      "developers": [
+        "Bethesda Game Studios"
+      ],
+      "publishers": [
+        "Bethesda"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033129,
+      "name": "The Adventures of Elliot: The Millennium Tales Digital Deluxe Edition",
+      "discount_percent": 30,
+      "original_price": 69.99,
+      "final_price": 48.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000033129/d805c8db8a24a21ddf39ec30144d761965ed0db227f43354a58b3026e72016f7",
+      "url": "https://www.nintendo.com/us/store/products/the-adventures-of-elliot-the-millennium-tales-digital-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000014286,
+      "name": "Cuphead & The Delicious Last Course",
+      "discount_percent": 30,
+      "original_price": 26.99,
+      "final_price": 18.89,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000014286/4131b7bdae742dfeb4c0a1faf611be7fc88e12df1f9a872cb400bff2c3a3e283",
+      "url": "https://www.nintendo.com/us/store/products/cuphead-and-the-delicious-last-course-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "StudioMDHR"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000099778,
+      "name": "Warhammer 40,000: Rogue Trader",
+      "discount_percent": 30,
+      "original_price": 49.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000099778/ac85bd1e0dfb582adbaf796a26e9ee80d6294e248133d49d4feb017dba5379f2",
+      "url": "https://www.nintendo.com/us/store/products/warhammer-40-000-rogue-trader-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Role playing"
+      ],
+      "developers": [
+        "Owlcat Games Ltd."
+      ],
+      "publishers": [
+        "Owlcat Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000122196,
+      "name": "OVER REQUIEMZ",
+      "discount_percent": 30,
+      "original_price": 49.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000122196/1ae62a145721381220da762944ca5bdd0b1f254cd564fdc4204e274833d2da6b",
+      "url": "https://www.nintendo.com/us/store/products/over-requiemz-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000033531,
+      "name": "Q Collection",
+      "discount_percent": 30,
+      "original_price": 29.99,
+      "final_price": 20.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000033531/377e8b1540066ae269581f71ba7dca42e1ecb05ad22dad816b1d0d3c5598202e",
+      "url": "https://www.nintendo.com/us/store/products/q-collection-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Puzzle"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000111054,
+      "name": "Otome Daoshi -Fighting For Love-",
+      "discount_percent": 30,
+      "original_price": 49.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000111054/8e10aa1204b9515cfea0c94c9d609b6b818d6043de08df79f3cd939a87d93715",
+      "url": "https://www.nintendo.com/us/store/products/otome-daoshi-fighting-for-love-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Idea Factory"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000104060,
+      "name": "Path of Mystery: A Brush with Death",
+      "discount_percent": 30,
+      "original_price": 39.99,
+      "final_price": 27.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000104060/a1611c824583746fdcab4690be4387f863e24da8719a5377ec15783194a525ec",
+      "url": "https://www.nintendo.com/us/store/products/path-of-mystery-a-brush-with-death-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Narrative adventure"
+      ],
+      "developers": [
+        "Imagineer/TOYBOX"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000083903,
+      "name": "Fitness Boxing feat. HATSUNE MIKU",
+      "discount_percent": 30,
+      "original_price": 49.99,
+      "final_price": 34.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000083903/d551b2dee1b267f36000ce3ae52b20001cb26dc0fa0609a89defd7896e38ab66",
+      "url": "https://www.nintendo.com/us/store/products/fitness-boxing-feat-hatsune-miku-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Training"
+      ],
+      "developers": [
+        "Imagineer"
+      ],
+      "publishers": [
+        "Aksys Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000038712,
+      "name": "Call of Duty®: Modern Warfare® 4 - Vault Edition",
+      "discount_percent": 25,
+      "original_price": 99.99,
+      "final_price": 74.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000038712/d96bdc454d1d9c2de5311aac07c40c18a47d4de27a2235d65b8e94ca9e614720",
+      "url": "https://www.nintendo.com/us/store/products/call-of-duty-modern-warfare-4-vault-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Activision"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000119400,
+      "name": "Minecraft",
+      "discount_percent": 25,
+      "original_price": 29.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000119400/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a",
+      "url": "https://www.nintendo.com/us/store/products/minecraft-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "developers": [],
+      "publishers": [
+        "Mojang"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000000964,
+      "name": "Minecraft",
+      "discount_percent": 25,
+      "original_price": 29.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000000964/a28a81253e919298beab2295e39a56b7a5140ef15abdb56135655e5c221b2a3a",
+      "url": "https://www.nintendo.com/us/store/products/minecraft-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Simulation"
+      ],
+      "developers": [],
+      "publishers": [
+        "Mojang"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000039438,
+      "name": "Just Dance: Decades of Hits - Ultimate Edition - Nintendo Switch™ 2 Edition",
+      "discount_percent": 25,
+      "original_price": 69.99,
+      "final_price": 52.48,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000039438/28766c1b5ac2e58c0fd7cf1ec34cd873b16f0200e5cacbcb090a83d25a30ea2b",
+      "url": "https://www.nintendo.com/us/store/products/just-dance-decades-of-hits-ultimate-edition-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000037242,
+      "name": "Just Dance: Decades of Hits - Ultimate Edition",
+      "discount_percent": 25,
+      "original_price": 69.99,
+      "final_price": 52.48,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000037242/d4a77a8567a6ccd58ca911535ba6dde2f0f128f04696b0cb11e21bb66538cb3b",
+      "url": "https://www.nintendo.com/us/store/products/just-dance-decades-of-hits-ultimate-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000111577,
+      "name": "RuneScape: Dragonwilds",
+      "discount_percent": 25,
+      "original_price": 29.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000111577/783247637f11956b97ef7fb07206bd7e3ab62286289256bab0330994c24985de",
+      "url": "https://www.nintendo.com/us/store/products/runescape-dragonwilds-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "Jagex"
+      ],
+      "publishers": [
+        "Jagex"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000038818,
+      "name": "Clive Barker’s Hellraiser: Revival - Deluxe Edition",
+      "discount_percent": 25,
+      "original_price": 49.99,
+      "final_price": 37.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000038818/95e029ea77cf4449ca87390327eabc314247a15e6a33f1153bbd4a889444bb76",
+      "url": "https://www.nintendo.com/us/store/products/clive-barkers-hellraiser-revival-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Saber Interactive Incorporated"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000101091,
+      "name": "MOUSE: P.I. For Hire",
+      "discount_percent": 25,
+      "original_price": 29.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000101091/30212d70f3dbe0a01416f02367d6da4c09100572028a83d97233e720604c0d98",
+      "url": "https://www.nintendo.com/us/store/products/mouse-p-i-for-hire-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [
+        "Fumi Games"
+      ],
+      "publishers": [
+        "PlaySide"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000098422,
+      "name": "UFO 50",
+      "discount_percent": 25,
+      "original_price": 24.99,
+      "final_price": 18.74,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000098422/a114057ff62030c85cdfab5fd3384e6913bd716f44164f147d95100a29efd872",
+      "url": "https://www.nintendo.com/us/store/products/ufo-50-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Racing",
+        "Shooting"
+      ],
+      "developers": [
+        "Mossmouth"
+      ],
+      "publishers": [
+        "Mossmouth"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000127090,
+      "name": "Clive Barker's Hellraiser: Revival",
+      "discount_percent": 25,
+      "original_price": 39.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000127090/c49585813387be07469a18eb4ddb294f4b18317d9c70d7df1cac3eb7926f778e",
+      "url": "https://www.nintendo.com/us/store/products/clive-barkers-hellraiser-revival-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Shooting"
+      ],
+      "developers": [
+        "Saber Interactive Inc."
+      ],
+      "publishers": [
+        "Saber Interactive Incorporated"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000114705,
+      "name": "The Jackbox Party Pack 12",
+      "discount_percent": 25,
+      "original_price": 29.99,
+      "final_price": 22.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000114705/51e05206b0d23758bdc32563ec2f1b913cc242daa3a1dec92220a50991462874",
+      "url": "https://www.nintendo.com/us/store/products/the-jackbox-party-pack-12-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Party"
+      ],
+      "developers": [
+        "Jackbox Games, Inc."
+      ],
+      "publishers": [
+        "Jackbox Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000064551,
+      "name": "Demonschool",
+      "discount_percent": 25,
+      "original_price": 24.99,
+      "final_price": 18.74,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000064551/d42cac031f56e316160faeee8aa845bd7df62cdcf35a89d23fbe942564f94761",
+      "url": "https://www.nintendo.com/us/store/products/demonschool-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Adventure",
+        "Role playing"
+      ],
+      "developers": [
+        "Necrosoft Games"
+      ],
+      "publishers": [
+        "Ysbryd Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000113876,
       "name": "Devil May Cry 5 Devil Hunter Edition",
       "discount_percent": 25,
@@ -1855,6 +4756,266 @@
       "developers": [],
       "publishers": [
         "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000098973,
+      "name": "Orbitals",
+      "discount_percent": 20,
+      "original_price": 39.99,
+      "final_price": 31.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000098973/7f550aa4329acbc1b590f952413b4d680caaf054ac49635971ff1234503f554a",
+      "url": "https://www.nintendo.com/us/store/products/orbitals-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Shapefarm"
+      ],
+      "publishers": [
+        "Kepler Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000035433,
+      "name": "Onimusha: WotS - Deluxe Edition",
+      "discount_percent": 20,
+      "original_price": 79.99,
+      "final_price": 63.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000035433/ee25217aa26fdb46c4a57c72ba98d69d17cdbc3453d412dd514b811ab267ce54",
+      "url": "https://www.nintendo.com/us/store/products/onimusha-wots-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000041019,
+      "name": "Disney Dreamlight Valley — Ultimate Edition 2026",
+      "discount_percent": 20,
+      "original_price": 79.99,
+      "final_price": 63.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000041019/c95c2a44d10cf505a3b12672cf9a15d8cf3d6366482d3971bd9e130798ddb711",
+      "url": "https://www.nintendo.com/us/store/products/disney-dreamlight-valley-ultimate-edition-2026-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Gameloft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000041022,
+      "name": "Disney Dreamlight Valley — The Keepsake Sea Edition",
+      "discount_percent": 20,
+      "original_price": 59.99,
+      "final_price": 47.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000041022/838bdc65c231ab77b9a67070b950729d2d3eacdc148adaf0fdf6fed2a544612f",
+      "url": "https://www.nintendo.com/us/store/products/disney-dreamlight-valley-the-keepsake-sea-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "Gameloft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000098812,
+      "name": "Indiana Jones and the Great Circle™",
+      "discount_percent": 20,
+      "original_price": 69.99,
+      "final_price": 55.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000098812/7579bbf8c30a30703291f02516dab590f4583fb72b23d75287772feeaefaec33",
+      "url": "https://www.nintendo.com/us/store/products/indiana-jones-and-the-great-circle-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Shooting"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000037340,
+      "name": "Castlevania: Belmont’s Curse Midnight Edition",
+      "discount_percent": 20,
+      "original_price": 39.99,
+      "final_price": 31.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000037340/a5a51eef3f67bfc06870da883f2ea4a21bcecc4072d7ce17c5d6023b6d1d2183",
+      "url": "https://www.nintendo.com/us/store/products/castlevania-belmonts-curse-midnight-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "KONAMI"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000127971,
+      "name": "Mina the Hollower - Nintendo Switch™ 2 Edition",
+      "discount_percent": 20,
+      "original_price": 19.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000127971/7d47a87c76057a37db6e404fb4af97c3a9e84c3a3e32eb46a06f423f1e05e9cb",
+      "url": "https://www.nintendo.com/us/store/products/mina-the-hollower-nintendo-switch-2-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Yacht Club Games"
+      ],
+      "publishers": [
+        "Yacht Club Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000081412,
+      "name": "Mina the Hollower",
+      "discount_percent": 20,
+      "original_price": 19.99,
+      "final_price": 15.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000081412/1464c4b596f6ef6da7c983369fd9d945d1695a05fa875ef066fd5986f1798bfb",
+      "url": "https://www.nintendo.com/us/store/products/mina-the-hollower-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [
+        "Yacht Club Games"
+      ],
+      "publishers": [
+        "Yacht Club Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000118146,
+      "name": "Hello Kitty Party Land",
+      "discount_percent": 20,
+      "original_price": 49.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000118146/4386bd6fd6d7936a2a771ae4aa829a29f1bb860be08210aa59b3349b5b390d8d",
+      "url": "https://www.nintendo.com/us/store/products/hello-kitty-party-land-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Party",
+        "Tabletop"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000118151,
+      "name": "Hello Kitty Party Land",
+      "discount_percent": 20,
+      "original_price": 49.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000118151/4386bd6fd6d7936a2a771ae4aa829a29f1bb860be08210aa59b3349b5b390d8d",
+      "url": "https://www.nintendo.com/us/store/products/hello-kitty-party-land-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Party",
+        "Tabletop"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bandai Namco Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000119171,
+      "name": "Balatro ",
+      "discount_percent": 20,
+      "original_price": 14.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000119171/3e3e6ff91e23f38879a88db3b4e4de64e177e796789033519dca60af22394f81",
+      "url": "https://www.nintendo.com/us/store/products/balatro-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [
+        "LocalThunk"
+      ],
+      "publishers": [
+        "Playstack"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000072051,
+      "name": "Balatro",
+      "discount_percent": 20,
+      "original_price": 14.99,
+      "final_price": 11.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000072051/a7baf09e1da434bae373120750e39cb7d134c116ca8a4b81bc07666ecab9b326",
+      "url": "https://www.nintendo.com/us/store/products/balatro-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [],
+      "publishers": [
+        "Playstack"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1930,6 +5091,66 @@
       "review_rank": 0
     },
     {
+      "appid": 70010000103577,
+      "name": "Lies of P: Complete Edition",
+      "discount_percent": 15,
+      "original_price": 69.99,
+      "final_price": 59.49,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000103577/592a80257ab9f1d845e64bc18be21a07d5d06bd45437fd2b463108f228a7d9df",
+      "url": "https://www.nintendo.com/us/store/products/lies-of-p-complete-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "developers": [],
+      "publishers": [
+        "NEOWIZ"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000035973,
+      "name": "FINAL FANTASY RESONANCE Digital Deluxe Edition",
+      "discount_percent": 10,
+      "original_price": 59.99,
+      "final_price": 53.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70070000035973/04e6690fd02b01cdd0f95ff4b558404433e62f60847bcce3f8138cfa48424575",
+      "url": "https://www.nintendo.com/us/store/products/final-fantasy-resonance-digital-deluxe-edition-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000035967,
+      "name": "FINAL FANTASY RESONANCE Digital Deluxe Edition",
+      "discount_percent": 10,
+      "original_price": 59.99,
+      "final_price": 53.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000035967/04e6690fd02b01cdd0f95ff4b558404433e62f60847bcce3f8138cfa48424575",
+      "url": "https://www.nintendo.com/us/store/products/final-fantasy-resonance-digital-deluxe-edition-switch/",
+      "on_sale": true,
+      "platform": "Nintendo Switch",
+      "genres": [],
+      "developers": [],
+      "publishers": [
+        "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 70010000081980,
       "name": "Operation: Polygon Storm",
       "discount_percent": 0,
@@ -1951,5 +5172,5 @@
       "review_rank": 0
     }
   ],
-  "usd_krw_rate": 1345.05
+  "usd_krw_rate": 1333.26
 }
