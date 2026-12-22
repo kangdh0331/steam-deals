@@ -44119,5 +44119,136 @@
       "Sykes Games",
       "Nightmare Studios"
     ]
+  },
+  "1199030": {
+    "genres": [
+      "액션",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Questline"
+    ],
+    "publishers": [
+      "Awaken Realms"
+    ]
+  },
+  "1645820": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Zurvivor"
+    ],
+    "publishers": [
+      "PlaySurrounDead"
+    ]
+  },
+  "1003590": {
+    "genres": [
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "Monstars Inc.",
+      "Resonair",
+      "Stage Games"
+    ],
+    "publishers": [
+      "Enhance"
+    ]
+  },
+  "2424420": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "Gameplay Group International"
+    ],
+    "publishers": [
+      "Paramount Games"
+    ]
+  },
+  "5355460": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션",
+      "전략"
+    ],
+    "developers": [
+      "Polygon Paradise Studio"
+    ],
+    "publishers": [
+      "Polygon Paradise Studio"
+    ]
+  },
+  "5484940": {
+    "genres": [
+      "인디",
+      "시뮬레이션",
+      "스포츠",
+      "전략"
+    ],
+    "developers": [
+      "ALP Interactive"
+    ],
+    "publishers": [
+      "Atero Games"
+    ]
+  },
+  "5573030": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Wave Games"
+    ],
+    "publishers": [
+      "bilibili"
+    ]
+  },
+  "4935330": {
+    "genres": [
+      "인디",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Rude Rhino Games"
+    ],
+    "publishers": [
+      "Rude Rhino Games"
+    ]
+  },
+  "4778330": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Red Slug Games"
+    ],
+    "publishers": [
+      "Red Slug Games"
+    ]
+  },
+  "628080": {
+    "genres": [
+      "전략"
+    ],
+    "developers": [
+      "KOEI TECMO GAMES CO., LTD."
+    ],
+    "publishers": [
+      "KOEI TECMO GAMES CO., LTD."
+    ]
   }
 }
