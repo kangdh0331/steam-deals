@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798031494.4096606,
+  "fetched_at": 1798065464.2008436,
   "deals": [
     {
       "appid": 39339,
@@ -17989,26 +17989,6 @@
       "review_rank": 0
     },
     {
-      "appid": 53809,
-      "name": "The Elder Scrolls V: Skyrim Special Edition",
-      "discount_percent": 83,
-      "original_price": 45000.0,
-      "final_price": 7800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
-      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
-      "on_sale": true,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 54667,
       "name": "Toaster Jam",
       "discount_percent": 83,
@@ -18665,6 +18645,26 @@
       "review_rank": 0
     },
     {
+      "appid": 53809,
+      "name": "The Elder Scrolls V: Skyrim Special Edition",
+      "discount_percent": 80,
+      "original_price": 45000.0,
+      "final_price": 9000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b62f54063d854e6ebd38ba3f9bde4c6f/278d163c7de74574b97c8f8d835703d9.jpg",
+      "url": "https://www.greenmangaming.com/games/the-elder-scrolls-v-skyrim-special-edition/",
+      "on_sale": true,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 48374,
       "name": "Dokapon Kingdom: Connect",
       "discount_percent": 80,
@@ -18882,27 +18882,6 @@
       "review_rank": 0
     },
     {
-      "appid": 58678,
-      "name": "Destiny 2: The Collection",
-      "discount_percent": 78,
-      "original_price": 76200.0,
-      "final_price": 16900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
-      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bungie"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 39281,
       "name": "Red Dead Redemption 2",
       "discount_percent": 78,
@@ -19022,6 +19001,27 @@
       "developers": [],
       "publishers": [
         "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 58678,
+      "name": "Destiny 2: The Collection",
+      "discount_percent": 75,
+      "original_price": 76200.0,
+      "final_price": 19100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
+      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bungie"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19711,6 +19711,26 @@
       "review_rank": 0
     },
     {
+      "appid": 59212,
+      "name": "NBA 2K27",
+      "discount_percent": 66,
+      "original_price": 84800.0,
+      "final_price": 28900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/17f83eb9356248369be9e982267269fe/82b33941453d4f46937ac8cf92d43ab4.jpg",
+      "url": "https://www.greenmangaming.com/games/nba-2k27-pc/",
+      "on_sale": true,
+      "genres": [
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 52834,
       "name": "Red Dead Redemption",
       "discount_percent": 65,
@@ -19851,26 +19871,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 59212,
-      "name": "NBA 2K27",
-      "discount_percent": 60,
-      "original_price": 84800.0,
-      "final_price": 34000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/17f83eb9356248369be9e982267269fe/82b33941453d4f46937ac8cf92d43ab4.jpg",
-      "url": "https://www.greenmangaming.com/games/nba-2k27-pc/",
-      "on_sale": true,
-      "genres": [
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
