@@ -44276,5 +44276,69 @@
     "publishers": [
       "Embark Studios"
     ]
+  },
+  "1590580": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "Gemdrops, Inc."
+    ],
+    "publishers": [
+      "Lasengle Inc."
+    ]
+  },
+  "666150": {
+    "genres": [
+      "인디",
+      "시뮬레이션",
+      "전략",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Blue Meridian"
+    ],
+    "publishers": [
+      "Crytivo"
+    ]
+  },
+  "5643690": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "레이싱"
+    ],
+    "developers": [
+      "Rischer Kriebl"
+    ],
+    "publishers": [
+      "Rischer Kriebl"
+    ]
+  },
+  "4551060": {
+    "genres": [
+      "RPG",
+      "시뮬레이션",
+      "전략",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "DelosX"
+    ],
+    "publishers": [
+      "DelosX"
+    ]
+  },
+  "5029630": {
+    "genres": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "ComeOnStudio"
+    ],
+    "publishers": [
+      "ComeOnStudio"
+    ]
   }
 }
