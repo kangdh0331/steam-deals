@@ -44340,5 +44340,94 @@
     "publishers": [
       "ComeOnStudio"
     ]
+  },
+  "647830": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "TT Games",
+      "Feral Interactive (Mac)"
+    ],
+    "publishers": [
+      "Warner Bros. Interactive",
+      "Feral Interactive (Mac)"
+    ]
+  },
+  "4078870": {
+    "genres": [
+      "액션",
+      "대규모 멀티플레이어",
+      "시뮬레이션",
+      "무료 플레이"
+    ],
+    "developers": [
+      "Gaijin Entertainment"
+    ],
+    "publishers": [
+      "Gaijin Network Ltd"
+    ]
+  },
+  "5551820": {
+    "genres": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "RakRackStudio"
+    ],
+    "publishers": [
+      "RakRackStudio"
+    ]
+  },
+  "4165520": {
+    "genres": [
+      "어드벤처",
+      "인디",
+      "RPG",
+      "전략"
+    ],
+    "developers": [
+      "Shiro Games"
+    ],
+    "publishers": [
+      "Shiro Games"
+    ]
+  },
+  "4634150": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "9ION Games"
+    ],
+    "publishers": [
+      "9ION Games"
+    ]
+  },
+  "4071070": {
+    "genres": [
+      "액션"
+    ],
+    "developers": [
+      "SNK CORPORATION"
+    ],
+    "publishers": [
+      "SNK CORPORATION"
+    ]
+  },
+  "5857780": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ]
   }
 }
