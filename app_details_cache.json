@@ -44429,5 +44429,18 @@
     "publishers": [
       "CAPCOM Co., Ltd."
     ]
+  },
+  "4433840": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Prismaiden"
+    ],
+    "publishers": [
+      "Prismaiden"
+    ]
   }
 }
