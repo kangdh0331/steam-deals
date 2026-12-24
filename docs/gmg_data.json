@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798065464.2008436,
+  "fetched_at": 1798088480.9221015,
   "deals": [
     {
       "appid": 39339,
@@ -17536,6 +17536,48 @@
       "review_rank": 0
     },
     {
+      "appid": 4600,
+      "name": "Necrovision Hardcore pack",
+      "discount_percent": 85,
+      "original_price": 10500.0,
+      "final_price": 1600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4f042b58a7c045a8ad9dc844bbe8e6e5/a7f3ac8159444d3f864c9af2debd76a4.jpg",
+      "url": "https://www.greenmangaming.com/games/necrovision-hardcore-pack/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 34789,
+      "name": "Deep Sky Derelicts: Definitive Edition",
+      "discount_percent": 85,
+      "original_price": 26500.0,
+      "final_price": 4000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d8d1ad93801345488d8942f3d4c3af87/76d96b8fc0a1478fb20ebf35904ac5a1.jpg",
+      "url": "https://www.greenmangaming.com/games/deep-sky-derelicts-definitive-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 43131,
       "name": "Sniper Elite 5 Deluxe Edition",
       "discount_percent": 84,
@@ -20863,52 +20905,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61252,
-      "name": "Wish Upon A Llama",
-      "discount_percent": 24,
-      "original_price": 22500.0,
-      "final_price": 17100.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/e7d45a9eb4ba4bd696ce84d8a25711b3/5c52021d1ee74009a958ea7ed38cf3b8.jpg",
-      "url": "https://www.greenmangaming.com/games/wish-upon-a-llama-pc/",
-      "on_sale": true,
-      "genres": [
-        "캐주얼",
-        "인디",
-        "전략",
-        "시뮬레이션",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Plug-in Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 61323,
-      "name": "Abyssal Lapidary",
-      "discount_percent": 22,
-      "original_price": 20000.0,
-      "final_price": 15500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/2029af86f75549bc83132bb1d8f4dd45/052f6637445a47dd96861469a3974156.jpg",
-      "url": "https://www.greenmangaming.com/games/abyssal-lapidary-pc/",
-      "on_sale": true,
-      "genres": [
-        "인디",
-        "시뮬레이션",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "XD NETWORK INC"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 59706,
       "name": "CONTROL Resonant",
       "discount_percent": 20,
@@ -21378,6 +21374,28 @@
       "review_rank": 0
     },
     {
+      "appid": 61323,
+      "name": "Abyssal Lapidary",
+      "discount_percent": 0,
+      "original_price": 20000.0,
+      "final_price": 20000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/2029af86f75549bc83132bb1d8f4dd45/052f6637445a47dd96861469a3974156.jpg",
+      "url": "https://www.greenmangaming.com/games/abyssal-lapidary-pc/",
+      "on_sale": false,
+      "genres": [
+        "인디",
+        "시뮬레이션",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "XD NETWORK INC"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 59870,
       "name": "FINAL FANTASY VII REVELATION Premium Plus Edition",
       "discount_percent": 0,
@@ -21395,6 +21413,30 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 61252,
+      "name": "Wish Upon A Llama",
+      "discount_percent": 0,
+      "original_price": 22500.0,
+      "final_price": 22500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/e7d45a9eb4ba4bd696ce84d8a25711b3/5c52021d1ee74009a958ea7ed38cf3b8.jpg",
+      "url": "https://www.greenmangaming.com/games/wish-upon-a-llama-pc/",
+      "on_sale": false,
+      "genres": [
+        "캐주얼",
+        "인디",
+        "전략",
+        "시뮬레이션",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Plug-in Digital"
       ],
       "review_desc": null,
       "review_rank": 0
