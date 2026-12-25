@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798204116.7788432,
+  "fetched_at": 1798237871.8311648,
   "deals": [
     {
       "appid": 70010000016897,
@@ -3882,6 +3882,29 @@
       "developers": [],
       "publishers": [
         "Bandai Namco Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000107624,
+      "name": "Monopoly: Star Wars™ Heroes vs. Villains",
+      "discount_percent": 35,
+      "original_price": 29.99,
+      "final_price": 19.48,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000107624/f6d3b347319fbad589e556c573c7c45010aefed24425c43af8b86009fde4d1fe",
+      "url": "https://www.nintendo.com/us/store/products/monopoly-star-wars-heroes-vs-villains-switch-2/",
+      "on_sale": true,
+      "platform": "Nintendo Switch 2",
+      "genres": [
+        "Tabletop"
+      ],
+      "developers": [
+        "Ubisoft"
+      ],
+      "publishers": [
+        "Ubisoft"
       ],
       "review_desc": null,
       "review_rank": 0
