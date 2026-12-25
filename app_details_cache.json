@@ -44455,5 +44455,55 @@
     "publishers": [
       "CITY CONNECTION"
     ]
+  },
+  "639490": {
+    "genres": [
+      "어드벤처"
+    ],
+    "developers": [
+      "07th Expansion"
+    ],
+    "publishers": [
+      "MangaGamer"
+    ]
+  },
+  "5608670": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "Digital Karbs"
+    ],
+    "publishers": [
+      "Digital Karbs"
+    ]
+  },
+  "5618800": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "PaperPixel Games"
+    ],
+    "publishers": [
+      "PaperPixel Games"
+    ]
+  },
+  "5535320": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "NOTTY"
+    ],
+    "publishers": [
+      "NOTTY"
+    ]
   }
 }
