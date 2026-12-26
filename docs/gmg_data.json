@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798237871.3454778,
+  "fetched_at": 1798260369.588928,
   "deals": [
     {
       "appid": 39339,
@@ -22,106 +22,19 @@
       "review_rank": 0
     },
     {
-      "appid": 41017,
-      "name": "RiMS Racing : Ultimate Edition",
-      "discount_percent": 96,
-      "original_price": 72100.0,
-      "final_price": 2900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/29a7c7a56bdb4939ac5a4553dcfb9653/335a0bbbe9ca40768075888f37c4fdb7.jpg",
-      "url": "https://www.greenmangaming.com/games/rims-racing-ultimate-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 43706,
-      "name": "Zorro The Chronicles",
+      "appid": 27436,
+      "name": "Warhammer: Chaosbane",
       "discount_percent": 96,
       "original_price": 31000.0,
       "final_price": 1300.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/8871358248754386a945dbd815930716/fc3356a143294db7885b4aa2736c88fe.jpg",
-      "url": "https://www.greenmangaming.com/games/zorro-the-chronicles-pc/",
+      "image": "https://images.greenmangaming.com/0602801b2d8540ac89cb2a1b05cea267/ba33bd5ab2344cac8c590c88390db738.jpg",
+      "url": "https://www.greenmangaming.com/games/warhammer-chaosbane-pc/",
       "on_sale": true,
       "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 41011,
-      "name": "RiMS Racing",
-      "discount_percent": 96,
-      "original_price": 21000.0,
-      "final_price": 900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/23c5cb832f2e4c21a6e54be5bc1f94b9/c2b21a4e4d6d4d07a81d6eac148be485.jpg",
-      "url": "https://www.greenmangaming.com/games/rims-racing-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 41015,
-      "name": "RiMS Racing : European Manufacturers Deluxe Edition",
-      "discount_percent": 96,
-      "original_price": 61600.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/2c11cd913d724707b67e3d7fd9aa4d73/4bce4479dbcf41d698735d813ad43461.jpg",
-      "url": "https://www.greenmangaming.com/games/rims-racing-european-manufacturers-deluxe-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 41014,
-      "name": "RiMS Racing : Japanese Manufacturers Deluxe Edition",
-      "discount_percent": 96,
-      "original_price": 61600.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/3ec7a4a0291a448f8ece3449bbeb20ae/cf4752ddcbbf4860bfa2698f0fb8df39.jpg",
-      "url": "https://www.greenmangaming.com/games/rims-racing-japanese-manufacturers-deluxe-edition/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
+        "어드벤처",
+        "RPG",
+        "액션"
       ],
       "developers": [],
       "publishers": [
@@ -405,6 +318,27 @@
       "review_rank": 0
     },
     {
+      "appid": 47431,
+      "name": "Vampire: The Masquerade – Swansong PRIMOGEN Edition",
+      "discount_percent": 92,
+      "original_price": 31000.0,
+      "final_price": 2500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4caaf6e459c64ce2b3136510d0eb834c/78bc2c93a98447c6920e1235ba32bff0.jpg",
+      "url": "https://www.greenmangaming.com/games/vampire-the-masquerade-swansong-primogen-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 4843,
       "name": "Sniper Elite: Zombie Army Trilogy",
       "discount_percent": 92,
@@ -421,27 +355,6 @@
       "developers": [],
       "publishers": [
         "Rebellion"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 42838,
-      "name": "Werewolf: The Apocalypse - Earthblood Champion of Gaia",
-      "discount_percent": 92,
-      "original_price": 41400.0,
-      "final_price": 3300.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/1d6bd49e066a478c887376704ce66fe8/7cb68457daf340d6ac97ba101bea5934.jpg",
-      "url": "https://www.greenmangaming.com/games/werewolf-the-apocalypse-earthblood-gaia-edition-steam-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -490,41 +403,18 @@
       "review_rank": 0
     },
     {
-      "appid": 49599,
-      "name": "Welcome to ParadiZe - Zombot Edition",
+      "appid": 47329,
+      "name": "Vampire: The Masquerade – Swansong",
       "discount_percent": 92,
-      "original_price": 42000.0,
-      "final_price": 3300.0,
+      "original_price": 21000.0,
+      "final_price": 1700.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/f14a1c903da440c0a3dc307f30e0186c/99f7dc68cd9148a6917280774ca738e2.jpg",
-      "url": "https://www.greenmangaming.com/games/welcome-to-paradize-zombot-edition-pc/",
+      "image": "https://images.greenmangaming.com/428f421c18da4774abb36a1fe266fdfb/50fe4cd95bc8463a8cb06f39ae6edffa.jpg",
+      "url": "https://www.greenmangaming.com/games/vampire-the-masquerade-swansong-pc/",
       "on_sale": true,
       "genres": [
-        "액션",
-        "RPG",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46450,
-      "name": "Clash: Artifacts of Chaos - Zeno Edition",
-      "discount_percent": 92,
-      "original_price": 31000.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/95d5cadee23f46b0ba83c77c15bb42f7/2fadba55fa02471bbefc593bd16f8cd4.jpg",
-      "url": "https://www.greenmangaming.com/games/clash-artifacts-of-chaos-zeno-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "인디",
-        "어드벤처"
+        "어드벤처",
+        "RPG"
       ],
       "developers": [],
       "publishers": [
@@ -598,6 +488,28 @@
       "review_rank": 0
     },
     {
+      "appid": 46681,
+      "name": "TT Isle of Man: Ride on the Edge 3 - Racing Fan Edition",
+      "discount_percent": 92,
+      "original_price": 63000.0,
+      "final_price": 5000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/30480f5224584aa1a5cef0ca00f5f10b/c34699fffb784038843904505741404d.jpg",
+      "url": "https://www.greenmangaming.com/games/tt-isle-of-man-ride-on-the-edge-3-racing-fan-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "레이싱",
+        "스포츠",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 38289,
       "name": "Bus Driver Simulator",
       "discount_percent": 92,
@@ -635,50 +547,6 @@
       "developers": [],
       "publishers": [
         "Rebellion"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 49595,
-      "name": "Welcome to ParadiZe",
-      "discount_percent": 92,
-      "original_price": 32000.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/275a9ede36494f9da1777506d1c938c8/162ae43217ef4b3fa010f0ab22210230.jpg",
-      "url": "https://www.greenmangaming.com/games/welcome-to-paradize-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "RPG",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46448,
-      "name": "Clash: Artifacts of Chaos",
-      "discount_percent": 92,
-      "original_price": 21000.0,
-      "final_price": 1700.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/0bb87448a94348049e10a2f8288b00fe/8de874974e39494188d126994e78746f.jpg",
-      "url": "https://www.greenmangaming.com/games/clash-artifacts-of-chaos-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "인디",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -790,68 +658,6 @@
       "review_rank": 0
     },
     {
-      "appid": 42837,
-      "name": "Werewolf: The Apocalypse - Earthblood",
-      "discount_percent": 92,
-      "original_price": 31000.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/e8aad126952b40a9892bbd91e8acc920/97d428c4d25440f08a9f7dfa4660c904.jpg",
-      "url": "https://www.greenmangaming.com/games/werewolf-the-apocalypse-earthblood-steam-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 9412,
-      "name": "Mordheim: City of the Damned",
-      "discount_percent": 92,
-      "original_price": 19800.0,
-      "final_price": 1600.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/afab2b46a3ad4d0faff227b2440e94f4/b778808d0e8d4eeb949f7b67befa12bd.jpg",
-      "url": "https://www.greenmangaming.com/games/mordheim-city-of-the-damned/",
-      "on_sale": true,
-      "genres": [
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46263,
-      "name": "Chef Life: A Restaurant Simulator",
-      "discount_percent": 92,
-      "original_price": 32000.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/1cbaa4be69fd49258eeccd4eb368e9a1/7d58d1b85ab04a00a6d371311b42943b.jpg",
-      "url": "https://www.greenmangaming.com/games/chef-life-a-restaurant-simulator-pc/",
-      "on_sale": true,
-      "genres": [
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 40211,
       "name": "Orbital Bullet – The 360° Rogue-lite",
       "discount_percent": 92,
@@ -868,6 +674,26 @@
       "developers": [],
       "publishers": [
         "Assemble Entertainment"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 49902,
+      "name": "Crown Wars: The Black Prince - Sacred Edition",
+      "discount_percent": 92,
+      "original_price": 41000.0,
+      "final_price": 3200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/31f86dac8f914efcaa2d2a9f0d288593/aa16a50bbdff46798e81381b9c97572d.jpg",
+      "url": "https://www.greenmangaming.com/games/crown-wars-the-black-prince-sacred-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -958,6 +784,28 @@
       "review_rank": 0
     },
     {
+      "appid": 41705,
+      "name": "WRC 9 Deluxe Edition",
+      "discount_percent": 92,
+      "original_price": 51800.0,
+      "final_price": 4100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/c95743a0201b4fa9982a53cdec3f7d53/723b6e7cd3d74d90b19088ff49ebd2aa.jpg",
+      "url": "https://www.greenmangaming.com/games/wrc-9-deluxe-edition-steam-pc/",
+      "on_sale": true,
+      "genres": [
+        "레이싱",
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 23665,
       "name": "Strange Brigade",
       "discount_percent": 92,
@@ -1018,28 +866,6 @@
       "developers": [],
       "publishers": [
         "11 Bit Studios SA"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 36893,
-      "name": "WRC 8 FIA World Rally Championship",
-      "discount_percent": 92,
-      "original_price": 31000.0,
-      "final_price": 2500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/57af8ee28d1645e9ad6cc261b1c2f0da/737821750d5a476caa1165d49633d993.jpg",
-      "url": "https://www.greenmangaming.com/games/wrc-8-fia-world-rally-championship-steam-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1157,6 +983,26 @@
       "review_rank": 0
     },
     {
+      "appid": 49900,
+      "name": "Crown Wars: The Black Prince",
+      "discount_percent": 92,
+      "original_price": 21000.0,
+      "final_price": 1700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b99f2def71e143439aeb07ae8c6fa78b/48ca0ca24f9b4112a9637d655b703e3d.jpg",
+      "url": "https://www.greenmangaming.com/games/crown-wars-the-black-prince-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 46946,
       "name": "God of Rock",
       "discount_percent": 92,
@@ -1268,6 +1114,28 @@
       "review_rank": 0
     },
     {
+      "appid": 46679,
+      "name": "TT Isle of Man: Ride on the Edge 3",
+      "discount_percent": 92,
+      "original_price": 53000.0,
+      "final_price": 4200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d37e1be60e7d4faebba874b1eb4cd914/64709fe5b4624e22abda59dcdcc55cc4.jpg",
+      "url": "https://www.greenmangaming.com/games/tt-isle-of-man-ride-on-the-edge-3-pc/",
+      "on_sale": true,
+      "genres": [
+        "레이싱",
+        "스포츠",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 11153,
       "name": "Battlezone 98 Redux",
       "discount_percent": 92,
@@ -1289,20 +1157,20 @@
       "review_rank": 0
     },
     {
-      "appid": 39162,
-      "name": "Roguebook Deluxe Edition",
+      "appid": 37208,
+      "name": "Monster Truck Championship",
       "discount_percent": 92,
-      "original_price": 38100.0,
-      "final_price": 3100.0,
+      "original_price": 21000.0,
+      "final_price": 1700.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/0afdb8f5c262415e8bd0bb62c70ed2be/1a602ea9aa6d40f697bd07e8a933bf03.jpg",
-      "url": "https://www.greenmangaming.com/games/roguebook-deluxe-edition-pc/",
+      "image": "https://images.greenmangaming.com/bb4c8fa29ae74087a7546078c03b334d/c7cb5c5ddfcc43beb772932e41f3929a.jpg",
+      "url": "https://www.greenmangaming.com/games/monster-truck-championship-pc/",
       "on_sale": true,
       "genres": [
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
+        "액션",
+        "레이싱",
+        "시뮬레이션",
+        "스포츠"
       ],
       "developers": [],
       "publishers": [
@@ -1312,18 +1180,17 @@
       "review_rank": 0
     },
     {
-      "appid": 41700,
-      "name": "Rogue Lords",
+      "appid": 45424,
+      "name": "My Fantastic Ranch",
       "discount_percent": 92,
-      "original_price": 26000.0,
-      "final_price": 2100.0,
+      "original_price": 32000.0,
+      "final_price": 2500.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/211ac9cdec4c4c1da3a410e18b37c4e5/46e09047dd0a42d5ac6fee215bbc1afe.jpg",
-      "url": "https://www.greenmangaming.com/games/rogue-lords-pc/",
+      "image": "https://images.greenmangaming.com/ce60976b4a8d48d294e305093daab56e/9fa3a3b121034747acf807242bd96d11.jpg",
+      "url": "https://www.greenmangaming.com/games/my-fantastic-ranch-pc/",
       "on_sale": true,
       "genres": [
-        "RPG",
-        "전략"
+        "캐주얼"
       ],
       "developers": [],
       "publishers": [
@@ -1370,6 +1237,27 @@
       "developers": [],
       "publishers": [
         "Yogscast Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48495,
+      "name": "Overpass 2",
+      "discount_percent": 92,
+      "original_price": 21000.0,
+      "final_price": 1700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/fc69bae4f25d43c39e1fb554bd5633d5/f76ca27048d54ae7a94b14b6b35d9a17.jpg",
+      "url": "https://www.greenmangaming.com/games/overpass-2-pc/",
+      "on_sale": true,
+      "genres": [
+        "레이싱",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1460,6 +1348,27 @@
       "review_rank": 0
     },
     {
+      "appid": 48497,
+      "name": "Overpass 2 Deluxe Edition",
+      "discount_percent": 92,
+      "original_price": 31000.0,
+      "final_price": 2500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/3cab26d793f34ccd911aa061f3ff1310/c6206ff7ea8e44959ccc8af39804a76e.jpg",
+      "url": "https://www.greenmangaming.com/games/overpass-2-deluxe-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "레이싱",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 50558,
       "name": "Startenders: Intergalactic Bartending",
       "discount_percent": 92,
@@ -1503,29 +1412,6 @@
       "review_rank": 0
     },
     {
-      "appid": 39159,
-      "name": "Roguebook",
-      "discount_percent": 92,
-      "original_price": 26000.0,
-      "final_price": 2100.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/3056975b62794ecc8e604af057a835f2/7e91c40c0bb54554b5a3bb03bf4460ea.jpg",
-      "url": "https://www.greenmangaming.com/games/roguebook-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 19748,
       "name": "DragoDino",
       "discount_percent": 92,
@@ -1541,27 +1427,6 @@
       "developers": [],
       "publishers": [
         "Plug-in Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 48701,
-      "name": "Asterix & Obelix: Heroes",
-      "discount_percent": 92,
-      "original_price": 21500.0,
-      "final_price": 1800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/1f2f336c829542f6810988268143ec9b/93cb8ed95b2d4196805d4666aed398e0.jpg",
-      "url": "https://www.greenmangaming.com/games/asterix-obelix-heroes-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1611,29 +1476,6 @@
       "review_rank": 0
     },
     {
-      "appid": 60648,
-      "name": "As Long As She Forgot",
-      "discount_percent": 91,
-      "original_price": 4400.0,
-      "final_price": 400.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/c5d83459fc66440384968e3404468836/da7c3932e0314e458b70e61edebca3f4.jpg",
-      "url": "https://www.greenmangaming.com/games/as-long-as-she-forgot-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "시뮬레이션",
-        "인디",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Waleedzo"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 44710,
       "name": "Hogwarts Legacy: Deluxe Edition",
       "discount_percent": 91,
@@ -1651,28 +1493,6 @@
       "developers": [],
       "publishers": [
         "Warner Bros Interactive Entertainment"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 60409,
-      "name": "The Green Light",
-      "discount_percent": 91,
-      "original_price": 5600.0,
-      "final_price": 500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/a63c86cbcb16417c8474e6773e8e7e2c/3c6b18702c91461c96f181979e9226b7.jpg",
-      "url": "https://www.greenmangaming.com/games/the-green-light-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Waleedzo"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1903,28 +1723,6 @@
       "developers": [],
       "publishers": [
         "Gearbox Publishing"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 52719,
-      "name": "The Black Within",
-      "discount_percent": 91,
-      "original_price": 5600.0,
-      "final_price": 500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b302ebff2d0244d593d33a81e180fdcf/90b125c9d93c4aec9415940122f56fb8.jpg",
-      "url": "https://www.greenmangaming.com/games/the-black-within-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "Waleedzo"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -11583,6 +11381,26 @@
       "review_rank": 0
     },
     {
+      "appid": 44736,
+      "name": "Brewmaster: Beer Brewing Simulator",
+      "discount_percent": 88,
+      "original_price": 18500.0,
+      "final_price": 2300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/8540034f45f74016a87951da23c9d0db/0c1dfaca685146429dcab5c51dee15e6.jpg",
+      "url": "https://www.greenmangaming.com/games/brewmaster-beer-brewing-simulator-pc/",
+      "on_sale": true,
+      "genres": [
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fireshine Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 61297,
       "name": "BioShock: Legacy Collection",
       "discount_percent": 87,
@@ -15551,6 +15369,28 @@
       "review_rank": 0
     },
     {
+      "appid": 25385,
+      "name": "My Memory of Us",
+      "discount_percent": 86,
+      "original_price": 14800.0,
+      "final_price": 2100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ada4ca0bd6ab4ffca4856bdad0568614/8c90716b50cd43a4ad4fb59d7a0e8c30.jpg",
+      "url": "https://www.greenmangaming.com/games/my-memory-of-us-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "IMGN.PRO"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 53530,
       "name": "FINAL FANTASY VII REBIRTH",
       "discount_percent": 85,
@@ -17538,6 +17378,151 @@
       "review_rank": 0
     },
     {
+      "appid": 9267,
+      "name": "Darksiders II: Deathinitive Edition",
+      "discount_percent": 85,
+      "original_price": 30000.0,
+      "final_price": 4500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/3fc9128d2b764b40a359a7fa316f158b/66e079546dcd47c7a8c7ddb433d4156c.jpg",
+      "url": "https://www.greenmangaming.com/games/darksiders-ii-deathinitive-edition/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "THQ Nordic"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 45607,
+      "name": "Darksiders Warmastered Edition",
+      "discount_percent": 85,
+      "original_price": 20000.0,
+      "final_price": 3000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4f83b6c3b49a49d5b72cb9e6555ba4e1/d0ef95fb7d8048708e6ef8a81c12b29a.jpg",
+      "url": "https://www.greenmangaming.com/games/darksiders-warmastered-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "THQ Nordic"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 9920,
+      "name": "Space Rangers HD: A War Apart",
+      "discount_percent": 85,
+      "original_price": 16000.0,
+      "final_price": 2400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d0d5851e842e48eb8093fdd10cfd6d69/ab1339d16c634186b65a8843bb9fa77b.jpg",
+      "url": "https://www.greenmangaming.com/games/space-rangers-hd-a-war-apart/",
+      "on_sale": true,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 34789,
+      "name": "Deep Sky Derelicts: Definitive Edition",
+      "discount_percent": 85,
+      "original_price": 26500.0,
+      "final_price": 4000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d8d1ad93801345488d8942f3d4c3af87/76d96b8fc0a1478fb20ebf35904ac5a1.jpg",
+      "url": "https://www.greenmangaming.com/games/deep-sky-derelicts-definitive-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 27165,
+      "name": "Men of War: Assault Squad 2 War Chest Edition",
+      "discount_percent": 85,
+      "original_price": 47600.0,
+      "final_price": 7200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ee43c86e1240490c92c14d42ea4ede8f/21cfa0a109d049caa02b27a2af9323bd.jpg",
+      "url": "https://www.greenmangaming.com/games/men-of-war-assault-squad-2-war-chest-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 8966,
+      "name": "Men of War: Assault Squad 2 - Gold Edition",
+      "discount_percent": 85,
+      "original_price": 41000.0,
+      "final_price": 6200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/6567466dc6144f3dab8c0dcca9fab095/0226400fae8b49cc9974d5dcc6a96027.jpg",
+      "url": "https://www.greenmangaming.com/games/men-of-war-assault-squad-2-complete-edition/",
+      "on_sale": true,
+      "genres": [
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 15035,
+      "name": "Assault Squad 2: Men of War Origins",
+      "discount_percent": 85,
+      "original_price": 10500.0,
+      "final_price": 1600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/9b28c33e09e0437b94e93a26ac40bace/f6ba576586c349248cf3cd589ca6223f.jpg",
+      "url": "https://www.greenmangaming.com/games/assault-squad-2-men-of-war-origins/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 43131,
       "name": "Sniper Elite 5 Deluxe Edition",
       "discount_percent": 84,
@@ -17977,6 +17962,28 @@
       "currency": "KRW",
       "image": "https://images.greenmangaming.com/f20b8fd70d3f407281ce992a3fcbdb71/412e5cdd39fd4334b0d0cdabbb4415ca.jpg",
       "url": "https://www.greenmangaming.com/games/leaves-the-journey/",
+      "on_sale": true,
+      "genres": [
+        "인디",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Daedalic"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 17851,
+      "name": "LEAVES - The Return",
+      "discount_percent": 84,
+      "original_price": 5600.0,
+      "final_price": 900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/38498b5b0e48484387c93c1fb8dd01c6/c9210bc3a30e42648fe0e7464b49bd7e.jpg",
+      "url": "https://www.greenmangaming.com/games/leaves-the-return/",
       "on_sale": true,
       "genres": [
         "인디",
@@ -21090,28 +21097,6 @@
       "review_rank": 0
     },
     {
-      "appid": 60874,
-      "name": "Casualties: Unknown",
-      "discount_percent": 20,
-      "original_price": 24800.0,
-      "final_price": 19900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/1758db1c22894e1f8abe1faf0ee26989/d6ffd9f475a640c381ab3e9a1970b521.jpg",
-      "url": "https://www.greenmangaming.com/games/casualties-unknown-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처",
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Oro Interactive"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 58792,
       "name": "FINAL FANTASY RESONANCE",
       "discount_percent": 10,
@@ -21390,6 +21375,29 @@
       "review_rank": 0
     },
     {
+      "appid": 60648,
+      "name": "As Long As She Forgot",
+      "discount_percent": 0,
+      "original_price": 4400.0,
+      "final_price": 4400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/c5d83459fc66440384968e3404468836/da7c3932e0314e458b70e61edebca3f4.jpg",
+      "url": "https://www.greenmangaming.com/games/as-long-as-she-forgot-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Waleedzo"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 59870,
       "name": "FINAL FANTASY VII REVELATION Premium Plus Edition",
       "discount_percent": 0,
@@ -21452,6 +21460,28 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 60409,
+      "name": "The Green Light",
+      "discount_percent": 0,
+      "original_price": 5600.0,
+      "final_price": 5600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/a63c86cbcb16417c8474e6773e8e7e2c/3c6b18702c91461c96f181979e9226b7.jpg",
+      "url": "https://www.greenmangaming.com/games/the-green-light-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Waleedzo"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -21541,120 +21571,14 @@
       "review_rank": 0
     },
     {
-      "appid": 27436,
-      "name": "Warhammer: Chaosbane",
+      "appid": 41017,
+      "name": "RiMS Racing : Ultimate Edition",
       "discount_percent": 0,
-      "original_price": 31000.0,
-      "final_price": 31000.0,
+      "original_price": 72100.0,
+      "final_price": 72100.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/0602801b2d8540ac89cb2a1b05cea267/ba33bd5ab2344cac8c590c88390db738.jpg",
-      "url": "https://www.greenmangaming.com/games/warhammer-chaosbane-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처",
-        "RPG",
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 47431,
-      "name": "Vampire: The Masquerade – Swansong PRIMOGEN Edition",
-      "discount_percent": 0,
-      "original_price": 31000.0,
-      "final_price": 31000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4caaf6e459c64ce2b3136510d0eb834c/78bc2c93a98447c6920e1235ba32bff0.jpg",
-      "url": "https://www.greenmangaming.com/games/vampire-the-masquerade-swansong-primogen-edition-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 47329,
-      "name": "Vampire: The Masquerade – Swansong",
-      "discount_percent": 0,
-      "original_price": 21000.0,
-      "final_price": 21000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/428f421c18da4774abb36a1fe266fdfb/50fe4cd95bc8463a8cb06f39ae6edffa.jpg",
-      "url": "https://www.greenmangaming.com/games/vampire-the-masquerade-swansong-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46681,
-      "name": "TT Isle of Man: Ride on the Edge 3 - Racing Fan Edition",
-      "discount_percent": 0,
-      "original_price": 63000.0,
-      "final_price": 63000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/30480f5224584aa1a5cef0ca00f5f10b/c34699fffb784038843904505741404d.jpg",
-      "url": "https://www.greenmangaming.com/games/tt-isle-of-man-ride-on-the-edge-3-racing-fan-edition-pc/",
-      "on_sale": false,
-      "genres": [
-        "레이싱",
-        "스포츠",
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 49902,
-      "name": "Crown Wars: The Black Prince - Sacred Edition",
-      "discount_percent": 0,
-      "original_price": 41000.0,
-      "final_price": 41000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/31f86dac8f914efcaa2d2a9f0d288593/aa16a50bbdff46798e81381b9c97572d.jpg",
-      "url": "https://www.greenmangaming.com/games/crown-wars-the-black-prince-sacred-edition-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 41705,
-      "name": "WRC 9 Deluxe Edition",
-      "discount_percent": 0,
-      "original_price": 51800.0,
-      "final_price": 51800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/c95743a0201b4fa9982a53cdec3f7d53/723b6e7cd3d74d90b19088ff49ebd2aa.jpg",
-      "url": "https://www.greenmangaming.com/games/wrc-9-deluxe-edition-steam-pc/",
+      "image": "https://images.greenmangaming.com/29a7c7a56bdb4939ac5a4553dcfb9653/335a0bbbe9ca40768075888f37c4fdb7.jpg",
+      "url": "https://www.greenmangaming.com/games/rims-racing-ultimate-edition-pc/",
       "on_sale": false,
       "genres": [
         "레이싱",
@@ -21669,59 +21593,81 @@
       "review_rank": 0
     },
     {
-      "appid": 49900,
-      "name": "Crown Wars: The Black Prince",
+      "appid": 43706,
+      "name": "Zorro The Chronicles",
       "discount_percent": 0,
-      "original_price": 21000.0,
-      "final_price": 21000.0,
+      "original_price": 31000.0,
+      "final_price": 31000.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b99f2def71e143439aeb07ae8c6fa78b/48ca0ca24f9b4112a9637d655b703e3d.jpg",
-      "url": "https://www.greenmangaming.com/games/crown-wars-the-black-prince-pc/",
-      "on_sale": false,
-      "genres": [
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 46679,
-      "name": "TT Isle of Man: Ride on the Edge 3",
-      "discount_percent": 0,
-      "original_price": 53000.0,
-      "final_price": 53000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d37e1be60e7d4faebba874b1eb4cd914/64709fe5b4624e22abda59dcdcc55cc4.jpg",
-      "url": "https://www.greenmangaming.com/games/tt-isle-of-man-ride-on-the-edge-3-pc/",
-      "on_sale": false,
-      "genres": [
-        "레이싱",
-        "스포츠",
-        "시뮬레이션"
-      ],
-      "developers": [],
-      "publishers": [
-        "Nacon"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 37208,
-      "name": "Monster Truck Championship",
-      "discount_percent": 0,
-      "original_price": 21000.0,
-      "final_price": 21000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/bb4c8fa29ae74087a7546078c03b334d/c7cb5c5ddfcc43beb772932e41f3929a.jpg",
-      "url": "https://www.greenmangaming.com/games/monster-truck-championship-pc/",
+      "image": "https://images.greenmangaming.com/8871358248754386a945dbd815930716/fc3356a143294db7885b4aa2736c88fe.jpg",
+      "url": "https://www.greenmangaming.com/games/zorro-the-chronicles-pc/",
       "on_sale": false,
       "genres": [
         "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 52719,
+      "name": "The Black Within",
+      "discount_percent": 0,
+      "original_price": 5600.0,
+      "final_price": 5600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b302ebff2d0244d593d33a81e180fdcf/90b125c9d93c4aec9415940122f56fb8.jpg",
+      "url": "https://www.greenmangaming.com/games/the-black-within-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "Waleedzo"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 60874,
+      "name": "Casualties: Unknown",
+      "discount_percent": 0,
+      "original_price": 24800.0,
+      "final_price": 24800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/1758db1c22894e1f8abe1faf0ee26989/d6ffd9f475a640c381ab3e9a1970b521.jpg",
+      "url": "https://www.greenmangaming.com/games/casualties-unknown-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Oro Interactive"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 41011,
+      "name": "RiMS Racing",
+      "discount_percent": 0,
+      "original_price": 21000.0,
+      "final_price": 21000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/23c5cb832f2e4c21a6e54be5bc1f94b9/c2b21a4e4d6d4d07a81d6eac148be485.jpg",
+      "url": "https://www.greenmangaming.com/games/rims-racing-pc/",
+      "on_sale": false,
+      "genres": [
         "레이싱",
         "시뮬레이션",
         "스포츠"
@@ -21734,16 +21680,83 @@
       "review_rank": 0
     },
     {
-      "appid": 45424,
-      "name": "My Fantastic Ranch",
+      "appid": 41015,
+      "name": "RiMS Racing : European Manufacturers Deluxe Edition",
       "discount_percent": 0,
-      "original_price": 32000.0,
-      "final_price": 32000.0,
+      "original_price": 61600.0,
+      "final_price": 61600.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/ce60976b4a8d48d294e305093daab56e/9fa3a3b121034747acf807242bd96d11.jpg",
-      "url": "https://www.greenmangaming.com/games/my-fantastic-ranch-pc/",
+      "image": "https://images.greenmangaming.com/2c11cd913d724707b67e3d7fd9aa4d73/4bce4479dbcf41d698735d813ad43461.jpg",
+      "url": "https://www.greenmangaming.com/games/rims-racing-european-manufacturers-deluxe-edition-pc/",
       "on_sale": false,
       "genres": [
+        "레이싱",
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 41014,
+      "name": "RiMS Racing : Japanese Manufacturers Deluxe Edition",
+      "discount_percent": 0,
+      "original_price": 61600.0,
+      "final_price": 61600.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/3ec7a4a0291a448f8ece3449bbeb20ae/cf4752ddcbbf4860bfa2698f0fb8df39.jpg",
+      "url": "https://www.greenmangaming.com/games/rims-racing-japanese-manufacturers-deluxe-edition/",
+      "on_sale": false,
+      "genres": [
+        "레이싱",
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 42838,
+      "name": "Werewolf: The Apocalypse - Earthblood Champion of Gaia",
+      "discount_percent": 0,
+      "original_price": 41400.0,
+      "final_price": 41400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/1d6bd49e066a478c887376704ce66fe8/7cb68457daf340d6ac97ba101bea5934.jpg",
+      "url": "https://www.greenmangaming.com/games/werewolf-the-apocalypse-earthblood-gaia-edition-steam-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 49599,
+      "name": "Welcome to ParadiZe - Zombot Edition",
+      "discount_percent": 0,
+      "original_price": 42000.0,
+      "final_price": 42000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/f14a1c903da440c0a3dc307f30e0186c/99f7dc68cd9148a6917280774ca738e2.jpg",
+      "url": "https://www.greenmangaming.com/games/welcome-to-paradize-zombot-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "RPG",
         "캐주얼"
       ],
       "developers": [],
@@ -21754,17 +21767,124 @@
       "review_rank": 0
     },
     {
-      "appid": 48495,
-      "name": "Overpass 2",
+      "appid": 46450,
+      "name": "Clash: Artifacts of Chaos - Zeno Edition",
+      "discount_percent": 0,
+      "original_price": 31000.0,
+      "final_price": 31000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/95d5cadee23f46b0ba83c77c15bb42f7/2fadba55fa02471bbefc593bd16f8cd4.jpg",
+      "url": "https://www.greenmangaming.com/games/clash-artifacts-of-chaos-zeno-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 49595,
+      "name": "Welcome to ParadiZe",
+      "discount_percent": 0,
+      "original_price": 32000.0,
+      "final_price": 32000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/275a9ede36494f9da1777506d1c938c8/162ae43217ef4b3fa010f0ab22210230.jpg",
+      "url": "https://www.greenmangaming.com/games/welcome-to-paradize-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "RPG",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 46448,
+      "name": "Clash: Artifacts of Chaos",
       "discount_percent": 0,
       "original_price": 21000.0,
       "final_price": 21000.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/fc69bae4f25d43c39e1fb554bd5633d5/f76ca27048d54ae7a94b14b6b35d9a17.jpg",
-      "url": "https://www.greenmangaming.com/games/overpass-2-pc/",
+      "image": "https://images.greenmangaming.com/0bb87448a94348049e10a2f8288b00fe/8de874974e39494188d126994e78746f.jpg",
+      "url": "https://www.greenmangaming.com/games/clash-artifacts-of-chaos-pc/",
       "on_sale": false,
       "genres": [
-        "레이싱",
+        "액션",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 42837,
+      "name": "Werewolf: The Apocalypse - Earthblood",
+      "discount_percent": 0,
+      "original_price": 31000.0,
+      "final_price": 31000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/e8aad126952b40a9892bbd91e8acc920/97d428c4d25440f08a9f7dfa4660c904.jpg",
+      "url": "https://www.greenmangaming.com/games/werewolf-the-apocalypse-earthblood-steam-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 9412,
+      "name": "Mordheim: City of the Damned",
+      "discount_percent": 0,
+      "original_price": 19800.0,
+      "final_price": 19800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/afab2b46a3ad4d0faff227b2440e94f4/b778808d0e8d4eeb949f7b67befa12bd.jpg",
+      "url": "https://www.greenmangaming.com/games/mordheim-city-of-the-damned/",
+      "on_sale": false,
+      "genres": [
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 46263,
+      "name": "Chef Life: A Restaurant Simulator",
+      "discount_percent": 0,
+      "original_price": 32000.0,
+      "final_price": 32000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/1cbaa4be69fd49258eeccd4eb368e9a1/7d58d1b85ab04a00a6d371311b42943b.jpg",
+      "url": "https://www.greenmangaming.com/games/chef-life-a-restaurant-simulator-pc/",
+      "on_sale": false,
+      "genres": [
         "시뮬레이션"
       ],
       "developers": [],
@@ -21775,18 +21895,107 @@
       "review_rank": 0
     },
     {
-      "appid": 48497,
-      "name": "Overpass 2 Deluxe Edition",
+      "appid": 36893,
+      "name": "WRC 8 FIA World Rally Championship",
       "discount_percent": 0,
       "original_price": 31000.0,
       "final_price": 31000.0,
       "currency": "KRW",
-      "image": "https://images.greenmangaming.com/3cab26d793f34ccd911aa061f3ff1310/c6206ff7ea8e44959ccc8af39804a76e.jpg",
-      "url": "https://www.greenmangaming.com/games/overpass-2-deluxe-edition-pc/",
+      "image": "https://images.greenmangaming.com/57af8ee28d1645e9ad6cc261b1c2f0da/737821750d5a476caa1165d49633d993.jpg",
+      "url": "https://www.greenmangaming.com/games/wrc-8-fia-world-rally-championship-steam-pc/",
       "on_sale": false,
       "genres": [
         "레이싱",
-        "시뮬레이션"
+        "시뮬레이션",
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 39162,
+      "name": "Roguebook Deluxe Edition",
+      "discount_percent": 0,
+      "original_price": 38100.0,
+      "final_price": 38100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/0afdb8f5c262415e8bd0bb62c70ed2be/1a602ea9aa6d40f697bd07e8a933bf03.jpg",
+      "url": "https://www.greenmangaming.com/games/roguebook-deluxe-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 41700,
+      "name": "Rogue Lords",
+      "discount_percent": 0,
+      "original_price": 26000.0,
+      "final_price": 26000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/211ac9cdec4c4c1da3a410e18b37c4e5/46e09047dd0a42d5ac6fee215bbc1afe.jpg",
+      "url": "https://www.greenmangaming.com/games/rogue-lords-pc/",
+      "on_sale": false,
+      "genres": [
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 39159,
+      "name": "Roguebook",
+      "discount_percent": 0,
+      "original_price": 26000.0,
+      "final_price": 26000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/3056975b62794ecc8e604af057a835f2/7e91c40c0bb54554b5a3bb03bf4460ea.jpg",
+      "url": "https://www.greenmangaming.com/games/roguebook-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Nacon"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48701,
+      "name": "Asterix & Obelix: Heroes",
+      "discount_percent": 0,
+      "original_price": 21500.0,
+      "final_price": 21500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/1f2f336c829542f6810988268143ec9b/93cb8ed95b2d4196805d4666aed398e0.jpg",
+      "url": "https://www.greenmangaming.com/games/asterix-obelix-heroes-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "전략"
       ],
       "developers": [],
       "publishers": [
