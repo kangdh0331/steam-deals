@@ -44528,5 +44528,19 @@
     "publishers": [
       "Probably hit games"
     ]
+  },
+  "4132150": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG"
+    ],
+    "developers": [
+      "Questline"
+    ],
+    "publishers": [
+      "Awaken Realms"
+    ]
   }
 }

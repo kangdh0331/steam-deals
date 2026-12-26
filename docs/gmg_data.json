@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798288302.7615871,
+  "fetched_at": 1798320404.4596486,
   "deals": [
     {
       "appid": 39339,
@@ -18893,6 +18893,27 @@
       "review_rank": 0
     },
     {
+      "appid": 58678,
+      "name": "Destiny 2: The Collection",
+      "discount_percent": 79,
+      "original_price": 76200.0,
+      "final_price": 16300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
+      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bungie"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 26368,
       "name": "Outlast: Whistleblower DLC",
       "discount_percent": 79,
@@ -19054,27 +19075,6 @@
       "developers": [],
       "publishers": [
         "Raw Fury"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 58678,
-      "name": "Destiny 2: The Collection",
-      "discount_percent": 75,
-      "original_price": 76200.0,
-      "final_price": 19100.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
-      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bungie"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19784,26 +19784,6 @@
       "review_rank": 0
     },
     {
-      "appid": 59212,
-      "name": "NBA 2K27",
-      "discount_percent": 66,
-      "original_price": 84800.0,
-      "final_price": 28900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/17f83eb9356248369be9e982267269fe/82b33941453d4f46937ac8cf92d43ab4.jpg",
-      "url": "https://www.greenmangaming.com/games/nba-2k27-pc/",
-      "on_sale": true,
-      "genres": [
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 52834,
       "name": "Red Dead Redemption",
       "discount_percent": 65,
@@ -20007,6 +19987,26 @@
       "developers": [],
       "publishers": [
         "Square Enix"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59212,
+      "name": "NBA 2K27",
+      "discount_percent": 60,
+      "original_price": 84800.0,
+      "final_price": 34000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/17f83eb9356248369be9e982267269fe/82b33941453d4f46937ac8cf92d43ab4.jpg",
+      "url": "https://www.greenmangaming.com/games/nba-2k27-pc/",
+      "on_sale": true,
+      "genres": [
+        "스포츠"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
