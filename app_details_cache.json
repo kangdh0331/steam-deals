@@ -44542,5 +44542,31 @@
     "publishers": [
       "Awaken Realms"
     ]
+  },
+  "4164420": {
+    "genres": [
+      "인디",
+      "레이싱",
+      "시뮬레이션",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Amistech Games"
+    ],
+    "publishers": [
+      "Amistech Games"
+    ]
+  },
+  "5857750": {
+    "genres": [
+      "액션",
+      "어드벤처"
+    ],
+    "developers": [
+      "CAPCOM Co., Ltd."
+    ],
+    "publishers": [
+      "CAPCOM Co., Ltd."
+    ]
   }
 }
