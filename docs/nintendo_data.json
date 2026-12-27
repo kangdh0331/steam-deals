@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798346004.1308513,
+  "fetched_at": 1798375470.584987,
   "deals": [
     {
       "appid": 70010000016897,
@@ -39,28 +39,6 @@
       "developers": [],
       "publishers": [
         "MLBAM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000024668,
-      "name": "Metamoprhosis + What the Duck Bundle",
-      "discount_percent": 88,
-      "original_price": 39.99,
-      "final_price": 4.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000024668/223fdd75354276fcb7a45f49932280d666241cecb6a5c9bfdcd9f079f4fcae2e",
-      "url": "https://www.nintendo.com/us/store/products/metamoprhosis-plus-what-the-duck-bundle-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -109,28 +87,6 @@
       ],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000054279,
-      "name": "Gamedec - Definitive Edition",
-      "discount_percent": 87,
-      "original_price": 29.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000054279/e3dd0657ceb499ffbd5aab9b0cd614271c561cd08ddd076f022a7ebac49636c0",
-      "url": "https://www.nintendo.com/us/store/products/gamedec-definitive-edition-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Role playing"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -250,28 +206,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000018860,
-      "name": "Bee Simulator",
-      "discount_percent": 85,
-      "original_price": 39.99,
-      "final_price": 5.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000018860/88f50bee1cb1be2e76595019f2b405818f15557cc5d9c9a0422e7bb76a6082f5",
-      "url": "https://www.nintendo.com/us/store/products/bee-simulator-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Simulation"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000020090,
       "name": "Hotline Miami Collection",
       "discount_percent": 84,
@@ -290,28 +224,6 @@
       ],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000020694,
-      "name": "Metamorphosis",
-      "discount_percent": 84,
-      "original_price": 24.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000020694/f7637a5ddc0be5d8a353b7fc57e516744ada7df26693b717ae64a4599a7cc4b2",
-      "url": "https://www.nintendo.com/us/store/products/metamorphosis-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -431,49 +343,6 @@
       ],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000071810,
-      "name": "Tools Up! Ultimate Edition",
-      "discount_percent": 83,
-      "original_price": 34.99,
-      "final_price": 5.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000071810/b9773b3e97c08bf16c20b5df04eb83bd055702f70f75e24774182a1b4619f7d7",
-      "url": "https://www.nintendo.com/us/store/products/tools-up-ultimate-edition-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000014831,
-      "name": "Arise + What Lies in the Multiverse Bundle",
-      "discount_percent": 83,
-      "original_price": 34.99,
-      "final_price": 5.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000014831/4bf619d5b2a42ada8ef7f3469394cad82ce085b4bd834561cabd32bafbc20882",
-      "url": "https://www.nintendo.com/us/store/products/arise-plus-what-lies-in-the-multiverse-bundle-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -629,142 +498,6 @@
       ],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000019204,
-      "name": "Blazing Beaks",
-      "discount_percent": 80,
-      "original_price": 14.99,
-      "final_price": 2.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000019204/1f00daac4e86f2c916811d1dcb760414ba3367858695bd23224a3a8d10ebc287",
-      "url": "https://www.nintendo.com/us/store/products/blazing-beaks-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Party",
-        "Shooting"
-      ],
-      "developers": [
-        "Applava"
-      ],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000041390,
-      "name": "Golf Club Nostalgia",
-      "discount_percent": 80,
-      "original_price": 9.99,
-      "final_price": 1.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000041390/11d01e8214322f5b2cab83c8ab8d51193d6d7cc1ce706fd071c1d93030d5abcd",
-      "url": "https://www.nintendo.com/us/store/products/golf-club-nostalgia-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Puzzle",
-        "Sports"
-      ],
-      "developers": [
-        "Demagog Studio"
-      ],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000035893,
-      "name": "The Hong Kong Massacre",
-      "discount_percent": 80,
-      "original_price": 19.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000035893/3c2138e8559e85b6fd1d330bba26966492add6e310afbf47508e4d08a3014fe9",
-      "url": "https://www.nintendo.com/us/store/products/the-hong-kong-massacre-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Role playing",
-        "Shooting"
-      ],
-      "developers": [
-        "VRESKI"
-      ],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000047251,
-      "name": "Aspire: Ina's Tale",
-      "discount_percent": 77,
-      "original_price": 12.99,
-      "final_price": 2.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000047251/a3c359722e889fc14cd479a491b109fee923dcf799bbd80debc28ddc451feff0",
-      "url": "https://www.nintendo.com/us/store/products/aspire-inas-tale-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000035538,
-      "name": "Red Wings: American Aces Bundle",
-      "discount_percent": 77,
-      "original_price": 12.99,
-      "final_price": 2.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000035538/6098763f5f0132958bfa10f07918b7bbf1ad2fa84534c6f29cd0b2470452c9db",
-      "url": "https://www.nintendo.com/us/store/products/red-wings-american-aces-bundle-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000029381,
-      "name": "Tools Up! and Servonauts Bundle",
-      "discount_percent": 77,
-      "original_price": 29.99,
-      "final_price": 6.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000029381/01258efa087c6d74963217c2ac0f0d2ab3dcdd0564b7a9da651a4ead2d5c8da6",
-      "url": "https://www.nintendo.com/us/store/products/tools-up-and-servonauts-bundle-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Party",
-        "Puzzle"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1114,71 +847,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000089846,
-      "name": "Chernobylite Premium Edition",
-      "discount_percent": 75,
-      "original_price": 39.99,
-      "final_price": 9.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000089846/f65146b28b50aee5414ba2e8c0938f54a4b2b694f8a6ae951ee07cd7b9deacb3",
-      "url": "https://www.nintendo.com/us/store/products/chernobylite-premium-edition-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Shooting"
-      ],
-      "developers": [
-        "The Farm 51"
-      ],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000093414,
-      "name": "Bearnard",
-      "discount_percent": 73,
-      "original_price": 14.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000093414/2625beed2fdc17806e39971b11e15af960ce05f7f2e4127552a853e74ef028b5",
-      "url": "https://www.nintendo.com/us/store/products/bearnard-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Strategy"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000074597,
-      "name": "The Cub",
-      "discount_percent": 73,
-      "original_price": 14.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074597/b6c6afd3024d6e16947231a29b04017f99233cd18d336872e9d97ec8c88e5edb",
-      "url": "https://www.nintendo.com/us/store/products/the-cub-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000053425,
       "name": "Return to Monkey Island",
       "discount_percent": 72,
@@ -1220,49 +888,6 @@
       ],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000064195,
-      "name": "Everdream Valley ",
-      "discount_percent": 72,
-      "original_price": 24.99,
-      "final_price": 6.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000064195/cdfdc1f468edd90a5e1a491f6e6ff26d5282b2fd5ad7442fd51ba5a5db789ea6",
-      "url": "https://www.nintendo.com/us/store/products/everdream-valley-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Simulation"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000059796,
-      "name": "Flame Keeper",
-      "discount_percent": 71,
-      "original_price": 11.99,
-      "final_price": 3.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000059796/9eab1d7f527f6c8c902e6437766eeb07c5d52ca6ba45f2a03636796a583897f2",
-      "url": "https://www.nintendo.com/us/store/products/flame-keeper-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1428,47 +1053,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70070000032000,
-      "name": "Rail Route - Complete Edition",
-      "discount_percent": 70,
-      "original_price": 26.99,
-      "final_price": 7.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000032000/b0d8a119e3da505fc21172fee249aeaa4e73c6bfee963a159c9d48793d1dbf85",
-      "url": "https://www.nintendo.com/us/store/products/rail-route-complete-edition-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000062533,
-      "name": "Bang-On Balls: Chronicles",
-      "discount_percent": 68,
-      "original_price": 24.99,
-      "final_price": 7.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000062533/670411b53761ab8bc152007fd974ba311a37433807ce323843e9b6fa20789d6b",
-      "url": "https://www.nintendo.com/us/store/products/bang-on-balls-chronicles-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000020822,
       "name": "Florence",
       "discount_percent": 67,
@@ -1581,27 +1165,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000074775,
-      "name": "Ready, Steady, Ship!",
-      "discount_percent": 67,
-      "original_price": 14.99,
-      "final_price": 4.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000074775/a207cfc917052919ae4723f9812f586ecb119b9f7e20ce2f8b5bf8feffe007ea",
-      "url": "https://www.nintendo.com/us/store/products/ready-steady-ship-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000001434,
       "name": "Kentucky Route Zero: TV Edition",
       "discount_percent": 65,
@@ -1643,72 +1206,6 @@
       ],
       "publishers": [
         "Annapurna Interactive"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000073810,
-      "name": "Boti: Byteland Overclocked",
-      "discount_percent": 65,
-      "original_price": 19.99,
-      "final_price": 6.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000073810/a8276e2f67d098c4b7d0ea5ba6f7ebc513d3a13ccec77a50c01cea6bb78d6dc2",
-      "url": "https://www.nintendo.com/us/store/products/boti-byteland-overclocked-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [
-        "Purple Ray Studio"
-      ],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000084498,
-      "name": "EcoGnomix",
-      "discount_percent": 65,
-      "original_price": 19.99,
-      "final_price": 6.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000084498/fd0619a5b69f3b5ef1de705de3463ec50fc16259e1e3656d24f739261a206178",
-      "url": "https://www.nintendo.com/us/store/products/ecognomix-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000060872,
-      "name": "Highwater",
-      "discount_percent": 65,
-      "original_price": 19.99,
-      "final_price": 6.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000060872/7158a09a32e13700eb0aca9a1513a35826a078036178fd9ef6da324e34f701b5",
-      "url": "https://www.nintendo.com/us/store/products/highwater-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Strategy"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -2380,47 +1877,6 @@
       "developers": [],
       "publishers": [
         "LOST PILGRIMS STUDIOS"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000088140,
-      "name": "W.A.N.D. Project",
-      "discount_percent": 60,
-      "original_price": 9.99,
-      "final_price": 3.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000088140/46288c59e0d9b26d46f6b2fdd2cac0efd1d945863bfd60c39d5ee6ef2f64dc5a",
-      "url": "https://www.nintendo.com/us/store/products/w-a-n-d-project-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Shooting"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000032245,
-      "name": "Bee Simulator: The Hive - Deluxe Edition",
-      "discount_percent": 59,
-      "original_price": 28.98,
-      "final_price": 11.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000032245/14912a77839082a70b333dfb9541a983565cf61ba1765f9e983d7afc553a1111",
-      "url": "https://www.nintendo.com/us/store/products/bee-simulator-the-hive-deluxe-edition-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -3240,27 +2696,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000098796,
-      "name": "Gloomy Eyes",
-      "discount_percent": 50,
-      "original_price": 24.99,
-      "final_price": 12.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000098796/a5c3f04143fbc0e4254d2da72dfffd2a47e70e6c324b47c65a6faa33e28c0f59",
-      "url": "https://www.nintendo.com/us/store/products/gloomy-eyes-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000097756,
       "name": "Monster Hunter Stories 3: Twisted Reflection",
       "discount_percent": 45,
@@ -3822,28 +3257,6 @@
       ],
       "publishers": [
         "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000128321,
-      "name": "Tilt it! Golf",
-      "discount_percent": 36,
-      "original_price": 4.99,
-      "final_price": 3.19,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000128321/218e348f0135e70e4e17eef5f7672f3da7308bd2558c04b3b8b32197c4f76dd7",
-      "url": "https://www.nintendo.com/us/store/products/tilt-it-golf-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Sports"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -5146,27 +4559,6 @@
       "developers": [],
       "publishers": [
         "SQUARE ENIX"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000081980,
-      "name": "Operation: Polygon Storm",
-      "discount_percent": 0,
-      "original_price": 14.99,
-      "final_price": 14.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000081980/679fba0e1b18dcab8f80bc1ea4a0581061b1f76ddd3474226c92d056882d13c0",
-      "url": "https://www.nintendo.com/us/store/products/operation-polygon-storm-switch/",
-      "on_sale": false,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Strategy"
-      ],
-      "developers": [],
-      "publishers": [
-        "Untold Tales"
       ],
       "review_desc": null,
       "review_rank": 0
