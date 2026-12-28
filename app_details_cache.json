@@ -44608,5 +44608,30 @@
     "publishers": [
       "PlayerNexus"
     ]
+  },
+  "4997660": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "RPG"
+    ],
+    "developers": [
+      "Saber Interactive"
+    ],
+    "publishers": [
+      "Focus Entertainment"
+    ]
+  },
+  "4522670": {
+    "genres": [
+      "시뮬레이션",
+      "스포츠"
+    ],
+    "developers": [
+      "FarSight Studios"
+    ],
+    "publishers": [
+      "FarSight Studios"
+    ]
   }
 }
