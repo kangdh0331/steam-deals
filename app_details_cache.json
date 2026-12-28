@@ -44568,5 +44568,45 @@
     "publishers": [
       "CAPCOM Co., Ltd."
     ]
+  },
+  "3315290": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "RocketWerkz"
+    ],
+    "publishers": [
+      "RocketWerkz"
+    ]
+  },
+  "4953020": {
+    "genres": [
+      "액션",
+      "RPG"
+    ],
+    "developers": [
+      "Redeev"
+    ],
+    "publishers": [
+      "Redeev"
+    ]
+  },
+  "5558940": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "전략",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "PlayerNexus"
+    ],
+    "publishers": [
+      "PlayerNexus"
+    ]
   }
 }
