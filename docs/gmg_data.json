@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798555077.5096843,
+  "fetched_at": 1798585774.9348013,
   "deals": [
     {
       "appid": 39339,
@@ -17940,27 +17940,6 @@
       "review_rank": 0
     },
     {
-      "appid": 58678,
-      "name": "Destiny 2: The Collection",
-      "discount_percent": 79,
-      "original_price": 76200.0,
-      "final_price": 16300.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
-      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Bungie"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 26368,
       "name": "Outlast: Whistleblower DLC",
       "discount_percent": 79,
@@ -18523,6 +18502,27 @@
       "review_rank": 0
     },
     {
+      "appid": 58678,
+      "name": "Destiny 2: The Collection",
+      "discount_percent": 75,
+      "original_price": 76200.0,
+      "final_price": 19100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4aaf8bc174fd4213b5c7d5cbac4194b9/e55f7ed38d434a8f877b63e0fdd84225.jpg",
+      "url": "https://www.greenmangaming.com/games/destiny-2-the-collection-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Bungie"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 37226,
       "name": "3DMark",
       "discount_percent": 75,
@@ -18727,6 +18727,26 @@
       "on_sale": true,
       "genres": [
         "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 44049,
+      "name": "Tiny Tina's Wonderlands: Chaotic Great Edition",
+      "discount_percent": 74,
+      "original_price": 48900.0,
+      "final_price": 12500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/23f706865f094b89ab4a7f6e309b2053/226822c1aa4a4c90bbaea16f1381cf18.jpg",
+      "url": "https://www.greenmangaming.com/games/tiny-tinas-wonderlands-chaotic-great-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
       ],
       "developers": [],
       "publishers": [
@@ -19119,26 +19139,6 @@
       "developers": [],
       "publishers": [
         "Square Enix"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 44049,
-      "name": "Tiny Tina's Wonderlands: Chaotic Great Edition",
-      "discount_percent": 70,
-      "original_price": 48900.0,
-      "final_price": 14700.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/23f706865f094b89ab4a7f6e309b2053/226822c1aa4a4c90bbaea16f1381cf18.jpg",
-      "url": "https://www.greenmangaming.com/games/tiny-tinas-wonderlands-chaotic-great-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
