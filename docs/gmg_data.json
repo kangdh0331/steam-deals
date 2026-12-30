@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798638287.260513,
+  "fetched_at": 1798672743.1018343,
   "deals": [
     {
       "appid": 39339,
@@ -5779,28 +5779,6 @@
       "review_rank": 0
     },
     {
-      "appid": 39233,
-      "name": "Monster Jam Steel Titans 2",
-      "discount_percent": 90,
-      "original_price": 31000.0,
-      "final_price": 3100.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d5ee7d53372240c78d40e9d90c1eb52d/f0043fd4028742cbbf044c373b81c987.jpg",
-      "url": "https://www.greenmangaming.com/games/monster-jam-steel-titans-2-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "시뮬레이션",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "THQ Nordic"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 11939,
       "name": "Excubitor",
       "discount_percent": 90,
@@ -6344,27 +6322,6 @@
       "developers": [],
       "publishers": [
         "Gaming Factory"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 27862,
-      "name": "Monster Jam: Steel Titans",
-      "discount_percent": 90,
-      "original_price": 20900.0,
-      "final_price": 2100.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/5d9cab95456e438f99498e478bd1ede1/0294944b3a4a4b2bafe8f5e7c4066982.jpg",
-      "url": "https://www.greenmangaming.com/games/monster-jam-steel-titans-pc/",
-      "on_sale": true,
-      "genres": [
-        "레이싱",
-        "스포츠"
-      ],
-      "developers": [],
-      "publishers": [
-        "THQ Nordic"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -15286,6 +15243,27 @@
       "review_rank": 0
     },
     {
+      "appid": 54245,
+      "name": "Knights in Tight Spaces",
+      "discount_percent": 82,
+      "original_price": 21500.0,
+      "final_price": 3900.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/7993678f89744c199611131d5a247adb/008ed3ca7dc2440ca1a2877c82cf3d1d.jpg",
+      "url": "https://www.greenmangaming.com/games/knights-in-tight-spaces-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 27547,
       "name": "Death end re;Quest - Deluxe Bundle",
       "discount_percent": 81,
@@ -17824,6 +17802,27 @@
       "developers": [],
       "publishers": [
         "Fulqrum Publishing"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 40131,
+      "name": "Hitchhiker - A Mystery Game",
+      "discount_percent": 80,
+      "original_price": 17000.0,
+      "final_price": 3400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d5ee29bb58a94d1598eae1053e9b948f/9bb84e096a144bdc8b3f75835da3cb06.jpg",
+      "url": "https://www.greenmangaming.com/games/hitchhiker-a-mystery-game-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
       ],
       "review_desc": null,
       "review_rank": 0

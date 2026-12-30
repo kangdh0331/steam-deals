@@ -44645,5 +44645,70 @@
     "publishers": [
       "Electronic Arts"
     ]
+  },
+  "658620": {
+    "genres": [
+      "어드벤처",
+      "캐주얼"
+    ],
+    "developers": [
+      "KeroQ"
+    ],
+    "publishers": [
+      "Frontwing USA"
+    ]
+  },
+  "5452650": {
+    "genres": [
+      "액션",
+      "어드벤처",
+      "인디",
+      "RPG",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Xinoqs Studios"
+    ],
+    "publishers": [
+      "Xinoqs Studios"
+    ]
+  },
+  "5695060": {
+    "genres": [
+      "캐주얼",
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "STFGames"
+    ],
+    "publishers": [
+      "STFGames"
+    ]
+  },
+  "4595270": {
+    "genres": [
+      "대규모 멀티플레이어",
+      "전략",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "Choga soft Co.,Ltd"
+    ],
+    "publishers": [
+      "Choga soft Co.,Ltd"
+    ]
+  },
+  "3875750": {
+    "genres": [
+      "인디",
+      "시뮬레이션"
+    ],
+    "developers": [
+      "Emre Şahin"
+    ],
+    "publishers": [
+      "Big Play Pera"
+    ]
   }
 }
