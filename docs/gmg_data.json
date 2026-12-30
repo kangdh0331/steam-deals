@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798585774.9348013,
+  "fetched_at": 1798607303.6022592,
   "deals": [
     {
       "appid": 39339,
@@ -2417,31 +2417,6 @@
       "review_rank": 0
     },
     {
-      "appid": 39784,
-      "name": "Fortress of Hell",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/d151f02961a24d67a02f314101b55ba2/1fe703806696477492749e978c0f3977.jpg",
-      "url": "https://www.greenmangaming.com/games/fortress-of-hell-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "캐주얼",
-        "인디",
-        "RPG",
-        "시뮬레이션",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 29375,
       "name": "Destiny 2: Shadowkeep Pack",
       "discount_percent": 91,
@@ -2485,29 +2460,6 @@
       "review_rank": 0
     },
     {
-      "appid": 23410,
-      "name": "Grimoire Chronicles",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/7b663a4df1594083afeccf0d7596c46e/542e951a86e4470bbd6d3f8978ef9332.jpg",
-      "url": "https://www.greenmangaming.com/games/grimoire-chronicles-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 42198,
       "name": "Tales of the Tiny Planet",
       "discount_percent": 91,
@@ -2525,155 +2477,6 @@
       "developers": [],
       "publishers": [
         "Pixelsplit GmbH & Co. KG"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 39819,
-      "name": "Inferno",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/0b62f5acef5a4cf19d0fadd75b9c9713/fe30bc1bdca144eba31b3bac61e3210e.jpg",
-      "url": "https://www.greenmangaming.com/games/inferno-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 7545,
-      "name": "Moonchild",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4fafccb52b19438ba93b301464569f83/a4dc4db37cf54ed6a5213c6b400d304f.jpg",
-      "url": "https://www.greenmangaming.com/games/moonchild/",
-      "on_sale": true,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 23426,
-      "name": "Shining Plume",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/14937d28fdd34361bcbcd9a486fd3b78/00791f6379a945fe9d13f86d2703cfff.jpg",
-      "url": "https://www.greenmangaming.com/games/shining-plume-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 23413,
-      "name": "Jade's Journey 2",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/48b1c65ec7cb4f00a7c0de8c9c601037/e6db7a91897d4a75bcf2bd730bc63f60.jpg",
-      "url": "https://www.greenmangaming.com/games/jades-journey-2-pc/",
-      "on_sale": true,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 21399,
-      "name": "Onyx",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/629766f8ec75455ea848f607c160c08b/dac42667fab94acda6eee7ff2fa1d771.jpg",
-      "url": "https://www.greenmangaming.com/games/onyx/",
-      "on_sale": true,
-      "genres": [
-        "RPG",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 23409,
-      "name": "Jade's Journey",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/94deb43b8cf4458782875534ae8e6591/33468f34df164705ba696a46192d26c8.jpg",
-      "url": "https://www.greenmangaming.com/games/jades-journey-pc/",
-      "on_sale": true,
-      "genres": [
-        "RPG"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 23429,
-      "name": "Shining Plume 2",
-      "discount_percent": 91,
-      "original_price": 11000.0,
-      "final_price": 1000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/ac73951313894b5b9d99726cdbe675ab/43c98ee3c1db4b6f95b7484ad33c2c71.jpg",
-      "url": "https://www.greenmangaming.com/games/shining-plume-2-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "인디",
-        "RPG",
-        "전략"
-      ],
-      "developers": [],
-      "publishers": [
-        "Aldorlea Games"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -17940,6 +17743,201 @@
       "review_rank": 0
     },
     {
+      "appid": 7650,
+      "name": "Enforcer: Police Crime Action",
+      "discount_percent": 80,
+      "original_price": 21000.0,
+      "final_price": 4200.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/cd368de146b541848ac3e4aee4518608/46291843a4f8427ca4a7318298099dff.jpg",
+      "url": "https://www.greenmangaming.com/games/enforcer-police-crime-action/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Contact Sales Ltd"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 41760,
+      "name": "UnMetal",
+      "discount_percent": 80,
+      "original_price": 22500.0,
+      "final_price": 4500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4025b8c7b4a846cd9011c633987bb966/7acc0afaec1740cc86cbbdec624d57af.jpg",
+      "url": "https://www.greenmangaming.com/games/unmetal-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 40131,
+      "name": "Hitchhiker - A Mystery Game",
+      "discount_percent": 80,
+      "original_price": 17000.0,
+      "final_price": 3400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d5ee29bb58a94d1598eae1053e9b948f/9bb84e096a144bdc8b3f75835da3cb06.jpg",
+      "url": "https://www.greenmangaming.com/games/hitchhiker-a-mystery-game-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 60317,
+      "name": "Goat Simulator: PAYDAY",
+      "discount_percent": 80,
+      "original_price": 5600.0,
+      "final_price": 1100.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/79c3799099ae4ac38253f2b5ff60ea83/35efc97150e74c3cac5372165602f7a3.jpg",
+      "url": "https://www.greenmangaming.com/games/goat-simulator-payday-pc/",
+      "on_sale": true,
+      "genres": [
+        "시뮬레이션",
+        "인디",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "Coffee Stain Publishing AB"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 36534,
+      "name": "Hellpoint",
+      "discount_percent": 80,
+      "original_price": 37500.0,
+      "final_price": 7500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/675fb1dea7924e3e96de690a0dbde0cd/9bd27ad9300f45fdacd2faf921813a49.jpg",
+      "url": "https://www.greenmangaming.com/games/hellpoint-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 45201,
+      "name": "TERRACOTTA",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ba2e79ccebb04528a57da43a19d49550/6e7fccc9429a4a948aa6c1808144c61d.jpg",
+      "url": "https://www.greenmangaming.com/games/terracotta-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "indie.io"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 43521,
+      "name": "One More Island",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/18ac099b5814493298b73da57c95ba45/e01f416497084123a8f6b72db5dea7af.jpg",
+      "url": "https://www.greenmangaming.com/games/one-more-island-pc/",
+      "on_sale": true,
+      "genres": [
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "indie.io"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 45019,
+      "name": "Mars Base",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/fdd021671f37402fb5474ae209145d06/b0191a56371b4069b87970ecf08a066c.jpg",
+      "url": "https://www.greenmangaming.com/games/mars-base-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "indie.io"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 56531,
+      "name": "Alaskan Road Truckers",
+      "discount_percent": 80,
+      "original_price": 24000.0,
+      "final_price": 4700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ffe0e4f284c7407cb556750a97ecd6a5/977e0b7f4ae646d98a287deb2b1bf8d9.jpg",
+      "url": "https://www.greenmangaming.com/games/alaskan-road-truckers-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "시뮬레이션",
+        "인디",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Green Man Gaming"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 26368,
       "name": "Outlast: Whistleblower DLC",
       "discount_percent": 79,
@@ -18751,6 +18749,26 @@
       "developers": [],
       "publishers": [
         "2K Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 59968,
+      "name": "Deep Rock Galactic",
+      "discount_percent": 73,
+      "original_price": 32000.0,
+      "final_price": 8700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/cc08a0b0acac47caaa5d4db25df27ad9/c4ddb55875554fea8413f7d19d5d81aa.jpg",
+      "url": "https://www.greenmangaming.com/games/deep-rock-galactic-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Coffee Stain Publishing AB"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -20889,28 +20907,6 @@
       "review_rank": 0
     },
     {
-      "appid": 60674,
-      "name": "10 calls",
-      "discount_percent": 20,
-      "original_price": 22500.0,
-      "final_price": 18000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/ab72dbf5804c47e5a50fc17214b17709/d5d0a738778848b388906c0f299cfa26.jpg",
-      "url": "https://www.greenmangaming.com/games/10-calls-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "대규모 멀티플레이어",
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Brightika Inc"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 61260,
       "name": "Tinker Islands",
       "discount_percent": 20,
@@ -21335,6 +21331,28 @@
       "review_rank": 0
     },
     {
+      "appid": 60674,
+      "name": "10 calls",
+      "discount_percent": 0,
+      "original_price": 22500.0,
+      "final_price": 22500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ab72dbf5804c47e5a50fc17214b17709/d5d0a738778848b388906c0f299cfa26.jpg",
+      "url": "https://www.greenmangaming.com/games/10-calls-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "대규모 멀티플레이어",
+        "인디"
+      ],
+      "developers": [],
+      "publishers": [
+        "Brightika Inc"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 59870,
       "name": "FINAL FANTASY VII REVELATION Premium Plus Edition",
       "discount_percent": 0,
@@ -21464,6 +21482,119 @@
       "review_rank": 0
     },
     {
+      "appid": 39784,
+      "name": "Fortress of Hell",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/d151f02961a24d67a02f314101b55ba2/1fe703806696477492749e978c0f3977.jpg",
+      "url": "https://www.greenmangaming.com/games/fortress-of-hell-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "캐주얼",
+        "인디",
+        "RPG",
+        "시뮬레이션",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 23410,
+      "name": "Grimoire Chronicles",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/7b663a4df1594083afeccf0d7596c46e/542e951a86e4470bbd6d3f8978ef9332.jpg",
+      "url": "https://www.greenmangaming.com/games/grimoire-chronicles-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 39819,
+      "name": "Inferno",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/0b62f5acef5a4cf19d0fadd75b9c9713/fe30bc1bdca144eba31b3bac61e3210e.jpg",
+      "url": "https://www.greenmangaming.com/games/inferno-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 7545,
+      "name": "Moonchild",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4fafccb52b19438ba93b301464569f83/a4dc4db37cf54ed6a5213c6b400d304f.jpg",
+      "url": "https://www.greenmangaming.com/games/moonchild/",
+      "on_sale": false,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 23426,
+      "name": "Shining Plume",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/14937d28fdd34361bcbcd9a486fd3b78/00791f6379a945fe9d13f86d2703cfff.jpg",
+      "url": "https://www.greenmangaming.com/games/shining-plume-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 38103,
       "name": "Aldorlea Games RPG Bundle",
       "discount_percent": 0,
@@ -21475,6 +21606,90 @@
       "on_sale": false,
       "genres": [
         "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 23413,
+      "name": "Jade's Journey 2",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/48b1c65ec7cb4f00a7c0de8c9c601037/e6db7a91897d4a75bcf2bd730bc63f60.jpg",
+      "url": "https://www.greenmangaming.com/games/jades-journey-2-pc/",
+      "on_sale": false,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 21399,
+      "name": "Onyx",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/629766f8ec75455ea848f607c160c08b/dac42667fab94acda6eee7ff2fa1d771.jpg",
+      "url": "https://www.greenmangaming.com/games/onyx/",
+      "on_sale": false,
+      "genres": [
+        "RPG",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 23409,
+      "name": "Jade's Journey",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/94deb43b8cf4458782875534ae8e6591/33468f34df164705ba696a46192d26c8.jpg",
+      "url": "https://www.greenmangaming.com/games/jades-journey-pc/",
+      "on_sale": false,
+      "genres": [
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "Aldorlea Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 23429,
+      "name": "Shining Plume 2",
+      "discount_percent": 0,
+      "original_price": 11000.0,
+      "final_price": 11000.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/ac73951313894b5b9d99726cdbe675ab/43c98ee3c1db4b6f95b7484ad33c2c71.jpg",
+      "url": "https://www.greenmangaming.com/games/shining-plume-2-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "인디",
+        "RPG",
+        "전략"
       ],
       "developers": [],
       "publishers": [
