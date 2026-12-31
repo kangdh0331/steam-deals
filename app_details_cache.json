@@ -44710,5 +44710,29 @@
     "publishers": [
       "Big Play Pera"
     ]
+  },
+  "2231450": {
+    "genres": [
+      "액션",
+      "인디"
+    ],
+    "developers": [
+      "Tour De Pizza"
+    ],
+    "publishers": [
+      "Tour De Pizza"
+    ]
+  },
+  "3853440": {
+    "genres": [
+      "유틸리티",
+      "앞서 해보기"
+    ],
+    "developers": [
+      "MINICE"
+    ],
+    "publishers": [
+      "MINICE"
+    ]
   }
 }
