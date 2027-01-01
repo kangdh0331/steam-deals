@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798758752.4301293,
+  "fetched_at": 1798781762.0075912,
   "deals": [
     {
       "appid": 39339,
@@ -13696,26 +13696,6 @@
       "review_rank": 0
     },
     {
-      "appid": 17171,
-      "name": "Burly Men at Sea",
-      "discount_percent": 83,
-      "original_price": 11000.0,
-      "final_price": 1900.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/2144056f99b4464f90d0cf4152a34081/81ca60a123254388a774c749da038743.jpg",
-      "url": "https://www.greenmangaming.com/games/burly-men-at-sea/",
-      "on_sale": true,
-      "genres": [
-        "인디"
-      ],
-      "developers": [],
-      "publishers": [
-        "Plug-in Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 44001,
       "name": "FINAL FANTASY VII REMAKE INTERGRADE",
       "discount_percent": 82,
@@ -15275,6 +15255,28 @@
         "액션",
         "인디",
         "시뮬레이션"
+      ],
+      "developers": [],
+      "publishers": [
+        "Raw Fury"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 48437,
+      "name": "Per Aspera",
+      "discount_percent": 82,
+      "original_price": 32000.0,
+      "final_price": 5800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/64b6f567573f4a16882406d3f09bca04/d4ab1355b4e4482898fb8e4caffb0910.jpg",
+      "url": "https://www.greenmangaming.com/games/per-aspera-pc/",
+      "on_sale": true,
+      "genres": [
+        "인디",
+        "시뮬레이션",
+        "전략"
       ],
       "developers": [],
       "publishers": [
@@ -17979,6 +17981,70 @@
       "review_rank": 0
     },
     {
+      "appid": 42290,
+      "name": "Undungeon",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/a9e4f6e058124fd296d931af4fb26597/f4057c028819468d86e39b72c48b05c6.jpg",
+      "url": "https://www.greenmangaming.com/games/undungeon-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처",
+        "인디",
+        "RPG"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 25619,
+      "name": "Outpost Zero",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/f17c65a56be94210b1a721d89ce588e5/d407b62cf814414b8d2bb594868f6d77.jpg",
+      "url": "https://www.greenmangaming.com/games/outpost-zero-pc/",
+      "on_sale": true,
+      "genres": [
+        "어드벤처",
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 17925,
+      "name": "Streets of Rogue",
+      "discount_percent": 80,
+      "original_price": 21500.0,
+      "final_price": 4300.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/c0ee97861c55458cbf9aec205d2b367c/b96797ff47514ff3ac2d50e543624b12.jpg",
+      "url": "https://www.greenmangaming.com/games/streets-of-rogue/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "tinyBuild Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 26368,
       "name": "Outlast: Whistleblower DLC",
       "discount_percent": 79,
@@ -20000,29 +20066,6 @@
       "review_rank": 0
     },
     {
-      "appid": 58869,
-      "name": "DAVE THE DIVER - In the Jungle Bundle",
-      "discount_percent": 55,
-      "original_price": 32400.0,
-      "final_price": 14600.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/b80a576a378f4f3d9c6610aa3cdea3fd/94bf9f2346be4559949873f5a0f0bae0.jpg",
-      "url": "https://www.greenmangaming.com/games/dave-the-diver-in-the-jungle-bundle-pc/",
-      "on_sale": true,
-      "genres": [
-        "어드벤처",
-        "시뮬레이션",
-        "RPG",
-        "캐주얼"
-      ],
-      "developers": [],
-      "publishers": [
-        "MINTROCKET"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 60274,
       "name": "Risk of Rain 2: Bundle 4",
       "discount_percent": 52,
@@ -21172,48 +21215,6 @@
       "review_rank": 0
     },
     {
-      "appid": 61133,
-      "name": "Rayman Legends Retold",
-      "discount_percent": 10,
-      "original_price": 45500.0,
-      "final_price": 41000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/69cb499864b141b587c2b5fe06ce422c/83c4e19627914da2b7ee135a59fddc03.jpg",
-      "url": "https://www.greenmangaming.com/games/rayman-legends-retold-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Ubisoft"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 61137,
-      "name": "Rayman Legends Retold Deluxe Edition",
-      "discount_percent": 10,
-      "original_price": 54800.0,
-      "final_price": 49400.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/5640be7da5094d599b8b73582aa4d297/4baa25850e1d409eba9f699eeefd6255.jpg",
-      "url": "https://www.greenmangaming.com/games/rayman-legends-retold-deluxe-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Ubisoft"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 60312,
       "name": "Planet Zoo 2",
       "discount_percent": 10,
@@ -21321,6 +21322,27 @@
       "review_rank": 0
     },
     {
+      "appid": 61133,
+      "name": "Rayman Legends Retold",
+      "discount_percent": 0,
+      "original_price": 45500.0,
+      "final_price": 45500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/69cb499864b141b587c2b5fe06ce422c/83c4e19627914da2b7ee135a59fddc03.jpg",
+      "url": "https://www.greenmangaming.com/games/rayman-legends-retold-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 59865,
       "name": "FINAL FANTASY VII REVELATION",
       "discount_percent": 0,
@@ -21361,6 +21383,27 @@
       "developers": [],
       "publishers": [
         "Curve Games"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 61137,
+      "name": "Rayman Legends Retold Deluxe Edition",
+      "discount_percent": 0,
+      "original_price": 54800.0,
+      "final_price": 54800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/5640be7da5094d599b8b73582aa4d297/4baa25850e1d409eba9f699eeefd6255.jpg",
+      "url": "https://www.greenmangaming.com/games/rayman-legends-retold-deluxe-edition-pc/",
+      "on_sale": false,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Ubisoft"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -21487,6 +21530,29 @@
       "developers": [],
       "publishers": [
         "Dnovel"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 58869,
+      "name": "DAVE THE DIVER - In the Jungle Bundle",
+      "discount_percent": 0,
+      "original_price": 32400.0,
+      "final_price": 32400.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/b80a576a378f4f3d9c6610aa3cdea3fd/94bf9f2346be4559949873f5a0f0bae0.jpg",
+      "url": "https://www.greenmangaming.com/games/dave-the-diver-in-the-jungle-bundle-pc/",
+      "on_sale": false,
+      "genres": [
+        "어드벤처",
+        "시뮬레이션",
+        "RPG",
+        "캐주얼"
+      ],
+      "developers": [],
+      "publishers": [
+        "MINTROCKET"
       ],
       "review_desc": null,
       "review_rank": 0
