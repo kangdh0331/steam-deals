@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798814103.4740145,
+  "fetched_at": 1798845481.5298715,
   "deals": [
     {
       "appid": 39339,
@@ -1371,7 +1371,7 @@
       "name": "Hogwarts Legacy: Deluxe Edition",
       "discount_percent": 91,
       "original_price": 86800.0,
-      "final_price": 7700.0,
+      "final_price": 7500.0,
       "currency": "KRW",
       "image": "https://images.greenmangaming.com/66f4e94547b3440a98c5aba445bcd897/8d351daff49e424a8af447fff43a6cc5.jpg",
       "url": "https://www.greenmangaming.com/games/hogwarts-legacy-deluxe-edition-pc/",
@@ -1414,7 +1414,7 @@
       "name": "Hogwarts Legacy",
       "discount_percent": 91,
       "original_price": 79800.0,
-      "final_price": 7100.0,
+      "final_price": 6900.0,
       "currency": "KRW",
       "image": "https://images.greenmangaming.com/6a8a200f88f5416aa08b0754d343c401/2716c34ac5274e5b94c00e58a1a6d36e.jpg",
       "url": "https://www.greenmangaming.com/games/hogwarts-legacy-pc/",
@@ -9327,6 +9327,27 @@
       "review_rank": 0
     },
     {
+      "appid": 43131,
+      "name": "Sniper Elite 5 Deluxe Edition",
+      "discount_percent": 85,
+      "original_price": 82000.0,
+      "final_price": 12500.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/45db397d63374019b409ab9882c24dc6/6a9daf6bca214be9ad50b3002b744cc8.jpg",
+      "url": "https://www.greenmangaming.com/games/sniper-elite-5-deluxe-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Rebellion"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
       "appid": 46116,
       "name": "Neptunia: Sisters VS Sisters - Deluxe Edition",
       "discount_percent": 85,
@@ -10524,6 +10545,27 @@
       "developers": [],
       "publishers": [
         "Idea Factory International"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 43129,
+      "name": "Sniper Elite 5",
+      "discount_percent": 85,
+      "original_price": 51000.0,
+      "final_price": 7800.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/4fcb0584fabf4bffabda3a4cb5afc04e/f41332569b8c4ca4959c626589a79359.jpg",
+      "url": "https://www.greenmangaming.com/games/sniper-elite-5-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션",
+        "어드벤처"
+      ],
+      "developers": [],
+      "publishers": [
+        "Rebellion"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -11799,27 +11841,6 @@
       "review_rank": 0
     },
     {
-      "appid": 43131,
-      "name": "Sniper Elite 5 Deluxe Edition",
-      "discount_percent": 84,
-      "original_price": 82000.0,
-      "final_price": 12800.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/45db397d63374019b409ab9882c24dc6/6a9daf6bca214be9ad50b3002b744cc8.jpg",
-      "url": "https://www.greenmangaming.com/games/sniper-elite-5-deluxe-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Rebellion"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 59286,
       "name": "Torchlight II",
       "discount_percent": 84,
@@ -11965,27 +11986,6 @@
       "developers": [],
       "publishers": [
         "Idea Factory International"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 43129,
-      "name": "Sniper Elite 5",
-      "discount_percent": 84,
-      "original_price": 51000.0,
-      "final_price": 8000.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/4fcb0584fabf4bffabda3a4cb5afc04e/f41332569b8c4ca4959c626589a79359.jpg",
-      "url": "https://www.greenmangaming.com/games/sniper-elite-5-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션",
-        "어드벤처"
-      ],
-      "developers": [],
-      "publishers": [
-        "Rebellion"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -19399,26 +19399,6 @@
       "review_rank": 0
     },
     {
-      "appid": 44049,
-      "name": "Tiny Tina's Wonderlands: Chaotic Great Edition",
-      "discount_percent": 74,
-      "original_price": 48900.0,
-      "final_price": 12500.0,
-      "currency": "KRW",
-      "image": "https://images.greenmangaming.com/23f706865f094b89ab4a7f6e309b2053/226822c1aa4a4c90bbaea16f1381cf18.jpg",
-      "url": "https://www.greenmangaming.com/games/tiny-tinas-wonderlands-chaotic-great-edition-pc/",
-      "on_sale": true,
-      "genres": [
-        "액션"
-      ],
-      "developers": [],
-      "publishers": [
-        "2K Games"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 40573,
       "name": "Sid Meier’s Civilization® VI Anthology",
       "discount_percent": 74,
@@ -19561,6 +19541,26 @@
       "developers": [],
       "publishers": [
         "Red Barrels"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 44049,
+      "name": "Tiny Tina's Wonderlands: Chaotic Great Edition",
+      "discount_percent": 70,
+      "original_price": 48900.0,
+      "final_price": 14700.0,
+      "currency": "KRW",
+      "image": "https://images.greenmangaming.com/23f706865f094b89ab4a7f6e309b2053/226822c1aa4a4c90bbaea16f1381cf18.jpg",
+      "url": "https://www.greenmangaming.com/games/tiny-tinas-wonderlands-chaotic-great-edition-pc/",
+      "on_sale": true,
+      "genres": [
+        "액션"
+      ],
+      "developers": [],
+      "publishers": [
+        "2K Games"
       ],
       "review_desc": null,
       "review_rank": 0
