@@ -44734,5 +44734,19 @@
     "publishers": [
       "MINICE"
     ]
+  },
+  "5402540": {
+    "genres": [
+      "액션",
+      "캐주얼",
+      "인디"
+    ],
+    "developers": [
+      "wyrz",
+      "am."
+    ],
+    "publishers": [
+      "w/a team"
+    ]
   }
 }
