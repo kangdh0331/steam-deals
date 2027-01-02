@@ -1,5 +1,5 @@
 {
-  "fetched_at": 1798866008.7684238,
+  "fetched_at": 1798895188.5777028,
   "deals": [
     {
       "appid": 70010000016897,
@@ -106,29 +106,6 @@
       "developers": [],
       "publishers": [
         "SQUARE ENIX"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000003964,
-      "name": "Mega Man 11",
-      "discount_percent": 85,
-      "original_price": 29.99,
-      "final_price": 4.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003964/50637ae3b8fe8d88c7617d9fa10f8a13ddad1c3e3066d4342f286771c6403c5f",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-11-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [
-        "CAPCOM"
-      ],
-      "publishers": [
-        "CAPCOM"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -710,95 +687,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000004682,
-      "name": "Mega Man Legacy Collection 2",
-      "discount_percent": 75,
-      "original_price": 19.99,
-      "final_price": 4.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000004682/1394335f2dcc62499c0f3a051fa594a10795e9d9b5518870cc79c654efbba173",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-2-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000045621,
-      "name": "Mega Man Battle Network Legacy Collection Vol. 1",
-      "discount_percent": 75,
-      "original_price": 39.99,
-      "final_price": 9.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045621/6e1687f941dc6dc7cbb2bf6afb7cf8ed8c6373377bdb0c31b3de95353bd103f4",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Role playing"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000045616,
-      "name": "Mega Man Battle Network Legacy Collection Vol. 2",
-      "discount_percent": 75,
-      "original_price": 39.99,
-      "final_price": 9.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045616/0961f9278ea841adc0b1324d969c29508ff9a6e481fba8cbd3afc393ed6fbb63",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-battle-network-legacy-collection-vol-2-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Role playing"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000015846,
-      "name": "Phoenix Wright: Ace Attorney Trilogy",
-      "discount_percent": 75,
-      "original_price": 29.99,
-      "final_price": 7.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000015846/a4f21c4638201d9b2037c0e3ead4e90a2f64b6f7af5a6909316daad44b3224b7",
-      "url": "https://www.nintendo.com/us/store/products/phoenix-wright-ace-attorney-trilogy-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Simulation"
-      ],
-      "developers": [
-        "CAPCOM"
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000051034,
       "name": "Inscryption",
       "discount_percent": 75,
@@ -1071,95 +959,6 @@
       ],
       "publishers": [
         "Annapurna Interactive"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000003622,
-      "name": "Street Fighter 30th Anniversary Collection",
-      "discount_percent": 67,
-      "original_price": 29.99,
-      "final_price": 9.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003622/e9699e4dc2d99af796a396b18c43bee39ba7742ab3c9aef2b5d6a880714ea528",
-      "url": "https://www.nintendo.com/us/store/products/street-fighter-30th-anniversary-collection-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Fighting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000083998,
-      "name": "Onimusha 2: Samurai's Destiny",
-      "discount_percent": 67,
-      "original_price": 29.99,
-      "final_price": 9.89,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000083998/ba0445e3be0611ab700cdef7475901d42c560e000fd4b81f08f9ee413e1c7393",
-      "url": "https://www.nintendo.com/us/store/products/onimusha-2-samurais-destiny-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000053641,
-      "name": "Ghost Trick: Phantom Detective",
-      "discount_percent": 67,
-      "original_price": 29.99,
-      "final_price": 9.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000053641/995b2ea418d9d74e602e5614afe5731dff287c7423c49310d57ab2fc54a74998",
-      "url": "https://www.nintendo.com/us/store/products/ghost-trick-phantom-detective-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000003242,
-      "name": "Mega Man Legacy Collection",
-      "discount_percent": 67,
-      "original_price": 14.99,
-      "final_price": 4.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003242/b7be7fdfd42a40c3a763e3c7752d9a40d1d4770c0f0f633fe51dcfdbffd23891",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -1752,75 +1551,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000001515,
-      "name": "Resident Evil Revelations 2",
-      "discount_percent": 60,
-      "original_price": 19.99,
-      "final_price": 7.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000001515/45a131c42a6c4d0923f738d6393f034a0daca4f280e17c8f193cee151921c7d8",
-      "url": "https://www.nintendo.com/us/store/products/resident-evil-revelations-2-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Shooting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000001421,
-      "name": "Resident Evil Revelations",
-      "discount_percent": 60,
-      "original_price": 19.99,
-      "final_price": 7.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000001421/a899e5a49a8eda4a18db9700d18315a95481ff9b44cbf749d8f6010bd6db0c1a",
-      "url": "https://www.nintendo.com/us/store/products/resident-evil-revelations-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Shooting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000024294,
-      "name": "The Great Ace Attorney Chronicles",
-      "discount_percent": 60,
-      "original_price": 39.99,
-      "final_price": 15.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000024294/56eeb1c13ac89988a1c9e8bda24c2deaa9cf33da0705b1de95b843ebe9b70f3a",
-      "url": "https://www.nintendo.com/us/store/products/the-great-ace-attorney-chronicles-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Simulation"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000089058,
       "name": "Vagrus - The Riven Realms",
       "discount_percent": 60,
@@ -1896,28 +1626,6 @@
       "developers": [],
       "publishers": [
         "Devolver Digital"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000036215,
-      "name": "Mega Man Cyber Wave Pack",
-      "discount_percent": 55,
-      "original_price": 79.99,
-      "final_price": 35.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000036215/6e6bc39fa03eab0c5671f31dda7c5f99673f74c5b43c19212643187bbe193df5",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-cyber-wave-pack-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Role playing"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -2571,177 +2279,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000095203,
-      "name": "Street Fighter™ 6",
-      "discount_percent": 50,
-      "original_price": 39.99,
-      "final_price": 19.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000095203/12d36a4c9bbf43a4babba2f203e1e271ef08de143349e08231dff56fd2bef70e",
-      "url": "https://www.nintendo.com/us/store/products/street-fighter-6-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Fighting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70050000056470,
-      "name": "Year 1 Character Pass",
-      "discount_percent": 50,
-      "original_price": 29.99,
-      "final_price": 14.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70050000056470/151baa43ddef0a0199ebc2e747b63ddddb32b09b22fdec699237d530405a1754",
-      "url": "https://www.nintendo.com/us/store/products/year-1-character-pass-70050000056470-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70050000056471,
-      "name": "Year 1 Ultimate Pass",
-      "discount_percent": 50,
-      "original_price": 49.99,
-      "final_price": 24.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70050000056471/8a8c54194f5ea34aa4d6bf0b5eb294b316fee1e119722ba5bc70bd852aad063c",
-      "url": "https://www.nintendo.com/us/store/products/year-1-ultimate-pass-70050000056471-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000104292,
-      "name": "Resident Evil 7 biohazard Gold Edition",
-      "discount_percent": 50,
-      "original_price": 39.99,
-      "final_price": 19.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000104292/b32d6d03395ffb764a8a2d0647da334910daab856ac0bffef9d77c6c28aaa1e0",
-      "url": "https://www.nintendo.com/us/store/products/resident-evil-7-biohazard-gold-edition-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Shooting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70070000021823,
-      "name": "Ace Attorney Anthology",
-      "discount_percent": 50,
-      "original_price": 59.99,
-      "final_price": 29.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000021823/45a9d8cf40bdf9040d741cb27cd2965158fb0c3fa7481e146ca40d22d829d2b0",
-      "url": "https://www.nintendo.com/us/store/products/ace-attorney-anthology-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Simulation"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000070540,
-      "name": "Capcom Fighting Collection 2",
-      "discount_percent": 50,
-      "original_price": 39.99,
-      "final_price": 19.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000070540/9b4eb5c75512740acf564cb7c37eaf40fcdaaa71b7eb5cd87a2faac14b82d066",
-      "url": "https://www.nintendo.com/us/store/products/capcom-fighting-collection-2-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Fighting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000097756,
-      "name": "Monster Hunter Stories 3: Twisted Reflection",
-      "discount_percent": 45,
-      "original_price": 69.99,
-      "final_price": 38.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000097756/29e212a61e622133e16904cc8dcb80fe1df1f52b3beb53d5e1ba5bc0d64736a6",
-      "url": "https://www.nintendo.com/us/store/products/monster-hunter-stories-3-twisted-reflection-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Role playing"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000101675,
-      "name": "Resident Evil Requiem",
-      "discount_percent": 43,
-      "original_price": 69.99,
-      "final_price": 39.89,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000101675/b7c59ded4fdfce429349bbc9eaf83beb37fb3363c178091cf44c7df2e7e6d985",
-      "url": "https://www.nintendo.com/us/store/products/resident-evil-requiem-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Shooting"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000017136,
       "name": "Katana ZERO",
       "discount_percent": 43,
@@ -3191,77 +2728,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000104078,
-      "name": "Mega Man Star Force Legacy Collection",
-      "discount_percent": 40,
-      "original_price": 39.99,
-      "final_price": 23.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000104078/c02553bc27ae198ecfb694ad3616d1e6da45b44fbafad2597eb4dad269c1bae7",
-      "url": "https://www.nintendo.com/us/store/products/mega-man-star-force-legacy-collection-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Action",
-        "Role playing"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000104301,
-      "name": "Resident Evil Village Gold Edition",
-      "discount_percent": 40,
-      "original_price": 49.99,
-      "final_price": 29.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000104301/eef30ef50fde7d3be49fcaeed06e2967442a8793081fa52feb11d2f18d536cad",
-      "url": "https://www.nintendo.com/us/store/products/resident-evil-village-gold-edition-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Shooting"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000078415,
-      "name": "Ace Attorney Investigations Collection",
-      "discount_percent": 40,
-      "original_price": 39.99,
-      "final_price": 23.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000078415/1d26713c6f566a9ab6516bb92ae26f24c5078a9fe28b0c293d1910c83894f456",
-      "url": "https://www.nintendo.com/us/store/products/ace-attorney-investigations-collection-switch/",
-      "on_sale": true,
-      "platform": "Nintendo Switch",
-      "genres": [
-        "Adventure",
-        "Simulation"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70070000033406,
       "name": "Digimon Story Time Stranger Ultimate Edition",
       "discount_percent": 35,
@@ -3439,44 +2905,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70050000056472,
-      "name": "Year 2 Character Pass",
-      "discount_percent": 35,
-      "original_price": 29.99,
-      "final_price": 19.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70050000056472/2e2f2c35c0311e2a593f0cabfadb0140706abcc8632171c7d3fc596f9f3d6177",
-      "url": "https://www.nintendo.com/us/store/products/year-2-character-pass-70050000056472-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70050000056473,
-      "name": "Year 2 Ultimate Pass",
-      "discount_percent": 35,
-      "original_price": 49.99,
-      "final_price": 32.49,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70050000056473/1eb03866235730c031b6ff35c76d2d4e3273eb018ab05f765d9c33d40aaf2ddd",
-      "url": "https://www.nintendo.com/us/store/products/year-2-ultimate-pass-70050000056473-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70050000053042,
       "name": "Vagrus - The Riven Realms At the Heart of Ruin",
       "discount_percent": 35,
@@ -3567,31 +2995,6 @@
       "developers": [],
       "publishers": [
         "Mojang"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000101665,
-      "name": "PRAGMATA",
-      "discount_percent": 33,
-      "original_price": 59.99,
-      "final_price": 39.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000101665/3a8331b2f7b73d1fdb9b92dd9afdb2aff9602f1d89a9cfa171bf2561e480076e",
-      "url": "https://www.nintendo.com/us/store/products/pragmata-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Shooting"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
       ],
       "review_desc": null,
       "review_rank": 0
@@ -4153,27 +3556,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000113876,
-      "name": "Devil May Cry 5 Devil Hunter Edition",
-      "discount_percent": 25,
-      "original_price": 39.99,
-      "final_price": 29.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000113876/77085af7307f826d96206e77052aa1927271397c04281965f7e4f6f2916a6063",
-      "url": "https://www.nintendo.com/us/store/products/devil-may-cry-5-devil-hunter-edition-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action"
-      ],
-      "developers": [],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000098973,
       "name": "Orbitals",
       "discount_percent": 20,
@@ -4457,53 +3839,6 @@
       "review_rank": 0
     },
     {
-      "appid": 70010000112820,
-      "name": "Onimusha: Way of the Sword",
-      "discount_percent": 20,
-      "original_price": 69.99,
-      "final_price": 55.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000112820/ccd6309cf2c73ce948f5c342b7352fea9df3fe7ef41e489df2bca1226b502bb5",
-      "url": "https://www.nintendo.com/us/store/products/onimusha-way-of-the-sword-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
-      "appid": 70010000118031,
-      "name": "Dragon's Dogma 2: Dark Arisen",
-      "discount_percent": 20,
-      "original_price": 49.99,
-      "final_price": 39.99,
-      "currency": "USD",
-      "image": "https://assets.nintendo.com/image/upload/store/software/switch2/70010000118031/f23e83bd47a84d0d02afeb2b1a578dc45254de18b2f5b631478d9dbf82aab814",
-      "url": "https://www.nintendo.com/us/store/products/dragons-dogma-2-dark-arisen-switch-2/",
-      "on_sale": true,
-      "platform": "Nintendo Switch 2",
-      "genres": [
-        "Action",
-        "Role playing"
-      ],
-      "developers": [
-        "CAPCOM CO., LTD."
-      ],
-      "publishers": [
-        "CAPCOM"
-      ],
-      "review_desc": null,
-      "review_rank": 0
-    },
-    {
       "appid": 70010000103577,
       "name": "Lies of P: Complete Edition",
       "discount_percent": 15,
@@ -4559,6 +3894,161 @@
       "developers": [],
       "publishers": [
         "SQUARE ENIX"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000104078,
+      "name": "Mega Man Star Force Legacy Collection",
+      "discount_percent": 0,
+      "original_price": 39.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000104078/c02553bc27ae198ecfb694ad3616d1e6da45b44fbafad2597eb4dad269c1bae7",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-star-force-legacy-collection-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [
+        "CAPCOM CO., LTD."
+      ],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70070000036215,
+      "name": "Mega Man Cyber Wave Pack",
+      "discount_percent": 0,
+      "original_price": 79.99,
+      "final_price": 79.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70070000036215/6e6bc39fa03eab0c5671f31dda7c5f99673f74c5b43c19212643187bbe193df5",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-cyber-wave-pack-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000003964,
+      "name": "Mega Man 11",
+      "discount_percent": 0,
+      "original_price": 29.99,
+      "final_price": 29.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003964/50637ae3b8fe8d88c7617d9fa10f8a13ddad1c3e3066d4342f286771c6403c5f",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-11-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [
+        "CAPCOM"
+      ],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000003242,
+      "name": "Mega Man Legacy Collection",
+      "discount_percent": 0,
+      "original_price": 14.99,
+      "final_price": 14.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000003242/b7be7fdfd42a40c3a763e3c7752d9a40d1d4770c0f0f633fe51dcfdbffd23891",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000004682,
+      "name": "Mega Man Legacy Collection 2",
+      "discount_percent": 0,
+      "original_price": 19.99,
+      "final_price": 19.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000004682/1394335f2dcc62499c0f3a051fa594a10795e9d9b5518870cc79c654efbba173",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-legacy-collection-2-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action"
+      ],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000045621,
+      "name": "Mega Man Battle Network Legacy Collection Vol. 1",
+      "discount_percent": 0,
+      "original_price": 39.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045621/6e1687f941dc6dc7cbb2bf6afb7cf8ed8c6373377bdb0c31b3de95353bd103f4",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-battle-network-legacy-collection-vol-1-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
+      ],
+      "review_desc": null,
+      "review_rank": 0
+    },
+    {
+      "appid": 70010000045616,
+      "name": "Mega Man Battle Network Legacy Collection Vol. 2",
+      "discount_percent": 0,
+      "original_price": 39.99,
+      "final_price": 39.99,
+      "currency": "USD",
+      "image": "https://assets.nintendo.com/image/upload/store/software/switch/70010000045616/0961f9278ea841adc0b1324d969c29508ff9a6e481fba8cbd3afc393ed6fbb63",
+      "url": "https://www.nintendo.com/us/store/products/mega-man-battle-network-legacy-collection-vol-2-switch/",
+      "on_sale": false,
+      "platform": "Nintendo Switch",
+      "genres": [
+        "Action",
+        "Role playing"
+      ],
+      "developers": [],
+      "publishers": [
+        "CAPCOM"
       ],
       "review_desc": null,
       "review_rank": 0
